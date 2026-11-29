@@ -17,8 +17,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const league = leagueBySlug(slug);
   if (!league) return {};
   return {
-    title: `${league.name} 2026-27 forecast — title odds, top-4 & relegation probabilities`,
-    description: `${league.name} 2026-27 simulated 5,000 times from current Elo: title odds, top-4 and relegation probability for every club. Open methodology, public track record.`,
+    title: `${league.name} Supercomputer & 2026–27 Predictions — Title, Top-4 & Relegation Odds`,
+    description: `${league.name} 2026–27 supercomputer forecast updated daily from 5,000 Monte Carlo simulations: projected points, title odds, top-4 and relegation probabilities for every club.`,
+    alternates: {
+      canonical: `/league/${league.slug}/`,
+      languages: {
+        en: `/league/${league.slug}/`,
+        es: `/es/ligas/${league.slug}/`,
+      },
+    },
   };
 }
 

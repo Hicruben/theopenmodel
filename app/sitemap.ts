@@ -15,6 +15,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE}/`, changeFrequency: "daily", priority: 1, lastModified: now },
     { url: `${SITE}/predictions/today/`, changeFrequency: "daily", priority: 0.95, lastModified: now },
     { url: `${SITE}/predictions/weekend/`, changeFrequency: "daily", priority: 0.95, lastModified: now },
+    { url: `${SITE}/es/`, changeFrequency: "daily", priority: 0.9, lastModified: now },
+    { url: `${SITE}/es/predicciones/hoy/`, changeFrequency: "daily", priority: 0.9, lastModified: now },
+    { url: `${SITE}/es/predicciones/fin-de-semana/`, changeFrequency: "daily", priority: 0.9, lastModified: now },
     { url: `${SITE}/matches/`, changeFrequency: "daily", priority: 0.9, lastModified: now },
     { url: `${SITE}/scores/`, changeFrequency: "daily", priority: 0.85, lastModified: now },
     { url: `${SITE}/tools/`, changeFrequency: "weekly", priority: 0.8 },
@@ -37,6 +40,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE}/league/${l.slug}/table/`, changeFrequency: "daily" as const, priority: 0.85, lastModified: now },
     { url: `${SITE}/league/${l.slug}/fixtures/`, changeFrequency: "daily" as const, priority: 0.7, lastModified: now },
     { url: `${SITE}/league/${l.slug}/scorers/`, changeFrequency: "weekly" as const, priority: 0.65 },
+    { url: `${SITE}/es/ligas/${l.slug}/`, changeFrequency: "daily" as const, priority: 0.85, lastModified: now },
   ]);
   const teams = LEAGUES.flatMap((l) => leagueClubs(l)).map((c) => ({
     url: `${SITE}/team/${c.slug}/`, changeFrequency: "daily" as const, priority: 0.6, lastModified: now,

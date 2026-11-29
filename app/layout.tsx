@@ -74,10 +74,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               <h4>Explore</h4>
               <ul>
                 <li><Link href="/">Today&apos;s football</Link></li>
+                <li><Link href="/predictions/today/">Today&apos;s predictions</Link></li>
+                <li><Link href="/predictions/weekend/">Weekend predictions</Link></li>
                 <li><Link href="/matches/">Match predictions</Link></li>
                 <li><Link href="/leagues/">Leagues</Link></li>
                 <li><Link href="/news/">Football news</Link></li>
                 <li><Link href="/tools/">Football tools</Link></li>
+                <li><Link href="/tools/parlay/">Parlay reality check</Link></li>
                 <li><Link href="/tools/scenario/">What-if season simulator</Link></li>
                 <li><Link href="/clearest-calls/">Most confident predictions</Link></li>
                 <li><Link href="/movers/">Teams getting stronger or weaker</Link></li>
@@ -96,6 +99,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <li><a href="https://github.com/Hicruben/world-cup-2026-prediction-model">GitHub (open source)</a></li>
                 <li><a href="https://t.me/world26ai">Telegram</a></li>
                 <li><Link href="/world-cup-2026/">World Cup 2026 archive</Link></li>
+                <li><Link href="/es/">Español (Predicciones)</Link></li>
               </ul>
             </div>
           </div>

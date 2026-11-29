@@ -16,8 +16,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const league = leagueBySlug(slug);
   if (!league) return {};
   return {
-    title: `${league.name} table 2026-27 — predicted final standings`,
-    description: `${league.name} 2026-27 predicted final table: projected points, finishing position and title / top-4 / relegation probability for every club, from 5,000 season simulations. Switches to the live table once the season starts.`,
+    title: `${league.name} Predicted Table 2026–27 — Supercomputer Standings & Points`,
+    description: `${league.name} 2026–27 supercomputer predicted final table: expected points, finishing rank, title, top-4 and relegation probabilities from 5,000 daily simulations.`,
+    alternates: {
+      canonical: `/league/${league.slug}/table/`,
+      languages: {
+        en: `/league/${league.slug}/table/`,
+        es: `/es/ligas/${league.slug}/`,
+      },
+    },
   };
 }
 

@@ -11,7 +11,13 @@ export const metadata = {
   title: "Today's Football Predictions — Win Probabilities, Scores & Fair Odds",
   description:
     "Daily updated statistical football predictions for today's top-five-league matches: Elo → Dixon-Coles win probabilities, most likely scores, BTTS, Over 2.5 and fair odds.",
-  alternates: { canonical: "/predictions/today/" },
+  alternates: {
+    canonical: "/predictions/today/",
+    languages: {
+      en: "/predictions/today/",
+      es: "/es/predicciones/hoy/",
+    },
+  },
 };
 
 export default function TodayPredictionsPage() {

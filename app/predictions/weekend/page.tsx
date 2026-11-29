@@ -11,7 +11,13 @@ export const metadata = {
   title: "Weekend Football Predictions — Saturday & Sunday Win % and Fair Odds",
   description:
     "Full weekend football predictions across the Premier League, La Liga, Serie A, Bundesliga and Ligue 1. Model win probabilities, upset watch, Over 2.5 goals and break-even fair odds.",
-  alternates: { canonical: "/predictions/weekend/" },
+  alternates: {
+    canonical: "/predictions/weekend/",
+    languages: {
+      en: "/predictions/weekend/",
+      es: "/es/predicciones/fin-de-semana/",
+    },
+  },
 };
 
 function isWeekendDay(iso: string): boolean {
