@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "license": "CC BY 4.0 — link to theopenmodel.com",
  "description": "Every match prediction published before kickoff, with the result once played. lockedOn is the date the prediction was committed to this repository; the git history of data/snapshots/ is the independent proof it preceded the match.",
- "scored": 249,
- "pending": 106,
+ "scored": 294,
+ "pending": 61,
  "rows": [
   {
    "id": 1570333,
@@ -4750,10 +4750,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 2,
+   "ag": 2,
+   "actual": "draw",
+   "correct": false
   },
   {
    "id": 1575237,
@@ -4769,10 +4769,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 3,
+   "ag": 3,
+   "actual": "draw",
+   "correct": false
   },
   {
    "id": 1575234,
@@ -4788,10 +4788,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 2,
+   "ag": 1,
+   "actual": "home",
+   "correct": true
   },
   {
    "id": 1575230,
@@ -4807,10 +4807,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 1,
+   "ag": 2,
+   "actual": "away",
+   "correct": false
   },
   {
    "id": 1575232,
@@ -4826,10 +4826,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 0,
+   "ag": 4,
+   "actual": "away",
+   "correct": false
   },
   {
    "id": 1575231,
@@ -4845,10 +4845,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 2,
+   "ag": 2,
+   "actual": "draw",
+   "correct": false
   },
   {
    "id": 1575235,
@@ -4864,10 +4864,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "away",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 0,
+   "ag": 0,
+   "actual": "draw",
+   "correct": false
   },
   {
    "id": 1575238,
@@ -4883,10 +4883,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 8,
+   "ag": 1,
+   "actual": "home",
+   "correct": true
   },
   {
    "id": 1575236,
@@ -4902,10 +4902,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 5,
+   "ag": 0,
+   "actual": "home",
+   "correct": true
   },
   {
    "id": 1557484,
@@ -4921,10 +4921,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 0,
+   "ag": 4,
+   "actual": "away",
+   "correct": false
   },
   {
    "id": 1557481,
@@ -4940,10 +4940,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "away",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 1,
+   "ag": 2,
+   "actual": "away",
+   "correct": true
   },
   {
    "id": 1557477,
@@ -4959,10 +4959,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 2,
+   "ag": 2,
+   "actual": "draw",
+   "correct": false
   },
   {
    "id": 1557480,
@@ -4978,10 +4978,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "away",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 1,
+   "ag": 1,
+   "actual": "draw",
+   "correct": false
   },
   {
    "id": 1557478,
@@ -4997,10 +4997,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 0,
+   "ag": 1,
+   "actual": "away",
+   "correct": false
   },
   {
    "id": 1557479,
@@ -5016,10 +5016,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 2,
+   "ag": 3,
+   "actual": "away",
+   "correct": false
   },
   {
    "id": 1557482,
@@ -5035,10 +5035,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "away",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 2,
+   "ag": 2,
+   "actual": "draw",
+   "correct": false
   },
   {
    "id": 1557483,
@@ -5054,10 +5054,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 3,
+   "ag": 0,
+   "actual": "home",
+   "correct": true
   },
   {
    "id": 1557485,
@@ -5073,10 +5073,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 3,
+   "ag": 2,
+   "actual": "home",
+   "correct": true
   },
   {
    "id": 1557486,
@@ -5092,10 +5092,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "away",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 0,
+   "ag": 2,
+   "actual": "away",
+   "correct": true
   },
   {
    "id": 1552828,
@@ -5111,10 +5111,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "away",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 2,
+   "ag": 5,
+   "actual": "away",
+   "correct": true
   },
   {
    "id": 1552833,
@@ -5130,10 +5130,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 1,
+   "ag": 3,
+   "actual": "away",
+   "correct": false
   },
   {
    "id": 1552834,
@@ -5149,10 +5149,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 4,
+   "ag": 1,
+   "actual": "home",
+   "correct": true
   },
   {
    "id": 1552835,
@@ -5168,10 +5168,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 2,
+   "ag": 0,
+   "actual": "home",
+   "correct": true
   },
   {
    "id": 1552836,
@@ -5187,10 +5187,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 3,
+   "ag": 2,
+   "actual": "home",
+   "correct": true
   },
   {
    "id": 1552830,
@@ -5206,10 +5206,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 1,
+   "ag": 0,
+   "actual": "home",
+   "correct": true
   },
   {
    "id": 1552829,
@@ -5225,10 +5225,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "away",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 0,
+   "ag": 2,
+   "actual": "away",
+   "correct": true
   },
   {
    "id": 1552831,
@@ -5244,10 +5244,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "away",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 1,
+   "ag": 3,
+   "actual": "away",
+   "correct": true
   },
   {
    "id": 1552832,
@@ -5263,10 +5263,10 @@
    },
    "lockedOn": "2026-11-28",
    "pick": "away",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 2,
+   "ag": 1,
+   "actual": "home",
+   "correct": false
   },
   {
    "id": 1570472,
@@ -5282,10 +5282,10 @@
    },
    "lockedOn": "2026-11-29",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 1,
+   "ag": 1,
+   "actual": "draw",
+   "correct": false
   },
   {
    "id": 1570469,
@@ -5301,10 +5301,10 @@
    },
    "lockedOn": "2026-11-29",
    "pick": "away",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 3,
+   "ag": 4,
+   "actual": "away",
+   "correct": true
   },
   {
    "id": 1570464,
@@ -5320,10 +5320,10 @@
    },
    "lockedOn": "2026-11-29",
    "pick": "away",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 1,
+   "ag": 2,
+   "actual": "away",
+   "correct": true
   },
   {
    "id": 1570468,
@@ -5339,10 +5339,10 @@
    },
    "lockedOn": "2026-11-29",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 1,
+   "ag": 3,
+   "actual": "away",
+   "correct": false
   },
   {
    "id": 1570467,
@@ -5377,10 +5377,10 @@
    },
    "lockedOn": "2026-11-29",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 1,
+   "ag": 2,
+   "actual": "away",
+   "correct": false
   },
   {
    "id": 1570463,
@@ -5396,10 +5396,10 @@
    },
    "lockedOn": "2026-11-29",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 0,
+   "ag": 1,
+   "actual": "away",
+   "correct": false
   },
   {
    "id": 1570465,
@@ -5415,10 +5415,10 @@
    },
    "lockedOn": "2026-11-29",
    "pick": "away",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 1,
+   "ag": 5,
+   "actual": "away",
+   "correct": true
   },
   {
    "id": 1570471,
@@ -5434,10 +5434,10 @@
    },
    "lockedOn": "2026-11-29",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 2,
+   "ag": 4,
+   "actual": "away",
+   "correct": false
   },
   {
    "id": 1570466,
@@ -5453,10 +5453,10 @@
    },
    "lockedOn": "2026-11-29",
    "pick": "away",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 2,
+   "ag": 3,
+   "actual": "away",
+   "correct": true
   },
   {
    "id": 1550213,
@@ -5472,10 +5472,10 @@
    },
    "lockedOn": "2026-11-29",
    "pick": "away",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 0,
+   "ag": 0,
+   "actual": "draw",
+   "correct": false
   },
   {
    "id": 1550208,
@@ -5510,10 +5510,10 @@
    },
    "lockedOn": "2026-11-29",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 1,
+   "ag": 0,
+   "actual": "home",
+   "correct": true
   },
   {
    "id": 1550207,
@@ -5529,10 +5529,10 @@
    },
    "lockedOn": "2026-11-29",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 4,
+   "ag": 0,
+   "actual": "home",
+   "correct": true
   },
   {
    "id": 1550214,
@@ -5548,10 +5548,10 @@
    },
    "lockedOn": "2026-11-29",
    "pick": "away",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 1,
+   "ag": 2,
+   "actual": "away",
+   "correct": true
   },
   {
    "id": 1550211,
@@ -5567,10 +5567,10 @@
    },
    "lockedOn": "2026-11-29",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 4,
+   "ag": 0,
+   "actual": "home",
+   "correct": true
   },
   {
    "id": 1550210,
@@ -5586,10 +5586,10 @@
    },
    "lockedOn": "2026-11-29",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 3,
+   "ag": 0,
+   "actual": "home",
+   "correct": true
   },
   {
    "id": 1550216,
@@ -5605,10 +5605,10 @@
    },
    "lockedOn": "2026-11-29",
    "pick": "away",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 0,
+   "ag": 0,
+   "actual": "draw",
+   "correct": false
   },
   {
    "id": 1550212,
@@ -5643,10 +5643,10 @@
    },
    "lockedOn": "2026-11-29",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 3,
+   "ag": 0,
+   "actual": "home",
+   "correct": true
   },
   {
    "id": 1557495,
@@ -5656,11 +5656,11 @@
    "home": "Newcastle",
    "away": "Man United",
    "p": {
-    "h": 0.3939,
-    "d": 0.284,
-    "a": 0.3222
+    "h": 0.4347,
+    "d": 0.2806,
+    "a": 0.2847
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5675,11 +5675,11 @@
    "home": "Bournemouth",
    "away": "Brighton",
    "p": {
-    "h": 0.4068,
-    "d": 0.2831,
-    "a": 0.31
+    "h": 0.4341,
+    "d": 0.2806,
+    "a": 0.2853
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5694,11 +5694,11 @@
    "home": "Liverpool",
    "away": "Sunderland",
    "p": {
-    "h": 0.6776,
-    "d": 0.2169,
-    "a": 0.1055
+    "h": 0.6916,
+    "d": 0.2111,
+    "a": 0.0973
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5713,11 +5713,11 @@
    "home": "Tottenham",
    "away": "Fulham",
    "p": {
-    "h": 0.4115,
-    "d": 0.2828,
-    "a": 0.3057
+    "h": 0.4395,
+    "d": 0.28,
+    "a": 0.2805
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5732,11 +5732,11 @@
    "home": "Chelsea",
    "away": "Crystal Palace",
    "p": {
-    "h": 0.5151,
-    "d": 0.2675,
-    "a": 0.2175
+    "h": 0.5223,
+    "d": 0.2659,
+    "a": 0.2118
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5751,11 +5751,11 @@
    "home": "Man City",
    "away": "Leeds",
    "p": {
-    "h": 0.5669,
-    "d": 0.2548,
-    "a": 0.1783
+    "h": 0.5638,
+    "d": 0.2556,
+    "a": 0.1806
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5770,11 +5770,11 @@
    "home": "Brentford",
    "away": "Arsenal",
    "p": {
-    "h": 0.1904,
-    "d": 0.2592,
-    "a": 0.5504
+    "h": 0.2135,
+    "d": 0.2664,
+    "a": 0.5201
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -5789,11 +5789,11 @@
    "home": "Hull",
    "away": "Forest",
    "p": {
-    "h": 0.223,
-    "d": 0.2689,
-    "a": 0.5081
+    "h": 0.2287,
+    "d": 0.2704,
+    "a": 0.501
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -5808,11 +5808,11 @@
    "home": "Aston Villa",
    "away": "Everton",
    "p": {
-    "h": 0.5188,
-    "d": 0.2667,
-    "a": 0.2145
+    "h": 0.5107,
+    "d": 0.2684,
+    "a": 0.2209
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5827,11 +5827,11 @@
    "home": "Coventry",
    "away": "Ipswich",
    "p": {
-    "h": 0.4412,
-    "d": 0.2798,
-    "a": 0.2789
+    "h": 0.427,
+    "d": 0.2814,
+    "a": 0.2916
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5846,11 +5846,11 @@
    "home": "Bayern",
    "away": "Paderborn",
    "p": {
-    "h": 0.8647,
-    "d": 0.1144,
-    "a": 0.0209
+    "h": 0.8581,
+    "d": 0.1198,
+    "a": 0.0221
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5865,11 +5865,11 @@
    "home": "Freiburg",
    "away": "Hoffenheim",
    "p": {
-    "h": 0.5225,
-    "d": 0.2658,
-    "a": 0.2116
+    "h": 0.5496,
+    "d": 0.2594,
+    "a": 0.191
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5884,11 +5884,11 @@
    "home": "Leverkusen",
    "away": "Gladbach",
    "p": {
-    "h": 0.6696,
-    "d": 0.2202,
-    "a": 0.1102
+    "h": 0.6806,
+    "d": 0.2157,
+    "a": 0.1037
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5903,11 +5903,11 @@
    "home": "Frankfurt",
    "away": "Werder",
    "p": {
-    "h": 0.4217,
-    "d": 0.2819,
-    "a": 0.2964
+    "h": 0.4314,
+    "d": 0.2809,
+    "a": 0.2877
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5922,11 +5922,11 @@
    "home": "Augsburg",
    "away": "Koeln",
    "p": {
-    "h": 0.5041,
-    "d": 0.2697,
-    "a": 0.2262
+    "h": 0.5135,
+    "d": 0.2678,
+    "a": 0.2187
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5941,11 +5941,11 @@
    "home": "RB Leipzig",
    "away": "Mainz",
    "p": {
-    "h": 0.6092,
-    "d": 0.242,
-    "a": 0.1487
+    "h": 0.6024,
+    "d": 0.2442,
+    "a": 0.1534
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5960,11 +5960,11 @@
    "home": "Schalke",
    "away": "Dortmund",
    "p": {
-    "h": 0.0913,
-    "d": 0.2066,
-    "a": 0.7021
+    "h": 0.0894,
+    "d": 0.2051,
+    "a": 0.7055
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -5979,11 +5979,11 @@
    "home": "Union Berlin",
    "away": "Hamburg",
    "p": {
-    "h": 0.4088,
-    "d": 0.283,
-    "a": 0.3082
+    "h": 0.392,
+    "d": 0.2841,
+    "a": 0.324
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5998,11 +5998,11 @@
    "home": "Elversberg",
    "away": "Stuttgart",
    "p": {
-    "h": 0.2129,
-    "d": 0.2662,
-    "a": 0.5208
+    "h": 0.2019,
+    "d": 0.2629,
+    "a": 0.5352
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6017,11 +6017,11 @@
    "home": "Man United",
    "away": "Coventry",
    "p": {
-    "h": 0.6064,
-    "d": 0.2429,
-    "a": 0.1507
+    "h": 0.5904,
+    "d": 0.248,
+    "a": 0.1616
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6036,11 +6036,11 @@
    "home": "Newcastle",
    "away": "Sunderland",
    "p": {
-    "h": 0.5312,
-    "d": 0.2639,
-    "a": 0.2049
+    "h": 0.5654,
+    "d": 0.2552,
+    "a": 0.1794
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6055,11 +6055,11 @@
    "home": "Bournemouth",
    "away": "Hull",
    "p": {
-    "h": 0.7375,
-    "d": 0.1903,
-    "a": 0.0723
+    "h": 0.7314,
+    "d": 0.1932,
+    "a": 0.0754
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6074,11 +6074,11 @@
    "home": "Everton",
    "away": "Fulham",
    "p": {
-    "h": 0.4238,
-    "d": 0.2817,
-    "a": 0.2945
+    "h": 0.437,
+    "d": 0.2803,
+    "a": 0.2827
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6093,11 +6093,11 @@
    "home": "Tottenham",
    "away": "Arsenal",
    "p": {
-    "h": 0.1348,
-    "d": 0.2349,
-    "a": 0.6304
+    "h": 0.1495,
+    "d": 0.2424,
+    "a": 0.6081
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6112,11 +6112,11 @@
    "home": "Chelsea",
    "away": "Liverpool",
    "p": {
-    "h": 0.2771,
-    "d": 0.2796,
-    "a": 0.4434
+    "h": 0.2699,
+    "d": 0.2785,
+    "a": 0.4516
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6131,11 +6131,11 @@
    "home": "Brentford",
    "away": "Man City",
    "p": {
-    "h": 0.2936,
-    "d": 0.2816,
-    "a": 0.4248
+    "h": 0.311,
+    "d": 0.2832,
+    "a": 0.4058
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6150,11 +6150,11 @@
    "home": "Leeds",
    "away": "Ipswich",
    "p": {
-    "h": 0.642,
-    "d": 0.2307,
-    "a": 0.1273
+    "h": 0.6448,
+    "d": 0.2297,
+    "a": 0.1255
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6169,11 +6169,11 @@
    "home": "Forest",
    "away": "Brighton",
    "p": {
-    "h": 0.2938,
-    "d": 0.2816,
-    "a": 0.4246
+    "h": 0.3186,
+    "d": 0.2837,
+    "a": 0.3977
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6188,11 +6188,11 @@
    "home": "Aston Villa",
    "away": "Crystal Palace",
    "p": {
-    "h": 0.604,
-    "d": 0.2437,
-    "a": 0.1523
+    "h": 0.6161,
+    "d": 0.2398,
+    "a": 0.1442
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6207,11 +6207,11 @@
    "home": "Lille",
    "away": "Auxerre",
    "p": {
-    "h": 0.6187,
-    "d": 0.2389,
-    "a": 0.1424
+    "h": 0.6154,
+    "d": 0.24,
+    "a": 0.1446
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6226,11 +6226,11 @@
    "home": "Marseille",
    "away": "Nice",
    "p": {
-    "h": 0.5323,
-    "d": 0.2636,
-    "a": 0.2041
+    "h": 0.5353,
+    "d": 0.2629,
+    "a": 0.2018
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6245,11 +6245,11 @@
    "home": "Monaco",
    "away": "Angers",
    "p": {
-    "h": 0.6599,
-    "d": 0.224,
-    "a": 0.1161
+    "h": 0.693,
+    "d": 0.2105,
+    "a": 0.0965
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6264,11 +6264,11 @@
    "home": "Rennes",
    "away": "Brest",
    "p": {
-    "h": 0.4556,
-    "d": 0.278,
-    "a": 0.2665
+    "h": 0.4339,
+    "d": 0.2807,
+    "a": 0.2855
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6283,11 +6283,11 @@
    "home": "Strasbourg",
    "away": "Lorient",
    "p": {
-    "h": 0.4397,
-    "d": 0.28,
-    "a": 0.2803
+    "h": 0.4563,
+    "d": 0.2779,
+    "a": 0.2659
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6302,11 +6302,11 @@
    "home": "Toulouse",
    "away": "Paris SG",
    "p": {
-    "h": 0.11,
-    "d": 0.22,
-    "a": 0.67
+    "h": 0.1147,
+    "d": 0.223,
+    "a": 0.6623
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6321,11 +6321,11 @@
    "home": "Troyes",
    "away": "Lyon",
    "p": {
-    "h": 0.1732,
-    "d": 0.2528,
-    "a": 0.5741
+    "h": 0.1815,
+    "d": 0.256,
+    "a": 0.5626
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6340,11 +6340,11 @@
    "home": "Paris FC",
    "away": "Le Mans",
    "p": {
-    "h": 0.6322,
-    "d": 0.2342,
-    "a": 0.1335
+    "h": 0.6043,
+    "d": 0.2436,
+    "a": 0.1521
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6359,11 +6359,11 @@
    "home": "Lens",
    "away": "Le Havre",
    "p": {
-    "h": 0.6861,
-    "d": 0.2134,
-    "a": 0.1004
+    "h": 0.7097,
+    "d": 0.2032,
+    "a": 0.0871
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6378,11 +6378,11 @@
    "home": "Barcelona",
    "away": "Celta",
    "p": {
-    "h": 0.797,
-    "d": 0.1591,
-    "a": 0.0439
+    "h": 0.8106,
+    "d": 0.1513,
+    "a": 0.0381
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6397,11 +6397,11 @@
    "home": "Atletico",
    "away": "Betis",
    "p": {
-    "h": 0.5248,
-    "d": 0.2653,
-    "a": 0.2099
+    "h": 0.5488,
+    "d": 0.2596,
+    "a": 0.1917
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6416,11 +6416,11 @@
    "home": "Bilbao",
    "away": "Real Madrid",
    "p": {
-    "h": 0.139,
-    "d": 0.2371,
-    "a": 0.6238
+    "h": 0.159,
+    "d": 0.2468,
+    "a": 0.5942
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6435,11 +6435,11 @@
    "home": "Villarreal",
    "away": "Sociedad",
    "p": {
-    "h": 0.4681,
-    "d": 0.2761,
-    "a": 0.2557
+    "h": 0.5032,
+    "d": 0.2699,
+    "a": 0.2268
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6454,11 +6454,11 @@
    "home": "Sevilla",
    "away": "Malaga",
    "p": {
-    "h": 0.5751,
-    "d": 0.2525,
-    "a": 0.1724
+    "h": 0.6065,
+    "d": 0.2429,
+    "a": 0.1506
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6473,11 +6473,11 @@
    "home": "Alaves",
    "away": "Espanyol",
    "p": {
-    "h": 0.4323,
-    "d": 0.2808,
-    "a": 0.2868
+    "h": 0.4537,
+    "d": 0.2782,
+    "a": 0.2681
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6492,11 +6492,11 @@
    "home": "Getafe",
    "away": "Valencia",
    "p": {
-    "h": 0.3723,
-    "d": 0.2848,
-    "a": 0.3429
+    "h": 0.3758,
+    "d": 0.2847,
+    "a": 0.3395
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6511,11 +6511,11 @@
    "home": "Osasuna",
    "away": "Elche",
    "p": {
-    "h": 0.4059,
-    "d": 0.2832,
-    "a": 0.3109
+    "h": 0.4155,
+    "d": 0.2824,
+    "a": 0.302
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6530,11 +6530,11 @@
    "home": "Rayo Vallecano",
    "away": "Levante",
    "p": {
-    "h": 0.4569,
-    "d": 0.2778,
-    "a": 0.2653
+    "h": 0.4976,
+    "d": 0.271,
+    "a": 0.2314
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6549,11 +6549,11 @@
    "home": "Santander",
    "away": "Depor",
    "p": {
-    "h": 0.4372,
-    "d": 0.2803,
-    "a": 0.2825
+    "h": 0.4651,
+    "d": 0.2766,
+    "a": 0.2583
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6568,11 +6568,11 @@
    "home": "Lazio",
    "away": "Atalanta",
    "p": {
-    "h": 0.5104,
-    "d": 0.2685,
-    "a": 0.2212
+    "h": 0.5186,
+    "d": 0.2667,
+    "a": 0.2147
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6587,11 +6587,11 @@
    "home": "Milan",
    "away": "Parma",
    "p": {
-    "h": 0.6901,
-    "d": 0.2118,
-    "a": 0.0982
+    "h": 0.7027,
+    "d": 0.2063,
+    "a": 0.091
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6606,11 +6606,11 @@
    "home": "Napoli",
    "away": "Lecce",
    "p": {
-    "h": 0.6758,
-    "d": 0.2177,
-    "a": 0.1066
+    "h": 0.6713,
+    "d": 0.2195,
+    "a": 0.1092
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6625,11 +6625,11 @@
    "home": "Genoa",
    "away": "Torino",
    "p": {
-    "h": 0.4327,
-    "d": 0.2808,
-    "a": 0.2865
+    "h": 0.4353,
+    "d": 0.2805,
+    "a": 0.2842
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6644,11 +6644,11 @@
    "home": "Juventus",
    "away": "Udinese",
    "p": {
-    "h": 0.6402,
-    "d": 0.2314,
-    "a": 0.1285
+    "h": 0.6143,
+    "d": 0.2404,
+    "a": 0.1453
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6663,11 +6663,11 @@
    "home": "Bologna",
    "away": "Roma",
    "p": {
-    "h": 0.2523,
-    "d": 0.2755,
-    "a": 0.4722
+    "h": 0.2454,
+    "d": 0.2741,
+    "a": 0.4805
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6682,11 +6682,11 @@
    "home": "Fiorentina",
    "away": "Cagliari",
    "p": {
-    "h": 0.4354,
-    "d": 0.2805,
-    "a": 0.2841
+    "h": 0.4243,
+    "d": 0.2816,
+    "a": 0.2941
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6701,11 +6701,11 @@
    "home": "Frosinone",
    "away": "Inter",
    "p": {
-    "h": 0.1357,
-    "d": 0.2354,
-    "a": 0.629
+    "h": 0.1409,
+    "d": 0.2381,
+    "a": 0.621
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6720,11 +6720,11 @@
    "home": "Venezia",
    "away": "Sassuolo",
    "p": {
-    "h": 0.3882,
-    "d": 0.2842,
-    "a": 0.3276
+    "h": 0.3872,
+    "d": 0.2843,
+    "a": 0.3285
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6739,11 +6739,11 @@
    "home": "Monza",
    "away": "Como",
    "p": {
-    "h": 0.1574,
-    "d": 0.2461,
-    "a": 0.5965
+    "h": 0.1442,
+    "d": 0.2398,
+    "a": 0.616
    },
-   "lockedOn": "2026-11-29",
+   "lockedOn": "2026-11-30",
    "pick": "away",
    "hg": null,
    "ag": null,
