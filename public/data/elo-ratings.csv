@@ -1,26 +1,26 @@
 league,slug,club,elo
-premier-league,arsenal,"Arsenal",2067.5
-premier-league,man-city,"Man City",1971.8
-premier-league,aston-villa,"Aston Villa",1886.6
-premier-league,man-united,"Man United",1811.5
-premier-league,liverpool,"Liverpool",1937.3
-premier-league,bournemouth,"Bournemouth",1899.9
-premier-league,brighton,"Brighton",1882.9
-premier-league,newcastle,"Newcastle",1829
-premier-league,brentford,"Brentford",1881.3
-premier-league,chelsea,"Chelsea",1808.1
-premier-league,forest,"Forest",1799.3
+premier-league,arsenal,"Arsenal",2064.1
+premier-league,man-city,"Man City",1979.3
+premier-league,aston-villa,"Aston Villa",1892.6
+premier-league,man-united,"Man United",1803.9
+premier-league,liverpool,"Liverpool",1940.3
+premier-league,bournemouth,"Bournemouth",1897.6
+premier-league,brighton,"Brighton",1885.3
+premier-league,newcastle,"Newcastle",1836.7
+premier-league,brentford,"Brentford",1884.7
+premier-league,chelsea,"Chelsea",1813.9
+premier-league,forest,"Forest",1796.3
 premier-league,fulham,"Fulham",1786.3
-premier-league,crystal-palace,"Crystal Palace",1717.6
-premier-league,everton,"Everton",1805.7
-premier-league,leeds,"Leeds",1846.8
+premier-league,crystal-palace,"Crystal Palace",1711.8
+premier-league,everton,"Everton",1799.7
+premier-league,leeds,"Leeds",1839.3
 premier-league,tottenham,"Tottenham",1807.8
-premier-league,sunderland,"Sunderland",1702.6
-premier-league,coventry,"Coventry",1664.2
-premier-league,ipswich,"Ipswich",1653.2
-premier-league,hull,"Hull",1629
+premier-league,sunderland,"Sunderland",1699.6
+premier-league,coventry,"Coventry",1675.9
+premier-league,ipswich,"Ipswich",1641.4
+premier-league,hull,"Hull",1632
 la-liga,barcelona,"Barcelona",2006.8
-la-liga,real-madrid,"Real Madrid",1939.1
+la-liga,real-madrid,"Real Madrid",1947.9
 la-liga,atletico,"Atletico",1877.1
 la-liga,villarreal,"Villarreal",1743.5
 la-liga,betis,"Betis",1764.6
@@ -28,7 +28,7 @@ la-liga,rayo-vallecano,"Rayo Vallecano",1681.3
 la-liga,celta,"Celta",1657.9
 la-liga,valencia,"Valencia",1654.7
 la-liga,bilbao,"Bilbao",1691.1
-la-liga,sociedad,"Sociedad",1668.8
+la-liga,sociedad,"Sociedad",1660
 la-liga,getafe,"Getafe",1624.1
 la-liga,osasuna,"Osasuna",1620.1
 la-liga,levante,"Levante",1611.3
