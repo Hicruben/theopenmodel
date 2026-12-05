@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "license": "CC BY 4.0 — link to theopenmodel.com",
  "description": "Every match prediction published before kickoff, with the result once played. lockedOn is the date the prediction was committed to this repository; the git history of data/snapshots/ is the independent proof it preceded the match.",
- "scored": 306,
- "pending": 49,
+ "scored": 307,
+ "pending": 75,
  "rows": [
   {
    "id": 1570333,
@@ -5719,10 +5719,10 @@
    },
    "lockedOn": "2026-12-01",
    "pick": "home",
-   "hg": null,
-   "ag": null,
-   "actual": null,
-   "correct": null
+   "hg": 1,
+   "ag": 1,
+   "actual": "draw",
+   "correct": false
   },
   {
    "id": 1557490,
@@ -5850,7 +5850,7 @@
     "d": 0.1198,
     "a": 0.0221
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5869,7 +5869,7 @@
     "d": 0.2594,
     "a": 0.191
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5888,7 +5888,7 @@
     "d": 0.2157,
     "a": 0.1037
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5907,7 +5907,7 @@
     "d": 0.2809,
     "a": 0.2877
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5926,7 +5926,7 @@
     "d": 0.2678,
     "a": 0.2187
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5945,7 +5945,7 @@
     "d": 0.2442,
     "a": 0.1534
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -5964,7 +5964,7 @@
     "d": 0.2051,
     "a": 0.7055
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -5983,7 +5983,7 @@
     "d": 0.2841,
     "a": 0.324
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6002,7 +6002,7 @@
     "d": 0.2629,
     "a": 0.5352
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6021,7 +6021,7 @@
     "d": 0.2546,
     "a": 0.178
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6040,7 +6040,7 @@
     "d": 0.2516,
     "a": 0.1702
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6059,7 +6059,7 @@
     "d": 0.1959,
     "a": 0.0784
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6074,11 +6074,11 @@
    "home": "Everton",
    "away": "Fulham",
    "p": {
-    "h": 0.4298,
-    "d": 0.2811,
-    "a": 0.2891
+    "h": 0.427,
+    "d": 0.2814,
+    "a": 0.2916
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6093,11 +6093,11 @@
    "home": "Tottenham",
    "away": "Arsenal",
    "p": {
-    "h": 0.1523,
-    "d": 0.2437,
-    "a": 0.604
+    "h": 0.1503,
+    "d": 0.2428,
+    "a": 0.6069
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6116,7 +6116,7 @@
     "d": 0.2789,
     "a": 0.4483
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6135,7 +6135,7 @@
     "d": 0.2828,
     "a": 0.4106
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6154,7 +6154,7 @@
     "d": 0.2278,
     "a": 0.1224
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6173,7 +6173,7 @@
     "d": 0.2833,
     "a": 0.404
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6192,7 +6192,7 @@
     "d": 0.235,
     "a": 0.1351
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6211,7 +6211,7 @@
     "d": 0.24,
     "a": 0.1446
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6230,7 +6230,7 @@
     "d": 0.2629,
     "a": 0.2018
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6249,7 +6249,7 @@
     "d": 0.2105,
     "a": 0.0965
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6268,7 +6268,7 @@
     "d": 0.2807,
     "a": 0.2855
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6287,7 +6287,7 @@
     "d": 0.2779,
     "a": 0.2659
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6306,7 +6306,7 @@
     "d": 0.223,
     "a": 0.6623
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6325,7 +6325,7 @@
     "d": 0.256,
     "a": 0.5626
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6344,7 +6344,7 @@
     "d": 0.2436,
     "a": 0.1521
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6363,7 +6363,7 @@
     "d": 0.2032,
     "a": 0.0871
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6382,7 +6382,7 @@
     "d": 0.1513,
     "a": 0.0381
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6401,7 +6401,7 @@
     "d": 0.2596,
     "a": 0.1917
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6420,7 +6420,7 @@
     "d": 0.2435,
     "a": 0.6046
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6439,7 +6439,7 @@
     "d": 0.2677,
     "a": 0.2184
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6458,7 +6458,7 @@
     "d": 0.2429,
     "a": 0.1506
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6477,7 +6477,7 @@
     "d": 0.2779,
     "a": 0.2659
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6496,7 +6496,7 @@
     "d": 0.2846,
     "a": 0.3371
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6515,7 +6515,7 @@
     "d": 0.2824,
     "a": 0.302
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6534,7 +6534,7 @@
     "d": 0.271,
     "a": 0.2314
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6553,7 +6553,7 @@
     "d": 0.2766,
     "a": 0.2583
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6572,7 +6572,7 @@
     "d": 0.2686,
     "a": 0.2216
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6591,7 +6591,7 @@
     "d": 0.2033,
     "a": 0.0872
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6610,7 +6610,7 @@
     "d": 0.2162,
     "a": 0.1043
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6629,7 +6629,7 @@
     "d": 0.2805,
     "a": 0.2842
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6648,7 +6648,7 @@
     "d": 0.2404,
     "a": 0.1453
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6667,7 +6667,7 @@
     "d": 0.2741,
     "a": 0.4805
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6686,7 +6686,7 @@
     "d": 0.2809,
     "a": 0.2875
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6705,7 +6705,7 @@
     "d": 0.2381,
     "a": 0.621
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -6724,7 +6724,7 @@
     "d": 0.2843,
     "a": 0.3285
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -6743,8 +6743,521 @@
     "d": 0.2398,
     "a": 0.616
    },
-   "lockedOn": "2026-12-04",
+   "lockedOn": "2026-12-05",
    "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1575255,
+   "slug": "werder-vs-leverkusen-2026-12-12",
+   "league": "bundesliga",
+   "date": "2026-12-12T14:30:00+00:00",
+   "home": "Werder",
+   "away": "Leverkusen",
+   "p": {
+    "h": 0.2548,
+    "d": 0.276,
+    "a": 0.4692
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1575249,
+   "slug": "gladbach-vs-frankfurt-2026-12-12",
+   "league": "bundesliga",
+   "date": "2026-12-12T14:30:00+00:00",
+   "home": "Gladbach",
+   "away": "Frankfurt",
+   "p": {
+    "h": 0.3054,
+    "d": 0.2827,
+    "a": 0.4119
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1575252,
+   "slug": "mainz-vs-freiburg-2026-12-12",
+   "league": "bundesliga",
+   "date": "2026-12-12T14:30:00+00:00",
+   "home": "Mainz",
+   "away": "Freiburg",
+   "p": {
+    "h": 0.2734,
+    "d": 0.279,
+    "a": 0.4476
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1575250,
+   "slug": "dortmund-vs-augsburg-2026-12-12",
+   "league": "bundesliga",
+   "date": "2026-12-12T14:30:00+00:00",
+   "home": "Dortmund",
+   "away": "Augsburg",
+   "p": {
+    "h": 0.6298,
+    "d": 0.2351,
+    "a": 0.1351
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1575248,
+   "slug": "hoffenheim-vs-bayern-2026-12-12",
+   "league": "bundesliga",
+   "date": "2026-12-12T14:30:00+00:00",
+   "home": "Hoffenheim",
+   "away": "Bayern",
+   "p": {
+    "h": 0.0905,
+    "d": 0.2059,
+    "a": 0.7037
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1575251,
+   "slug": "stuttgart-vs-union-berlin-2026-12-12",
+   "league": "bundesliga",
+   "date": "2026-12-12T14:30:00+00:00",
+   "home": "Stuttgart",
+   "away": "Union Berlin",
+   "p": {
+    "h": 0.618,
+    "d": 0.2391,
+    "a": 0.1429
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1575253,
+   "slug": "hamburg-vs-schalke-2026-12-12",
+   "league": "bundesliga",
+   "date": "2026-12-12T14:30:00+00:00",
+   "home": "Hamburg",
+   "away": "Schalke",
+   "p": {
+    "h": 0.5183,
+    "d": 0.2668,
+    "a": 0.2149
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1575256,
+   "slug": "paderborn-vs-elversberg-2026-12-12",
+   "league": "bundesliga",
+   "date": "2026-12-12T14:30:00+00:00",
+   "home": "Paderborn",
+   "away": "Elversberg",
+   "p": {
+    "h": 0.4332,
+    "d": 0.2807,
+    "a": 0.2861
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1575254,
+   "slug": "koeln-vs-rb-leipzig-2026-12-12",
+   "league": "bundesliga",
+   "date": "2026-12-12T14:30:00+00:00",
+   "home": "Koeln",
+   "away": "RB Leipzig",
+   "p": {
+    "h": 0.195,
+    "d": 0.2607,
+    "a": 0.5443
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557511,
+   "slug": "fulham-vs-brentford-2026-12-12",
+   "league": "premier-league",
+   "date": "2026-12-12T15:00:00+00:00",
+   "home": "Fulham",
+   "away": "Brentford",
+   "p": {
+    "h": 0.305,
+    "d": 0.2827,
+    "a": 0.4122
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557514,
+   "slug": "liverpool-vs-leeds-2026-12-12",
+   "league": "premier-league",
+   "date": "2026-12-12T15:00:00+00:00",
+   "home": "Liverpool",
+   "away": "Leeds",
+   "p": {
+    "h": 0.5349,
+    "d": 0.263,
+    "a": 0.2021
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557507,
+   "slug": "arsenal-vs-bournemouth-2026-12-12",
+   "league": "premier-league",
+   "date": "2026-12-12T15:00:00+00:00",
+   "home": "Arsenal",
+   "away": "Bournemouth",
+   "p": {
+    "h": 0.6131,
+    "d": 0.2407,
+    "a": 0.1461
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557515,
+   "slug": "man-city-vs-chelsea-2026-12-12",
+   "league": "premier-league",
+   "date": "2026-12-12T15:00:00+00:00",
+   "home": "Man City",
+   "away": "Chelsea",
+   "p": {
+    "h": 0.6118,
+    "d": 0.2412,
+    "a": 0.147
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557508,
+   "slug": "brighton-vs-everton-2026-12-12",
+   "league": "premier-league",
+   "date": "2026-12-12T15:00:00+00:00",
+   "home": "Brighton",
+   "away": "Everton",
+   "p": {
+    "h": 0.5164,
+    "d": 0.2672,
+    "a": 0.2164
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557510,
+   "slug": "crystal-palace-vs-man-united-2026-12-12",
+   "league": "premier-league",
+   "date": "2026-12-12T15:00:00+00:00",
+   "home": "Crystal Palace",
+   "away": "Man United",
+   "p": {
+    "h": 0.3093,
+    "d": 0.2831,
+    "a": 0.4077
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557513,
+   "slug": "ipswich-vs-newcastle-2026-12-12",
+   "league": "premier-league",
+   "date": "2026-12-12T15:00:00+00:00",
+   "home": "Ipswich",
+   "away": "Newcastle",
+   "p": {
+    "h": 0.205,
+    "d": 0.2639,
+    "a": 0.5311
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557512,
+   "slug": "hull-vs-tottenham-2026-12-12",
+   "league": "premier-league",
+   "date": "2026-12-12T15:00:00+00:00",
+   "home": "Hull",
+   "away": "Tottenham",
+   "p": {
+    "h": 0.2257,
+    "d": 0.2696,
+    "a": 0.5047
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557516,
+   "slug": "sunderland-vs-forest-2026-12-12",
+   "league": "premier-league",
+   "date": "2026-12-12T15:00:00+00:00",
+   "home": "Sunderland",
+   "away": "Forest",
+   "p": {
+    "h": 0.3043,
+    "d": 0.2826,
+    "a": 0.4131
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557509,
+   "slug": "coventry-vs-aston-villa-2026-12-12",
+   "league": "premier-league",
+   "date": "2026-12-12T15:00:00+00:00",
+   "home": "Coventry",
+   "away": "Aston Villa",
+   "p": {
+    "h": 0.1857,
+    "d": 0.2575,
+    "a": 0.5568
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552846,
+   "slug": "angers-vs-strasbourg-2026-12-12",
+   "league": "ligue-1",
+   "date": "2026-12-12T16:00:00+00:00",
+   "home": "Angers",
+   "away": "Strasbourg",
+   "p": {
+    "h": 0.2285,
+    "d": 0.2703,
+    "a": 0.5012
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552851,
+   "slug": "nice-vs-lens-2026-12-12",
+   "league": "ligue-1",
+   "date": "2026-12-12T16:00:00+00:00",
+   "home": "Nice",
+   "away": "Lens",
+   "p": {
+    "h": 0.291,
+    "d": 0.2813,
+    "a": 0.4277
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552852,
+   "slug": "paris-sg-vs-paris-fc-2026-12-12",
+   "league": "ligue-1",
+   "date": "2026-12-12T16:00:00+00:00",
+   "home": "Paris SG",
+   "away": "Paris FC",
+   "p": {
+    "h": 0.7539,
+    "d": 0.1822,
+    "a": 0.0639
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552853,
+   "slug": "rennes-vs-monaco-2026-12-12",
+   "league": "ligue-1",
+   "date": "2026-12-12T16:00:00+00:00",
+   "home": "Rennes",
+   "away": "Monaco",
+   "p": {
+    "h": 0.3627,
+    "d": 0.2849,
+    "a": 0.3524
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552850,
+   "slug": "lorient-vs-lille-2026-12-12",
+   "league": "ligue-1",
+   "date": "2026-12-12T16:00:00+00:00",
+   "home": "Lorient",
+   "away": "Lille",
+   "p": {
+    "h": 0.2902,
+    "d": 0.2812,
+    "a": 0.4285
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552848,
+   "slug": "brest-vs-troyes-2026-12-12",
+   "league": "ligue-1",
+   "date": "2026-12-12T16:00:00+00:00",
+   "home": "Brest",
+   "away": "Troyes",
+   "p": {
+    "h": 0.6128,
+    "d": 0.2409,
+    "a": 0.1464
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552847,
+   "slug": "auxerre-vs-toulouse-2026-12-12",
+   "league": "ligue-1",
+   "date": "2026-12-12T16:00:00+00:00",
+   "home": "Auxerre",
+   "away": "Toulouse",
+   "p": {
+    "h": 0.3098,
+    "d": 0.2831,
+    "a": 0.4071
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552849,
+   "slug": "le-havre-vs-le-mans-2026-12-12",
+   "league": "ligue-1",
+   "date": "2026-12-12T16:00:00+00:00",
+   "home": "Le Havre",
+   "away": "Le Mans",
+   "p": {
+    "h": 0.3768,
+    "d": 0.2847,
+    "a": 0.3385
+   },
+   "lockedOn": "2026-12-05",
+   "pick": "home",
    "hg": null,
    "ag": null,
    "actual": null,
