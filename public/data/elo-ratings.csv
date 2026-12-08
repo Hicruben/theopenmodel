@@ -1,97 +1,97 @@
 league,slug,club,elo
-premier-league,arsenal,"Arsenal",2064.1
-premier-league,man-city,"Man City",1979.3
-premier-league,aston-villa,"Aston Villa",1892.6
-premier-league,man-united,"Man United",1803.9
-premier-league,liverpool,"Liverpool",1940.3
-premier-league,bournemouth,"Bournemouth",1897.6
-premier-league,brighton,"Brighton",1885.3
-premier-league,newcastle,"Newcastle",1836.7
-premier-league,brentford,"Brentford",1884.7
-premier-league,chelsea,"Chelsea",1813.9
-premier-league,forest,"Forest",1796.3
-premier-league,fulham,"Fulham",1788.7
-premier-league,crystal-palace,"Crystal Palace",1711.8
-premier-league,everton,"Everton",1799.7
-premier-league,leeds,"Leeds",1839.3
-premier-league,tottenham,"Tottenham",1805.4
-premier-league,sunderland,"Sunderland",1699.6
-premier-league,coventry,"Coventry",1675.9
-premier-league,ipswich,"Ipswich",1641.4
-premier-league,hull,"Hull",1632
-la-liga,barcelona,"Barcelona",2006.8
-la-liga,real-madrid,"Real Madrid",1947.9
-la-liga,atletico,"Atletico",1877.1
-la-liga,villarreal,"Villarreal",1743.5
-la-liga,betis,"Betis",1764.6
-la-liga,rayo-vallecano,"Rayo Vallecano",1681.3
-la-liga,celta,"Celta",1657.9
-la-liga,valencia,"Valencia",1654.7
-la-liga,bilbao,"Bilbao",1691.1
-la-liga,sociedad,"Sociedad",1660
-la-liga,getafe,"Getafe",1624.1
-la-liga,osasuna,"Osasuna",1620.1
-la-liga,levante,"Levante",1611.3
-la-liga,alaves,"Alaves",1666.9
-la-liga,espanyol,"Espanyol",1631.3
-la-liga,sevilla,"Sevilla",1672.3
-la-liga,elche,"Elche",1618.8
-la-liga,santander,"Santander",1613.7
-la-liga,malaga,"Malaga",1511.4
-la-liga,depor,"Depor",1570.7
-serie-a,inter,"Inter",1913.5
-serie-a,roma,"Roma",1865.6
-serie-a,napoli,"Napoli",1765.5
-serie-a,juventus,"Juventus",1752.4
-serie-a,atalanta,"Atalanta",1721.7
-serie-a,como,"Como",1810.1
-serie-a,milan,"Milan",1808.1
-serie-a,lazio,"Lazio",1801.9
-serie-a,bologna,"Bologna",1712.3
-serie-a,fiorentina,"Fiorentina",1607.4
-serie-a,udinese,"Udinese",1584.9
-serie-a,torino,"Torino",1608.3
-serie-a,sassuolo,"Sassuolo",1564.8
-serie-a,genoa,"Genoa",1626.3
-serie-a,parma,"Parma",1557.3
-serie-a,venezia,"Venezia",1541.9
-serie-a,cagliari,"Cagliari",1592.5
-serie-a,lecce,"Lecce",1541.6
-serie-a,frosinone,"Frosinone",1642.8
-serie-a,monza,"Monza",1543.7
-bundesliga,bayern,"Bayern",1990.5
-bundesliga,dortmund,"Dortmund",1849.9
-bundesliga,leverkusen,"Leverkusen",1803.1
-bundesliga,stuttgart,"Stuttgart",1744.2
-bundesliga,rb-leipzig,"RB Leipzig",1792.3
-bundesliga,freiburg,"Freiburg",1760.7
-bundesliga,hoffenheim,"Hoffenheim",1647.5
-bundesliga,mainz,"Mainz",1634.9
-bundesliga,frankfurt,"Frankfurt",1673.9
-bundesliga,gladbach,"Gladbach",1578.2
-bundesliga,augsburg,"Augsburg",1669.2
-bundesliga,union-berlin,"Union Berlin",1573.6
-bundesliga,werder,"Werder",1659.2
-bundesliga,hamburg,"Hamburg",1592.4
-bundesliga,koeln,"Koeln",1586
-bundesliga,paderborn,"Paderborn",1561.7
-bundesliga,elversberg,"Elversberg",1545.5
-bundesliga,schalke,"Schalke",1505.2
-ligue-1,paris-sg,"Paris SG",1976.7
-ligue-1,lens,"Lens",1744.6
-ligue-1,lille,"Lille",1747.2
-ligue-1,lyon,"Lyon",1732.7
-ligue-1,monaco,"Monaco",1738.4
-ligue-1,marseille,"Marseille",1736.8
-ligue-1,rennes,"Rennes",1694.2
-ligue-1,strasbourg,"Strasbourg",1673
-ligue-1,toulouse,"Toulouse",1670.4
-ligue-1,lorient,"Lorient",1637.4
-ligue-1,paris-fc,"Paris FC",1684.5
-ligue-1,auxerre,"Auxerre",1578.8
-ligue-1,brest,"Brest",1677.4
-ligue-1,nice,"Nice",1635.5
-ligue-1,le-havre,"Le Havre",1493.6
-ligue-1,angers,"Angers",1502.5
-ligue-1,troyes,"Troyes",1511.2
-ligue-1,le-mans,"Le Mans",1525.5
+premier-league,arsenal,"Arsenal",2059
+premier-league,man-city,"Man City",1978.5
+premier-league,aston-villa,"Aston Villa",1886.5
+premier-league,man-united,"Man United",1811.3
+premier-league,liverpool,"Liverpool",1919.8
+premier-league,bournemouth,"Bournemouth",1871.5
+premier-league,brighton,"Brighton",1884.6
+premier-league,newcastle,"Newcastle",1821.4
+premier-league,brentford,"Brentford",1885.5
+premier-league,chelsea,"Chelsea",1834.5
+premier-league,forest,"Forest",1797
+premier-league,fulham,"Fulham",1790.9
+premier-league,crystal-palace,"Crystal Palace",1717.9
+premier-league,everton,"Everton",1797.5
+premier-league,leeds,"Leeds",1842.9
+premier-league,tottenham,"Tottenham",1810.4
+premier-league,sunderland,"Sunderland",1714.8
+premier-league,coventry,"Coventry",1668.5
+premier-league,ipswich,"Ipswich",1637.8
+premier-league,hull,"Hull",1658.1
+la-liga,barcelona,"Barcelona",2009.7
+la-liga,real-madrid,"Real Madrid",1942.9
+la-liga,atletico,"Atletico",1862.4
+la-liga,villarreal,"Villarreal",1752.7
+la-liga,betis,"Betis",1779.3
+la-liga,rayo-vallecano,"Rayo Vallecano",1687.6
+la-liga,celta,"Celta",1654.9
+la-liga,valencia,"Valencia",1673.9
+la-liga,bilbao,"Bilbao",1695.9
+la-liga,sociedad,"Sociedad",1650.9
+la-liga,getafe,"Getafe",1604.8
+la-liga,osasuna,"Osasuna",1632.2
+la-liga,levante,"Levante",1605
+la-liga,alaves,"Alaves",1664.1
+la-liga,espanyol,"Espanyol",1634.1
+la-liga,sevilla,"Sevilla",1680.9
+la-liga,elche,"Elche",1606.7
+la-liga,santander,"Santander",1600.7
+la-liga,malaga,"Malaga",1502.8
+la-liga,depor,"Depor",1583.7
+serie-a,inter,"Inter",1908.2
+serie-a,roma,"Roma",1853.1
+serie-a,napoli,"Napoli",1748.7
+serie-a,juventus,"Juventus",1760.2
+serie-a,atalanta,"Atalanta",1725.7
+serie-a,como,"Como",1787.2
+serie-a,milan,"Milan",1810.9
+serie-a,lazio,"Lazio",1798
+serie-a,bologna,"Bologna",1724.8
+serie-a,fiorentina,"Fiorentina",1619
+serie-a,udinese,"Udinese",1577.1
+serie-a,torino,"Torino",1610.7
+serie-a,sassuolo,"Sassuolo",1556
+serie-a,genoa,"Genoa",1624
+serie-a,parma,"Parma",1554.5
+serie-a,venezia,"Venezia",1550.7
+serie-a,cagliari,"Cagliari",1580.9
+serie-a,lecce,"Lecce",1558.4
+serie-a,frosinone,"Frosinone",1648.1
+serie-a,monza,"Monza",1566.5
+bundesliga,bayern,"Bayern",1991.6
+bundesliga,dortmund,"Dortmund",1853.2
+bundesliga,leverkusen,"Leverkusen",1807.8
+bundesliga,stuttgart,"Stuttgart",1720.3
+bundesliga,rb-leipzig,"RB Leipzig",1768.8
+bundesliga,freiburg,"Freiburg",1756
+bundesliga,hoffenheim,"Hoffenheim",1652.2
+bundesliga,mainz,"Mainz",1658.4
+bundesliga,frankfurt,"Frankfurt",1681.6
+bundesliga,gladbach,"Gladbach",1573.4
+bundesliga,augsburg,"Augsburg",1678.1
+bundesliga,union-berlin,"Union Berlin",1562.3
+bundesliga,werder,"Werder",1651.5
+bundesliga,hamburg,"Hamburg",1603.7
+bundesliga,koeln,"Koeln",1577
+bundesliga,paderborn,"Paderborn",1560.6
+bundesliga,elversberg,"Elversberg",1569.4
+bundesliga,schalke,"Schalke",1501.8
+ligue-1,paris-sg,"Paris SG",1982.7
+ligue-1,lens,"Lens",1727.3
+ligue-1,lille,"Lille",1741.3
+ligue-1,lyon,"Lyon",1738.4
+ligue-1,monaco,"Monaco",1741.4
+ligue-1,marseille,"Marseille",1742.4
+ligue-1,rennes,"Rennes",1701.9
+ligue-1,strasbourg,"Strasbourg",1653.7
+ligue-1,toulouse,"Toulouse",1664.4
+ligue-1,lorient,"Lorient",1656.7
+ligue-1,paris-fc,"Paris FC",1678.8
+ligue-1,auxerre,"Auxerre",1584.7
+ligue-1,brest,"Brest",1669.7
+ligue-1,nice,"Nice",1630
+ligue-1,le-havre,"Le Havre",1510.8
+ligue-1,angers,"Angers",1499.5
+ligue-1,troyes,"Troyes",1505.4
+ligue-1,le-mans,"Le Mans",1531.2
