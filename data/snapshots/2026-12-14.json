@@ -1,0 +1,1442 @@
+{
+ "date": "2026-12-14",
+ "generatedAt": "2026-12-14T19:56:31.153Z",
+ "note": "Season forecast as published on this date. 5,000 Monte Carlo runs per league from ClubElo ratings. `matches` locks the match probabilities that were public before kickoff.",
+ "top10": [
+  {
+   "slug": "arsenal",
+   "club": "Arsenal",
+   "elo": 2059
+  },
+  {
+   "slug": "barcelona",
+   "club": "Barcelona",
+   "elo": 2009.7
+  },
+  {
+   "slug": "bayern",
+   "club": "Bayern",
+   "elo": 1991.6
+  },
+  {
+   "slug": "paris-sg",
+   "club": "Paris SG",
+   "elo": 1982.7
+  },
+  {
+   "slug": "man-city",
+   "club": "Man City",
+   "elo": 1978.5
+  },
+  {
+   "slug": "real-madrid",
+   "club": "Real Madrid",
+   "elo": 1943.4
+  },
+  {
+   "slug": "liverpool",
+   "club": "Liverpool",
+   "elo": 1919.8
+  },
+  {
+   "slug": "inter",
+   "club": "Inter",
+   "elo": 1908.2
+  },
+  {
+   "slug": "aston-villa",
+   "club": "Aston Villa",
+   "elo": 1886.5
+  },
+  {
+   "slug": "brentford",
+   "club": "Brentford",
+   "elo": 1885.5
+  }
+ ],
+ "leagues": {
+  "premier-league": [
+   {
+    "slug": "arsenal",
+    "club": "Arsenal",
+    "elo": 2059,
+    "title": 0.7618,
+    "top4": 0.9918,
+    "releg": 0,
+    "xPts": 82.9
+   },
+   {
+    "slug": "man-city",
+    "club": "Man City",
+    "elo": 1978.5,
+    "title": 0.161,
+    "top4": 0.8574,
+    "releg": 0,
+    "xPts": 73
+   },
+   {
+    "slug": "liverpool",
+    "club": "Liverpool",
+    "elo": 1919.8,
+    "title": 0.0344,
+    "top4": 0.5372,
+    "releg": 0.0006,
+    "xPts": 65.6
+   },
+   {
+    "slug": "aston-villa",
+    "club": "Aston Villa",
+    "elo": 1886.5,
+    "title": 0.0106,
+    "top4": 0.3114,
+    "releg": 0.0012,
+    "xPts": 61.3
+   },
+   {
+    "slug": "brentford",
+    "club": "Brentford",
+    "elo": 1885.5,
+    "title": 0.008,
+    "top4": 0.3054,
+    "releg": 0.0006,
+    "xPts": 61.1
+   },
+   {
+    "slug": "brighton",
+    "club": "Brighton",
+    "elo": 1884.6,
+    "title": 0.01,
+    "top4": 0.3078,
+    "releg": 0.001,
+    "xPts": 61
+   },
+   {
+    "slug": "bournemouth",
+    "club": "Bournemouth",
+    "elo": 1871.5,
+    "title": 0.008,
+    "top4": 0.2456,
+    "releg": 0.0016,
+    "xPts": 59.5
+   },
+   {
+    "slug": "leeds",
+    "club": "Leeds",
+    "elo": 1842.9,
+    "title": 0.0018,
+    "top4": 0.1298,
+    "releg": 0.007,
+    "xPts": 55.5
+   },
+   {
+    "slug": "chelsea",
+    "club": "Chelsea",
+    "elo": 1834.5,
+    "title": 0.002,
+    "top4": 0.0852,
+    "releg": 0.0078,
+    "xPts": 54.3
+   },
+   {
+    "slug": "newcastle",
+    "club": "Newcastle",
+    "elo": 1821.4,
+    "title": 0.0004,
+    "top4": 0.0566,
+    "releg": 0.019,
+    "xPts": 52.5
+   },
+   {
+    "slug": "tottenham",
+    "club": "Tottenham",
+    "elo": 1810.4,
+    "title": 0.0004,
+    "top4": 0.0458,
+    "releg": 0.024,
+    "xPts": 51.4
+   },
+   {
+    "slug": "man-united",
+    "club": "Man United",
+    "elo": 1811.3,
+    "title": 0.001,
+    "top4": 0.04,
+    "releg": 0.0252,
+    "xPts": 51.2
+   },
+   {
+    "slug": "everton",
+    "club": "Everton",
+    "elo": 1797.5,
+    "title": 0.0004,
+    "top4": 0.0318,
+    "releg": 0.0346,
+    "xPts": 49.7
+   },
+   {
+    "slug": "forest",
+    "club": "Forest",
+    "elo": 1797,
+    "title": 0.0002,
+    "top4": 0.0294,
+    "releg": 0.0438,
+    "xPts": 49.4
+   },
+   {
+    "slug": "fulham",
+    "club": "Fulham",
+    "elo": 1790.9,
+    "title": 0,
+    "top4": 0.0228,
+    "releg": 0.0464,
+    "xPts": 48.8
+   },
+   {
+    "slug": "crystal-palace",
+    "club": "Crystal Palace",
+    "elo": 1717.9,
+    "title": 0,
+    "top4": 0.0006,
+    "releg": 0.3058,
+    "xPts": 39.4
+   },
+   {
+    "slug": "sunderland",
+    "club": "Sunderland",
+    "elo": 1714.8,
+    "title": 0,
+    "top4": 0.0014,
+    "releg": 0.3178,
+    "xPts": 39.2
+   },
+   {
+    "slug": "coventry",
+    "club": "Coventry",
+    "elo": 1668.5,
+    "title": 0,
+    "top4": 0,
+    "releg": 0.645,
+    "xPts": 33.4
+   },
+   {
+    "slug": "hull",
+    "club": "Hull",
+    "elo": 1658.1,
+    "title": 0,
+    "top4": 0,
+    "releg": 0.7064,
+    "xPts": 32.2
+   },
+   {
+    "slug": "ipswich",
+    "club": "Ipswich",
+    "elo": 1637.8,
+    "title": 0,
+    "top4": 0,
+    "releg": 0.8122,
+    "xPts": 29.9
+   }
+  ],
+  "la-liga": [
+   {
+    "slug": "barcelona",
+    "club": "Barcelona",
+    "elo": 2009.7,
+    "title": 0.7526,
+    "top4": 0.9996,
+    "releg": 0,
+    "xPts": 91.4
+   },
+   {
+    "slug": "real-madrid",
+    "club": "Real Madrid",
+    "elo": 1943.4,
+    "title": 0.2176,
+    "top4": 0.9956,
+    "releg": 0,
+    "xPts": 84.3
+   },
+   {
+    "slug": "atletico",
+    "club": "Atletico",
+    "elo": 1862.3,
+    "title": 0.0278,
+    "top4": 0.9074,
+    "releg": 0,
+    "xPts": 74.6
+   },
+   {
+    "slug": "betis",
+    "club": "Betis",
+    "elo": 1778.8,
+    "title": 0.0014,
+    "top4": 0.479,
+    "releg": 0.0004,
+    "xPts": 64
+   },
+   {
+    "slug": "villarreal",
+    "club": "Villarreal",
+    "elo": 1752.7,
+    "title": 0.0006,
+    "top4": 0.2948,
+    "releg": 0.0016,
+    "xPts": 60.7
+   },
+   {
+    "slug": "bilbao",
+    "club": "Bilbao",
+    "elo": 1716,
+    "title": 0,
+    "top4": 0.1208,
+    "releg": 0.0092,
+    "xPts": 56
+   },
+   {
+    "slug": "sevilla",
+    "club": "Sevilla",
+    "elo": 1680.9,
+    "title": 0,
+    "top4": 0.0496,
+    "releg": 0.033,
+    "xPts": 51.5
+   },
+   {
+    "slug": "valencia",
+    "club": "Valencia",
+    "elo": 1674,
+    "title": 0,
+    "top4": 0.036,
+    "releg": 0.0458,
+    "xPts": 50.6
+   },
+   {
+    "slug": "rayo-vallecano",
+    "club": "Rayo Vallecano",
+    "elo": 1667.8,
+    "title": 0,
+    "top4": 0.0312,
+    "releg": 0.0472,
+    "xPts": 49.8
+   },
+   {
+    "slug": "alaves",
+    "club": "Alaves",
+    "elo": 1664.1,
+    "title": 0,
+    "top4": 0.0256,
+    "releg": 0.0628,
+    "xPts": 49.2
+   },
+   {
+    "slug": "celta",
+    "club": "Celta",
+    "elo": 1653.8,
+    "title": 0,
+    "top4": 0.0188,
+    "releg": 0.0812,
+    "xPts": 48
+   },
+   {
+    "slug": "sociedad",
+    "club": "Sociedad",
+    "elo": 1651,
+    "title": 0,
+    "top4": 0.0144,
+    "releg": 0.0854,
+    "xPts": 47.5
+   },
+   {
+    "slug": "osasuna",
+    "club": "Osasuna",
+    "elo": 1632.8,
+    "title": 0,
+    "top4": 0.0082,
+    "releg": 0.1388,
+    "xPts": 45.2
+   },
+   {
+    "slug": "espanyol",
+    "club": "Espanyol",
+    "elo": 1634.6,
+    "title": 0,
+    "top4": 0.0092,
+    "releg": 0.1502,
+    "xPts": 45.2
+   },
+   {
+    "slug": "levante",
+    "club": "Levante",
+    "elo": 1604.4,
+    "title": 0,
+    "top4": 0.0028,
+    "releg": 0.2632,
+    "xPts": 41.9
+   },
+   {
+    "slug": "getafe",
+    "club": "Getafe",
+    "elo": 1605.2,
+    "title": 0,
+    "top4": 0.0016,
+    "releg": 0.2628,
+    "xPts": 41.8
+   },
+   {
+    "slug": "elche",
+    "club": "Elche",
+    "elo": 1605.8,
+    "title": 0,
+    "top4": 0.0024,
+    "releg": 0.2798,
+    "xPts": 41.8
+   },
+   {
+    "slug": "santander",
+    "club": "Santander",
+    "elo": 1600.7,
+    "title": 0,
+    "top4": 0.002,
+    "releg": 0.302,
+    "xPts": 41
+   },
+   {
+    "slug": "depor",
+    "club": "Depor",
+    "elo": 1583.7,
+    "title": 0,
+    "top4": 0.001,
+    "releg": 0.386,
+    "xPts": 39.2
+   },
+   {
+    "slug": "malaga",
+    "club": "Malaga",
+    "elo": 1503.4,
+    "title": 0,
+    "top4": 0,
+    "releg": 0.8506,
+    "xPts": 30
+   }
+  ],
+  "serie-a": [
+   {
+    "slug": "inter",
+    "club": "Inter",
+    "elo": 1908.2,
+    "title": 0.6088,
+    "top4": 0.966,
+    "releg": 0,
+    "xPts": 81.9
+   },
+   {
+    "slug": "roma",
+    "club": "Roma",
+    "elo": 1853.1,
+    "title": 0.2062,
+    "top4": 0.8266,
+    "releg": 0,
+    "xPts": 75.2
+   },
+   {
+    "slug": "milan",
+    "club": "Milan",
+    "elo": 1810.9,
+    "title": 0.0702,
+    "top4": 0.5934,
+    "releg": 0,
+    "xPts": 69.9
+   },
+   {
+    "slug": "lazio",
+    "club": "Lazio",
+    "elo": 1798,
+    "title": 0.0508,
+    "top4": 0.5044,
+    "releg": 0,
+    "xPts": 68.3
+   },
+   {
+    "slug": "como",
+    "club": "Como",
+    "elo": 1787.2,
+    "title": 0.0326,
+    "top4": 0.4192,
+    "releg": 0.0002,
+    "xPts": 66.7
+   },
+   {
+    "slug": "juventus",
+    "club": "Juventus",
+    "elo": 1760.2,
+    "title": 0.0154,
+    "top4": 0.2534,
+    "releg": 0.0002,
+    "xPts": 63.2
+   },
+   {
+    "slug": "napoli",
+    "club": "Napoli",
+    "elo": 1748.7,
+    "title": 0.0084,
+    "top4": 0.1972,
+    "releg": 0.0006,
+    "xPts": 61.7
+   },
+   {
+    "slug": "atalanta",
+    "club": "Atalanta",
+    "elo": 1725.7,
+    "title": 0.0024,
+    "top4": 0.1158,
+    "releg": 0.0016,
+    "xPts": 58.8
+   },
+   {
+    "slug": "bologna",
+    "club": "Bologna",
+    "elo": 1724.8,
+    "title": 0.0052,
+    "top4": 0.1098,
+    "releg": 0.003,
+    "xPts": 58.6
+   },
+   {
+    "slug": "frosinone",
+    "club": "Frosinone",
+    "elo": 1648.1,
+    "title": 0,
+    "top4": 0.0074,
+    "releg": 0.052,
+    "xPts": 48.5
+   },
+   {
+    "slug": "genoa",
+    "club": "Genoa",
+    "elo": 1624,
+    "title": 0,
+    "top4": 0.0044,
+    "releg": 0.0904,
+    "xPts": 45.6
+   },
+   {
+    "slug": "fiorentina",
+    "club": "Fiorentina",
+    "elo": 1619,
+    "title": 0,
+    "top4": 0.001,
+    "releg": 0.1094,
+    "xPts": 44.7
+   },
+   {
+    "slug": "torino",
+    "club": "Torino",
+    "elo": 1610.7,
+    "title": 0,
+    "top4": 0.0004,
+    "releg": 0.1376,
+    "xPts": 43.9
+   },
+   {
+    "slug": "cagliari",
+    "club": "Cagliari",
+    "elo": 1580.9,
+    "title": 0,
+    "top4": 0.0004,
+    "releg": 0.2694,
+    "xPts": 40.1
+   },
+   {
+    "slug": "udinese",
+    "club": "Udinese",
+    "elo": 1577.1,
+    "title": 0,
+    "top4": 0.0004,
+    "releg": 0.2952,
+    "xPts": 39.6
+   },
+   {
+    "slug": "monza",
+    "club": "Monza",
+    "elo": 1566.5,
+    "title": 0,
+    "top4": 0,
+    "releg": 0.3542,
+    "xPts": 38.2
+   },
+   {
+    "slug": "lecce",
+    "club": "Lecce",
+    "elo": 1558.4,
+    "title": 0,
+    "top4": 0,
+    "releg": 0.4046,
+    "xPts": 37.2
+   },
+   {
+    "slug": "sassuolo",
+    "club": "Sassuolo",
+    "elo": 1556,
+    "title": 0,
+    "top4": 0,
+    "releg": 0.4094,
+    "xPts": 37.1
+   },
+   {
+    "slug": "parma",
+    "club": "Parma",
+    "elo": 1554.5,
+    "title": 0,
+    "top4": 0.0002,
+    "releg": 0.4184,
+    "xPts": 37
+   },
+   {
+    "slug": "venezia",
+    "club": "Venezia",
+    "elo": 1550.7,
+    "title": 0,
+    "top4": 0,
+    "releg": 0.4538,
+    "xPts": 36.4
+   }
+  ],
+  "bundesliga": [
+   {
+    "slug": "bayern",
+    "club": "Bayern",
+    "elo": 1991.6,
+    "title": 0.8966,
+    "top4": 0.9996,
+    "releg": 0,
+    "xPts": 81.5
+   },
+   {
+    "slug": "dortmund",
+    "club": "Dortmund",
+    "elo": 1853.2,
+    "title": 0.072,
+    "top4": 0.905,
+    "releg": 0,
+    "xPts": 67.8
+   },
+   {
+    "slug": "leverkusen",
+    "club": "Leverkusen",
+    "elo": 1807.8,
+    "title": 0.022,
+    "top4": 0.738,
+    "releg": 0.0002,
+    "xPts": 62.6
+   },
+   {
+    "slug": "rb-leipzig",
+    "club": "RB Leipzig",
+    "elo": 1768.8,
+    "title": 0.0048,
+    "top4": 0.4864,
+    "releg": 0.0002,
+    "xPts": 57.9
+   },
+   {
+    "slug": "freiburg",
+    "club": "Freiburg",
+    "elo": 1756,
+    "title": 0.004,
+    "top4": 0.3966,
+    "releg": 0.0006,
+    "xPts": 56.5
+   },
+   {
+    "slug": "stuttgart",
+    "club": "Stuttgart",
+    "elo": 1720.3,
+    "title": 0.0004,
+    "top4": 0.2052,
+    "releg": 0.0058,
+    "xPts": 52.3
+   },
+   {
+    "slug": "frankfurt",
+    "club": "Frankfurt",
+    "elo": 1681.6,
+    "title": 0,
+    "top4": 0.0746,
+    "releg": 0.0218,
+    "xPts": 47.6
+   },
+   {
+    "slug": "augsburg",
+    "club": "Augsburg",
+    "elo": 1678.1,
+    "title": 0,
+    "top4": 0.0758,
+    "releg": 0.0244,
+    "xPts": 47.5
+   },
+   {
+    "slug": "mainz",
+    "club": "Mainz",
+    "elo": 1658.4,
+    "title": 0,
+    "top4": 0.0438,
+    "releg": 0.0464,
+    "xPts": 45.1
+   },
+   {
+    "slug": "hoffenheim",
+    "club": "Hoffenheim",
+    "elo": 1652.2,
+    "title": 0,
+    "top4": 0.0318,
+    "releg": 0.048,
+    "xPts": 44.5
+   },
+   {
+    "slug": "werder",
+    "club": "Werder",
+    "elo": 1651.5,
+    "title": 0.0002,
+    "top4": 0.0334,
+    "releg": 0.0538,
+    "xPts": 44.4
+   },
+   {
+    "slug": "hamburg",
+    "club": "Hamburg",
+    "elo": 1603.7,
+    "title": 0,
+    "top4": 0.0056,
+    "releg": 0.1778,
+    "xPts": 38.8
+   },
+   {
+    "slug": "koeln",
+    "club": "Koeln",
+    "elo": 1577,
+    "title": 0,
+    "top4": 0.0012,
+    "releg": 0.3202,
+    "xPts": 35.8
+   },
+   {
+    "slug": "gladbach",
+    "club": "Gladbach",
+    "elo": 1573.4,
+    "title": 0,
+    "top4": 0.0016,
+    "releg": 0.3524,
+    "xPts": 35.1
+   },
+   {
+    "slug": "elversberg",
+    "club": "Elversberg",
+    "elo": 1569.4,
+    "title": 0,
+    "top4": 0.0004,
+    "releg": 0.3642,
+    "xPts": 34.9
+   },
+   {
+    "slug": "union-berlin",
+    "club": "Union Berlin",
+    "elo": 1562.3,
+    "title": 0,
+    "top4": 0.0006,
+    "releg": 0.402,
+    "xPts": 34.4
+   },
+   {
+    "slug": "paderborn",
+    "club": "Paderborn",
+    "elo": 1560.6,
+    "title": 0,
+    "top4": 0.0004,
+    "releg": 0.4252,
+    "xPts": 34
+   },
+   {
+    "slug": "schalke",
+    "club": "Schalke",
+    "elo": 1501.8,
+    "title": 0,
+    "top4": 0,
+    "releg": 0.757,
+    "xPts": 27.8
+   }
+  ],
+  "ligue-1": [
+   {
+    "slug": "paris-sg",
+    "club": "Paris SG",
+    "elo": 1982.7,
+    "title": 0.9788,
+    "top4": 0.9998,
+    "releg": 0,
+    "xPts": 81.8
+   },
+   {
+    "slug": "lille",
+    "club": "Lille",
+    "elo": 1741.3,
+    "title": 0.0062,
+    "top4": 0.4706,
+    "releg": 0.0014,
+    "xPts": 56.2
+   },
+   {
+    "slug": "marseille",
+    "club": "Marseille",
+    "elo": 1742.4,
+    "title": 0.004,
+    "top4": 0.4798,
+    "releg": 0.0012,
+    "xPts": 56.2
+   },
+   {
+    "slug": "monaco",
+    "club": "Monaco",
+    "elo": 1741.4,
+    "title": 0.005,
+    "top4": 0.4552,
+    "releg": 0.0012,
+    "xPts": 56
+   },
+   {
+    "slug": "lyon",
+    "club": "Lyon",
+    "elo": 1738.4,
+    "title": 0.0022,
+    "top4": 0.4352,
+    "releg": 0.0014,
+    "xPts": 55.6
+   },
+   {
+    "slug": "lens",
+    "club": "Lens",
+    "elo": 1727.3,
+    "title": 0.0018,
+    "top4": 0.3792,
+    "releg": 0.0026,
+    "xPts": 54.4
+   },
+   {
+    "slug": "rennes",
+    "club": "Rennes",
+    "elo": 1701.9,
+    "title": 0.001,
+    "top4": 0.2366,
+    "releg": 0.0082,
+    "xPts": 51.3
+   },
+   {
+    "slug": "paris-fc",
+    "club": "Paris FC",
+    "elo": 1678.8,
+    "title": 0.0006,
+    "top4": 0.1386,
+    "releg": 0.0142,
+    "xPts": 48.9
+   },
+   {
+    "slug": "brest",
+    "club": "Brest",
+    "elo": 1669.7,
+    "title": 0,
+    "top4": 0.1062,
+    "releg": 0.0232,
+    "xPts": 47.6
+   },
+   {
+    "slug": "toulouse",
+    "club": "Toulouse",
+    "elo": 1664.4,
+    "title": 0.0002,
+    "top4": 0.099,
+    "releg": 0.0284,
+    "xPts": 47
+   },
+   {
+    "slug": "lorient",
+    "club": "Lorient",
+    "elo": 1656.7,
+    "title": 0,
+    "top4": 0.0838,
+    "releg": 0.0304,
+    "xPts": 46.1
+   },
+   {
+    "slug": "strasbourg",
+    "club": "Strasbourg",
+    "elo": 1653.7,
+    "title": 0.0002,
+    "top4": 0.0712,
+    "releg": 0.0346,
+    "xPts": 45.8
+   },
+   {
+    "slug": "nice",
+    "club": "Nice",
+    "elo": 1630,
+    "title": 0,
+    "top4": 0.0376,
+    "releg": 0.0726,
+    "xPts": 43
+   },
+   {
+    "slug": "auxerre",
+    "club": "Auxerre",
+    "elo": 1584.7,
+    "title": 0,
+    "top4": 0.0068,
+    "releg": 0.2004,
+    "xPts": 38
+   },
+   {
+    "slug": "le-mans",
+    "club": "Le Mans",
+    "elo": 1531.2,
+    "title": 0,
+    "top4": 0,
+    "releg": 0.5204,
+    "xPts": 32
+   },
+   {
+    "slug": "le-havre",
+    "club": "Le Havre",
+    "elo": 1510.8,
+    "title": 0,
+    "top4": 0,
+    "releg": 0.6544,
+    "xPts": 29.8
+   },
+   {
+    "slug": "troyes",
+    "club": "Troyes",
+    "elo": 1505.4,
+    "title": 0,
+    "top4": 0.0004,
+    "releg": 0.687,
+    "xPts": 29.3
+   },
+   {
+    "slug": "angers",
+    "club": "Angers",
+    "elo": 1499.5,
+    "title": 0,
+    "top4": 0,
+    "releg": 0.7184,
+    "xPts": 28.7
+   }
+  ]
+ },
+ "matches": [
+  {
+   "id": 1575257,
+   "slug": "bayern-vs-werder-2026-12-19",
+   "league": "bundesliga",
+   "date": "2026-12-19T14:30:00+00:00",
+   "home": "Bayern",
+   "away": "Werder",
+   "p": {
+    "h": 0.8022,
+    "d": 0.1562,
+    "a": 0.0416
+   }
+  },
+  {
+   "id": 1575260,
+   "slug": "freiburg-vs-stuttgart-2026-12-19",
+   "league": "bundesliga",
+   "date": "2026-12-19T14:30:00+00:00",
+   "home": "Freiburg",
+   "away": "Stuttgart",
+   "p": {
+    "h": 0.4564,
+    "d": 0.2778,
+    "a": 0.2657
+   }
+  },
+  {
+   "id": 1575265,
+   "slug": "mainz-vs-koeln-2026-12-19",
+   "league": "bundesliga",
+   "date": "2026-12-19T14:30:00+00:00",
+   "home": "Mainz",
+   "away": "Koeln",
+   "p": {
+    "h": 0.5113,
+    "d": 0.2683,
+    "a": 0.2204
+   }
+  },
+  {
+   "id": 1575259,
+   "slug": "leverkusen-vs-frankfurt-2026-12-19",
+   "league": "bundesliga",
+   "date": "2026-12-19T14:30:00+00:00",
+   "home": "Leverkusen",
+   "away": "Frankfurt",
+   "p": {
+    "h": 0.5652,
+    "d": 0.2552,
+    "a": 0.1796
+   }
+  },
+  {
+   "id": 1575261,
+   "slug": "augsburg-vs-paderborn-2026-12-19",
+   "league": "bundesliga",
+   "date": "2026-12-19T14:30:00+00:00",
+   "home": "Augsburg",
+   "away": "Paderborn",
+   "p": {
+    "h": 0.5548,
+    "d": 0.258,
+    "a": 0.1872
+   }
+  },
+  {
+   "id": 1575258,
+   "slug": "rb-leipzig-vs-dortmund-2026-12-19",
+   "league": "bundesliga",
+   "date": "2026-12-19T14:30:00+00:00",
+   "home": "RB Leipzig",
+   "away": "Dortmund",
+   "p": {
+    "h": 0.3177,
+    "d": 0.2837,
+    "a": 0.3986
+   }
+  },
+  {
+   "id": 1575263,
+   "slug": "schalke-vs-gladbach-2026-12-19",
+   "league": "bundesliga",
+   "date": "2026-12-19T14:30:00+00:00",
+   "home": "Schalke",
+   "away": "Gladbach",
+   "p": {
+    "h": 0.3318,
+    "d": 0.2844,
+    "a": 0.3838
+   }
+  },
+  {
+   "id": 1575262,
+   "slug": "union-berlin-vs-hoffenheim-2026-12-19",
+   "league": "bundesliga",
+   "date": "2026-12-19T14:30:00+00:00",
+   "home": "Union Berlin",
+   "away": "Hoffenheim",
+   "p": {
+    "h": 0.3117,
+    "d": 0.2833,
+    "a": 0.4051
+   }
+  },
+  {
+   "id": 1575264,
+   "slug": "elversberg-vs-hamburg-2026-12-19",
+   "league": "bundesliga",
+   "date": "2026-12-19T14:30:00+00:00",
+   "home": "Elversberg",
+   "away": "Hamburg",
+   "p": {
+    "h": 0.3741,
+    "d": 0.2847,
+    "a": 0.3412
+   }
+  },
+  {
+   "id": 1557518,
+   "slug": "bournemouth-vs-coventry-2026-12-19",
+   "league": "premier-league",
+   "date": "2026-12-19T15:00:00+00:00",
+   "home": "Bournemouth",
+   "away": "Coventry",
+   "p": {
+    "h": 0.6557,
+    "d": 0.2256,
+    "a": 0.1187
+   }
+  },
+  {
+   "id": 1557523,
+   "slug": "liverpool-vs-tottenham-2026-12-19",
+   "league": "premier-league",
+   "date": "2026-12-19T15:00:00+00:00",
+   "home": "Liverpool",
+   "away": "Tottenham",
+   "p": {
+    "h": 0.545,
+    "d": 0.2605,
+    "a": 0.1944
+   }
+  },
+  {
+   "id": 1557517,
+   "slug": "arsenal-vs-man-united-2026-12-19",
+   "league": "premier-league",
+   "date": "2026-12-19T15:00:00+00:00",
+   "home": "Arsenal",
+   "away": "Man United",
+   "p": {
+    "h": 0.7061,
+    "d": 0.2048,
+    "a": 0.0891
+   }
+  },
+  {
+   "id": 1557521,
+   "slug": "chelsea-vs-aston-villa-2026-12-19",
+   "league": "premier-league",
+   "date": "2026-12-19T15:00:00+00:00",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "p": {
+    "h": 0.3538,
+    "d": 0.2849,
+    "a": 0.3612
+   }
+  },
+  {
+   "id": 1557524,
+   "slug": "man-city-vs-hull-2026-12-19",
+   "league": "premier-league",
+   "date": "2026-12-19T15:00:00+00:00",
+   "home": "Man City",
+   "away": "Hull",
+   "p": {
+    "h": 0.7828,
+    "d": 0.167,
+    "a": 0.0502
+   }
+  },
+  {
+   "id": 1557520,
+   "slug": "brighton-vs-ipswich-2026-12-19",
+   "league": "premier-league",
+   "date": "2026-12-19T15:00:00+00:00",
+   "home": "Brighton",
+   "away": "Ipswich",
+   "p": {
+    "h": 0.7051,
+    "d": 0.2053,
+    "a": 0.0897
+   }
+  },
+  {
+   "id": 1557519,
+   "slug": "brentford-vs-newcastle-2026-12-19",
+   "league": "premier-league",
+   "date": "2026-12-19T15:00:00+00:00",
+   "home": "Brentford",
+   "away": "Newcastle",
+   "p": {
+    "h": 0.4905,
+    "d": 0.2723,
+    "a": 0.2372
+   }
+  },
+  {
+   "id": 1557522,
+   "slug": "leeds-vs-fulham-2026-12-19",
+   "league": "premier-league",
+   "date": "2026-12-19T15:00:00+00:00",
+   "home": "Leeds",
+   "away": "Fulham",
+   "p": {
+    "h": 0.4759,
+    "d": 0.2749,
+    "a": 0.2492
+   }
+  },
+  {
+   "id": 1557525,
+   "slug": "forest-vs-everton-2026-12-19",
+   "league": "premier-league",
+   "date": "2026-12-19T15:00:00+00:00",
+   "home": "Forest",
+   "away": "Everton",
+   "p": {
+    "h": 0.4134,
+    "d": 0.2826,
+    "a": 0.304
+   }
+  },
+  {
+   "id": 1557526,
+   "slug": "sunderland-vs-crystal-palace-2026-12-19",
+   "league": "premier-league",
+   "date": "2026-12-19T15:00:00+00:00",
+   "home": "Sunderland",
+   "away": "Crystal Palace",
+   "p": {
+    "h": 0.4104,
+    "d": 0.2829,
+    "a": 0.3068
+   }
+  },
+  {
+   "id": 1570495,
+   "slug": "barcelona-vs-sociedad-2026-12-20",
+   "league": "la-liga",
+   "date": "2026-12-20T16:00:00+00:00",
+   "home": "Barcelona",
+   "away": "Sociedad",
+   "p": {
+    "h": 0.8199,
+    "d": 0.1458,
+    "a": 0.0343
+   }
+  },
+  {
+   "id": 1570494,
+   "slug": "bilbao-vs-betis-2026-12-20",
+   "league": "la-liga",
+   "date": "2026-12-20T16:00:00+00:00",
+   "home": "Bilbao",
+   "away": "Betis",
+   "p": {
+    "h": 0.3417,
+    "d": 0.2848,
+    "a": 0.3736
+   }
+  },
+  {
+   "id": 1570502,
+   "slug": "valencia-vs-espanyol-2026-12-20",
+   "league": "la-liga",
+   "date": "2026-12-20T16:00:00+00:00",
+   "home": "Valencia",
+   "away": "Espanyol",
+   "p": {
+    "h": 0.4608,
+    "d": 0.2772,
+    "a": 0.262
+   }
+  },
+  {
+   "id": 1570501,
+   "slug": "sevilla-vs-santander-2026-12-20",
+   "league": "la-liga",
+   "date": "2026-12-20T16:00:00+00:00",
+   "home": "Sevilla",
+   "away": "Santander",
+   "p": {
+    "h": 0.5099,
+    "d": 0.2686,
+    "a": 0.2216
+   }
+  },
+  {
+   "id": 1570496,
+   "slug": "celta-vs-atletico-2026-12-20",
+   "league": "la-liga",
+   "date": "2026-12-20T16:00:00+00:00",
+   "home": "Celta",
+   "away": "Atletico",
+   "p": {
+    "h": 0.193,
+    "d": 0.26,
+    "a": 0.547
+   }
+  },
+  {
+   "id": 1570493,
+   "slug": "alaves-vs-elche-2026-12-20",
+   "league": "la-liga",
+   "date": "2026-12-20T16:00:00+00:00",
+   "home": "Alaves",
+   "away": "Elche",
+   "p": {
+    "h": 0.4835,
+    "d": 0.2736,
+    "a": 0.2429
+   }
+  },
+  {
+   "id": 1570497,
+   "slug": "depor-vs-real-madrid-2026-12-20",
+   "league": "la-liga",
+   "date": "2026-12-20T16:00:00+00:00",
+   "home": "Depor",
+   "away": "Real Madrid",
+   "p": {
+    "h": 0.0804,
+    "d": 0.1976,
+    "a": 0.722
+   }
+  },
+  {
+   "id": 1570498,
+   "slug": "getafe-vs-levante-2026-12-20",
+   "league": "la-liga",
+   "date": "2026-12-20T16:00:00+00:00",
+   "home": "Getafe",
+   "away": "Levante",
+   "p": {
+    "h": 0.415,
+    "d": 0.2825,
+    "a": 0.3026
+   }
+  },
+  {
+   "id": 1570499,
+   "slug": "osasuna-vs-villarreal-2026-12-20",
+   "league": "la-liga",
+   "date": "2026-12-20T16:00:00+00:00",
+   "home": "Osasuna",
+   "away": "Villarreal",
+   "p": {
+    "h": 0.2796,
+    "d": 0.2799,
+    "a": 0.4405
+   }
+  },
+  {
+   "id": 1570500,
+   "slug": "rayo-vallecano-vs-malaga-2026-12-20",
+   "league": "la-liga",
+   "date": "2026-12-20T16:00:00+00:00",
+   "home": "Rayo Vallecano",
+   "away": "Malaga",
+   "p": {
+    "h": 0.6107,
+    "d": 0.2416,
+    "a": 0.1478
+   }
+  },
+  {
+   "id": 1550244,
+   "slug": "sassuolo-vs-parma-2026-12-20",
+   "league": "serie-a",
+   "date": "2026-12-20T17:30:00+00:00",
+   "home": "Sassuolo",
+   "away": "Parma",
+   "p": {
+    "h": 0.4158,
+    "d": 0.2824,
+    "a": 0.3018
+   }
+  },
+  {
+   "id": 1550237,
+   "slug": "milan-vs-como-2026-12-20",
+   "league": "serie-a",
+   "date": "2026-12-20T17:30:00+00:00",
+   "home": "Milan",
+   "away": "Como",
+   "p": {
+    "h": 0.4421,
+    "d": 0.2797,
+    "a": 0.2782
+   }
+  },
+  {
+   "id": 1550242,
+   "slug": "genoa-vs-udinese-2026-12-20",
+   "league": "serie-a",
+   "date": "2026-12-20T17:30:00+00:00",
+   "home": "Genoa",
+   "away": "Udinese",
+   "p": {
+    "h": 0.4698,
+    "d": 0.2759,
+    "a": 0.2543
+   }
+  },
+  {
+   "id": 1550238,
+   "slug": "roma-vs-juventus-2026-12-20",
+   "league": "serie-a",
+   "date": "2026-12-20T17:30:00+00:00",
+   "home": "Roma",
+   "away": "Juventus",
+   "p": {
+    "h": 0.5252,
+    "d": 0.2652,
+    "a": 0.2096
+   }
+  },
+  {
+   "id": 1550239,
+   "slug": "atalanta-vs-napoli-2026-12-20",
+   "league": "serie-a",
+   "date": "2026-12-20T17:30:00+00:00",
+   "home": "Atalanta",
+   "away": "Napoli",
+   "p": {
+    "h": 0.3871,
+    "d": 0.2843,
+    "a": 0.3286
+   }
+  },
+  {
+   "id": 1550240,
+   "slug": "fiorentina-vs-bologna-2026-12-20",
+   "league": "serie-a",
+   "date": "2026-12-20T17:30:00+00:00",
+   "home": "Fiorentina",
+   "away": "Bologna",
+   "p": {
+    "h": 0.2945,
+    "d": 0.2817,
+    "a": 0.4238
+   }
+  },
+  {
+   "id": 1550245,
+   "slug": "torino-vs-cagliari-2026-12-20",
+   "league": "serie-a",
+   "date": "2026-12-20T17:30:00+00:00",
+   "home": "Torino",
+   "away": "Cagliari",
+   "p": {
+    "h": 0.4494,
+    "d": 0.2788,
+    "a": 0.2718
+   }
+  },
+  {
+   "id": 1550241,
+   "slug": "frosinone-vs-lazio-2026-12-20",
+   "league": "serie-a",
+   "date": "2026-12-20T17:30:00+00:00",
+   "home": "Frosinone",
+   "away": "Lazio",
+   "p": {
+    "h": 0.2488,
+    "d": 0.2748,
+    "a": 0.4764
+   }
+  },
+  {
+   "id": 1550246,
+   "slug": "venezia-vs-monza-2026-12-20",
+   "league": "serie-a",
+   "date": "2026-12-20T17:30:00+00:00",
+   "home": "Venezia",
+   "away": "Monza",
+   "p": {
+    "h": 0.3955,
+    "d": 0.2839,
+    "a": 0.3206
+   }
+  },
+  {
+   "id": 1550243,
+   "slug": "lecce-vs-inter-2026-12-20",
+   "league": "serie-a",
+   "date": "2026-12-20T17:30:00+00:00",
+   "home": "Lecce",
+   "away": "Inter",
+   "p": {
+    "h": 0.0863,
+    "d": 0.2026,
+    "a": 0.7112
+   }
+  }
+ ]
+}
