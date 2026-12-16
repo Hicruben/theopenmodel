@@ -16,6 +16,7 @@ const LINKS = [
   { href: "/data/", label: "Free data" },
   { href: "/tools/", label: "Tools" },
   { href: "/guide/", label: "How it works" },
+  { href: "/es/", label: "ES" },
 ];
 
 // On desktop these lower-priority links collapse first; on mobile all show in the drawer.

@@ -16,9 +16,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const league = leagueBySlug(slug);
   if (!league) return {};
+  const odds = seasonOdds(league.slug, leagueClubs(league));
+  const fav = odds[0];
+  const favText = fav ? ` Current favourite: ${fav.club} (${pct(fav.title)} to win, ${fav.avgPts.toFixed(0)} projected pts).` : "";
   return {
-    title: `${league.name} Supercomputer & 2026–27 Predictions — Title, Top-4 & Relegation Odds`,
-    description: `${league.name} 2026–27 supercomputer forecast updated daily from 5,000 Monte Carlo simulations: projected points, title odds, top-4 and relegation probabilities for every club.`,
+    title: `${league.name} Predictions & Supercomputer 2026–27 — Title & Top-4 Odds`,
+    description: `${league.name} 2026–27 supercomputer predictions updated daily from 5,000 simulations.${favText} Full match forecasts, fair odds & relegation chances.`,
     alternates: {
       canonical: `/league/${league.slug}/`,
       languages: {

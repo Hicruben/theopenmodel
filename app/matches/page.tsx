@@ -9,7 +9,7 @@ export const metadata = {
 
 export default function Matches() {
   const centreDate = nextFixtureDate();
-  const fx = upcomingFixtures(48);
+  const fx = upcomingFixtures(100);
   const byDate = new Map<string, typeof fx>();
   for (const f of fx) {
     const d = f.date.slice(0, 10);
@@ -31,6 +31,12 @@ export default function Matches() {
         </Link>
         <Link href="/predictions/weekend/" className="btn" style={{ fontSize: 12.5, padding: "9px 16px" }}>
           Weekend predictions →
+        </Link>
+        <Link href="/predictions/over-2-5-goals/" className="btn" style={{ fontSize: 12.5, padding: "9px 16px" }}>
+          Over 2.5 goals →
+        </Link>
+        <Link href="/predictions/btts/" className="btn" style={{ fontSize: 12.5, padding: "9px 16px" }}>
+          BTTS →
         </Link>
         <Link href={`/matches/${centreDate}/`} className="btn" style={{ fontSize: 12.5, padding: "9px 16px" }}>
           Browse by date →

@@ -22,9 +22,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const f = fixtureBySlug(slug);
   if (!f) return {};
   const p = matchProb(f.home.elo, f.away.elo);
+  const { top } = scoreGrid(f.home.elo, f.away.elo);
+  const best = top[0];
+  const shortDate = new Date(f.date).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+  const topProb = Math.max(p.home, p.draw, p.away);
+  const fair = topProb > 0.01 ? (1 / topProb).toFixed(2) : "—";
   return {
-    title: `${f.home.club} vs ${f.away.club} prediction — ${f.date.slice(0, 10)}`,
-    description: `${f.league.name}: ${f.home.club} win ${(p.home * 100).toFixed(0)}%, draw ${(p.draw * 100).toFixed(0)}%, ${f.away.club} win ${(p.away * 100).toFixed(0)}%. Easy-to-read result chances and possible scores.`,
+    title: `${f.home.club} vs ${f.away.club} Prediction & Odds (${shortDate}) — Win % & Score`,
+    description: `${f.league.name} (${shortDate}): ${f.home.club} ${(p.home * 100).toFixed(0)}%, draw ${(p.draw * 100).toFixed(0)}%, ${f.away.club} ${(p.away * 100).toFixed(0)}% (fair odds ${fair}). Most likely score ${best.h}–${best.a}, Over 2.5 & BTTS probabilities.`,
     alternates: { canonical: `/match/${f.slug}/` },
   };
 }

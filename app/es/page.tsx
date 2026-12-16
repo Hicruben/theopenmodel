@@ -48,6 +48,9 @@ export default function SpanishHubPage() {
         <Link href="/es/predicciones/fin-de-semana/" className="btn" style={{ fontSize: 12.5, padding: "9px 16px" }}>
           Pronósticos del fin de semana →
         </Link>
+        <Link href="/es/predicciones/mas-de-2-5-goles/" className="btn" style={{ fontSize: 12.5, padding: "9px 16px" }}>
+          Más de 2.5 goles →
+        </Link>
         <Link href="/tools/parlay/" className="btn" style={{ fontSize: 12.5, padding: "9px 16px" }}>
           Calculadora de combinadas (Parlay) →
         </Link>

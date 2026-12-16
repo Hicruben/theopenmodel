@@ -72,6 +72,12 @@ export default function TodayPredictionsPage() {
         <Link href="/predictions/weekend/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
           Weekend predictions →
         </Link>
+        <Link href="/predictions/over-2-5-goals/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
+          Over 2.5 goals →
+        </Link>
+        <Link href="/predictions/btts/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
+          BTTS predictions →
+        </Link>
         <Link href="/clearest-calls/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
           Top 10 clearest calls →
         </Link>

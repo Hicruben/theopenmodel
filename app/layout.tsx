@@ -76,6 +76,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <li><Link href="/">Today&apos;s football</Link></li>
                 <li><Link href="/predictions/today/">Today&apos;s predictions</Link></li>
                 <li><Link href="/predictions/weekend/">Weekend predictions</Link></li>
+                <li><Link href="/predictions/over-2-5-goals/">Over 2.5 goals predictions</Link></li>
+                <li><Link href="/predictions/btts/">BTTS predictions</Link></li>
                 <li><Link href="/matches/">Match predictions</Link></li>
                 <li><Link href="/leagues/">Leagues</Link></li>
                 <li><Link href="/news/">Football news</Link></li>

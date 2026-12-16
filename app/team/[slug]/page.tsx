@@ -23,9 +23,26 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const club = clubBySlug(slug);
   if (!club) return {};
+  const league = LEAGUES.find((l) => l.country === club.country);
+  const leagueOdds = league ? seasonOdds(league.slug, leagueClubs(league)) : [];
+  const odds = leagueOdds.find((o) => o.slug === club.slug);
+  const rank = leagueOdds.findIndex((o) => o.slug === club.slug) + 1;
+  const nowIso = new Date().toISOString();
+  const nextFx = clubFixtures(club.slug).find((f) => f.date > nowIso);
+  let nextSnippet = "";
+  if (nextFx) {
+    const p = matchProb(nextFx.home.elo, nextFx.away.elo);
+    const isHome = nextFx.home.slug === club.slug;
+    const opp = isHome ? nextFx.away.club : nextFx.home.club;
+    const winPct = Math.round((isHome ? p.home : p.away) * 100);
+    nextSnippet = ` Next match ${isHome ? "vs" : "at"} ${opp} (${winPct}% win chance).`;
+  }
+  const outlookSnippet = odds && rank > 0
+    ? ` Projected finish #${rank} (${odds.avgPts.toFixed(0)} pts), title ${pct(odds.title)}, top-4 ${pct(odds.top4)}.`
+    : "";
   return {
-    title: `${club.club} — Elo trend, title odds & win probabilities`,
-    description: `${club.club}: Elo ${club.elo}, five-year rating trend, 2026-27 title/top-4 odds and model win probabilities vs every opponent.`,
+    title: `${club.club} Predictions, Next Match & 2026–27 Title Odds`,
+    description: `${club.club} 2026–27 supercomputer forecast (Elo ${club.elo}).${nextSnippet}${outlookSnippet} Fair odds & win probabilities updated daily.`,
     alternates: { canonical: `/team/${club.slug}/` },
   };
 }
