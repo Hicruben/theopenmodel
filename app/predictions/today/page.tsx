@@ -6,6 +6,7 @@ import { fairOdds, matchEditorialTags } from "@/lib/editorial";
 import { pct } from "@/lib/ui";
 import { Crest } from "../../components/Crest";
 import { Kickoff } from "../../components/Kickoff";
+import { CopyBriefingButton } from "../../components/CopyBriefingButton";
 
 export const metadata = {
   title: "Today's Football Predictions — Win Probabilities, Scores & Fair Odds",
@@ -53,6 +54,14 @@ export default function TodayPredictionsPage() {
     timeZone: "UTC",
   });
 
+  const briefingText = [
+    `The Open Model — ${dateLabel} (${enriched.length} matches)`,
+    strongest ? `• Strongest lean: ${strongest.f.home.club} vs ${strongest.f.away.club} — ${strongest.pick} ${pct(strongest.topProb)} (fair ${fairOdds(strongest.topProb)})` : "",
+    mostGoals ? `• Highest xG: ${mostGoals.f.home.club} vs ${mostGoals.f.away.club} (${(mostGoals.p.xgHome + mostGoals.p.xgAway).toFixed(2)} xG, Over 2.5 ${pct(mostGoals.mk.over25)})` : "",
+    closest ? `• Tightest call: ${closest.f.home.club} vs ${closest.f.away.club} (${pct(closest.p.home)} / ${pct(closest.p.draw)} / ${pct(closest.p.away)})` : "",
+    `Full probabilities & fair odds: https://theopenmodel.com/predictions/today/`,
+  ].filter(Boolean).join("\n");
+
   return (
     <main className="wrap" style={{ maxWidth: 1080 }}>
       <p className="crumbs">
@@ -84,6 +93,7 @@ export default function TodayPredictionsPage() {
         <Link href="/tools/parlay/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
           Parlay reality check →
         </Link>
+        <CopyBriefingButton text={briefingText} label="Copy matchday briefing" />
       </div>
 
       {strongest && mostGoals && closest && (

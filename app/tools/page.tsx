@@ -26,6 +26,14 @@ const utilityLinks = [
   },
   {
     index: "03",
+    href: "/tools/schedule/",
+    label: "Fixture difficulty",
+    title: "Rank every club's next 5 matches by difficulty.",
+    detail: "Home/away-adjusted opponent Elo ratings across all 96 clubs in Europe's top 5 leagues.",
+    status: "Updated daily",
+  },
+  {
+    index: "04",
     href: "/matches/",
     label: "Match predictions",
     title: "See what may happen in the next matches.",
@@ -33,7 +41,7 @@ const utilityLinks = [
     status: "Updated daily",
   },
   {
-    index: "04",
+    index: "05",
     href: "/movers/",
     label: "Team form tracker",
     title: "See which teams are getting stronger.",
@@ -41,7 +49,7 @@ const utilityLinks = [
     status: "96 clubs",
   },
   {
-    index: "05",
+    index: "06",
     href: "/snapshots/",
     label: "Saved forecasts",
     title: "See how the numbers changed over time.",
@@ -49,7 +57,7 @@ const utilityLinks = [
     status: "Dated",
   },
   {
-    index: "06",
+    index: "07",
     href: "/data/",
     label: "Download data",
     title: "Use the numbers in your own project.",

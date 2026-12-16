@@ -9,6 +9,7 @@ import { eloHistory, sparkPath } from "@/lib/history";
 import { pct, shade } from "@/lib/ui";
 import { keyPlayers } from "@/lib/players";
 import { clubFixtures } from "@/lib/fixtures";
+import { clubScheduleDifficulty } from "@/lib/schedule";
 import { latestNews, timeAgo } from "@/lib/news";
 import { Crest } from "../../components/Crest";
 import { MatchCard } from "../../components/MatchCard";
@@ -61,6 +62,7 @@ export default async function TeamPage({ params }: { params: Promise<{ slug: str
   const rivals = (clubs.length ? clubs : topTeams(10)).filter((c) => c.slug !== club.slug);
   const hist = eloHistory(club.slug);
   const spark = sparkPath(hist);
+  const schedDiff = clubScheduleDifficulty(club.slug, 5);
   const ticks: { x: number; label: string }[] = [];
   if (hist.length > 1) {
     const step = (640 - 12) / (hist.length - 1);
@@ -97,6 +99,36 @@ export default async function TeamPage({ params }: { params: Promise<{ slug: str
           <b>Elo {club.elo}</b>
           <span style={{ color: "var(--muted)" }}> — team strength from ClubElo, the input the season simulation runs on</span>
         </p>
+        {schedDiff && schedDiff.fixtures.length > 0 && (
+          <div className="panel" style={{ marginTop: 18 }}>
+            <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "baseline", gap: 8 }}>
+              <span className="eyebrow plain">Next {schedDiff.fixtures.length} fixtures difficulty · Avg opp Elo {schedDiff.avgOppElo}</span>
+              <Link href="/tools/schedule/" className="mono" style={{ fontSize: 11, color: "var(--accent)", textDecoration: "none" }}>
+                Compare all 96 clubs →
+              </Link>
+            </div>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginTop: 12 }}>
+              {schedDiff.fixtures.map((fx) => (
+                <Link
+                  key={fx.matchSlug}
+                  href={`/match/${fx.matchSlug}/`}
+                  className="mono tnum"
+                  style={{
+                    fontSize: 11.5,
+                    padding: "6px 10px",
+                    borderRadius: 2,
+                    border: `1px solid ${fx.tier >= 5 ? "var(--loss)" : fx.tier === 4 ? "var(--accent)" : fx.tier <= 1 ? "var(--win)" : "var(--rule-strong)"}`,
+                    background: "var(--paper)",
+                    color: fx.tier >= 5 ? "var(--loss)" : fx.tier === 4 ? "var(--accent)" : fx.tier <= 1 ? "var(--win)" : "var(--ink)",
+                    textDecoration: "none",
+                  }}
+                >
+                  {fx.isHome ? "H" : "A"} · {fx.opponent} <span style={{ color: "var(--muted)" }}>({fx.date})</span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
       </section>
 
       {odds && league && (

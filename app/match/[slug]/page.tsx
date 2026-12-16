@@ -199,6 +199,10 @@ export default async function MatchPage({ params }: { params: Promise<{ slug: st
         defaultId={pickSide}
         fixtureId={f.id}
         isUpcoming={!finalResult && f.date > nowIso}
+        homeClub={f.home.club}
+        awayClub={f.away.club}
+        homeElo={f.home.elo}
+        awayElo={f.away.elo}
       />
 
       {(sparkH || sparkA) && (

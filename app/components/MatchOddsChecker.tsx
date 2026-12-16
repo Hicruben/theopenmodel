@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import Link from "next/link";
+import { matchProb, marketProbs } from "@/lib/model";
 
 export interface MarketOption {
   id: string;
@@ -41,17 +42,47 @@ export function MatchOddsChecker({
   defaultId,
   fixtureId,
   isUpcoming,
+  homeClub,
+  awayClub,
+  homeElo,
+  awayElo,
 }: {
   markets: MarketOption[];
   defaultId?: string;
   fixtureId?: number;
   isUpcoming?: boolean;
+  homeClub?: string;
+  awayClub?: string;
+  homeElo?: number;
+  awayElo?: number;
 }) {
   const [fmt, setFmt] = useState<OddsFormat>("decimal");
   const [selectedId, setSelectedId] = useState<string>(defaultId || markets[0]?.id || "");
   const [bookOddsInput, setBookOddsInput] = useState<string>("");
+  const [showAdjust, setShowAdjust] = useState(false);
+  const [homeDelta, setHomeDelta] = useState(0);
+  const [awayDelta, setAwayDelta] = useState(0);
 
-  const active = markets.find((m) => m.id === selectedId) || markets[0];
+  const canAdjust = Boolean(homeClub && awayClub && typeof homeElo === "number" && typeof awayElo === "number");
+  const isAdjusted = canAdjust && (homeDelta !== 0 || awayDelta !== 0);
+
+  const liveMarkets = useMemo<MarketOption[]>(() => {
+    if (!isAdjusted || typeof homeElo !== "number" || typeof awayElo !== "number" || !homeClub || !awayClub) {
+      return markets;
+    }
+    const p = matchProb(homeElo + homeDelta, awayElo + awayDelta);
+    const mk = marketProbs(homeElo + homeDelta, awayElo + awayDelta);
+    return [
+      { id: "home", label: `${homeClub} win`, prob: p.home },
+      { id: "draw", label: "Draw", prob: p.draw },
+      { id: "away", label: `${awayClub} win`, prob: p.away },
+      { id: "btts", label: "Both teams score", prob: mk.btts },
+      { id: "over25", label: "Over 2.5 goals", prob: mk.over25 },
+      { id: "under25", label: "Under 2.5 goals", prob: Math.max(0.001, 1 - mk.over25) },
+    ];
+  }, [isAdjusted, markets, homeClub, awayClub, homeElo, awayElo, homeDelta, awayDelta]);
+
+  const active = liveMarkets.find((m) => m.id === selectedId) || liveMarkets[0];
   if (!active) return null;
 
   const fairDec = active.prob > 0.001 ? 1 / active.prob : 0;
@@ -67,27 +98,119 @@ export function MatchOddsChecker({
   return (
     <section className="panel" style={{ marginTop: 22 }}>
       <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: 10 }}>
-        <span className="eyebrow plain">Fair odds &amp; value checker</span>
-        <div className="odds-seg" role="group" aria-label="Odds format">
-          {(["decimal", "american", "fractional"] as OddsFormat[]).map((f) => (
+        <span className="eyebrow plain">
+          Fair odds &amp; value checker{isAdjusted ? " (adjusted)" : ""}
+        </span>
+        <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 8 }}>
+          {canAdjust && (
             <button
-              key={f}
               type="button"
-              onClick={() => setFmt(f)}
-              className={fmt === f ? "is-active" : undefined}
+              onClick={() => setShowAdjust((v) => !v)}
+              className="mono"
+              style={{
+                fontSize: 10.5,
+                letterSpacing: ".04em",
+                textTransform: "uppercase",
+                padding: "6px 10px",
+                border: `1px solid ${showAdjust || isAdjusted ? "var(--accent)" : "var(--rule-strong)"}`,
+                background: isAdjusted ? "var(--accent-dim)" : "var(--paper)",
+                color: showAdjust || isAdjusted ? "var(--accent)" : "var(--ink-soft)",
+                cursor: "pointer",
+              }}
             >
-              {f}
+              {showAdjust ? "Hide injury slider" : "Adjust for injuries (±Elo)"}
             </button>
-          ))}
+          )}
+          <div className="odds-seg" role="group" aria-label="Odds format">
+            {(["decimal", "american", "fractional"] as OddsFormat[]).map((f) => (
+              <button
+                key={f}
+                type="button"
+                onClick={() => setFmt(f)}
+                className={fmt === f ? "is-active" : undefined}
+              >
+                {f}
+              </button>
+            ))}
+          </div>
         </div>
       </div>
+
+      {showAdjust && canAdjust && (
+        <div
+          style={{
+            marginTop: 14,
+            padding: "14px 16px",
+            border: "1px solid var(--rule-strong)",
+            background: "var(--paper)",
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+            gap: 16,
+          }}
+        >
+          <div>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: 6 }}>
+              <label htmlFor="home-elo-slider" className="mono" style={{ fontSize: 11, color: "var(--ink-soft)" }}>
+                {homeClub} ({(homeElo ?? 0) + homeDelta})
+              </label>
+              <span className="mono tnum" style={{ fontSize: 11.5, color: homeDelta > 0 ? "var(--win)" : homeDelta < 0 ? "var(--loss)" : "var(--muted)" }}>
+                {homeDelta > 0 ? `+${homeDelta}` : homeDelta} Elo
+              </span>
+            </div>
+            <input
+              id="home-elo-slider"
+              type="range"
+              min={-100}
+              max={100}
+              step={5}
+              value={homeDelta}
+              onChange={(e) => setHomeDelta(Number(e.target.value))}
+              style={{ width: "100%", accentColor: "var(--accent)" }}
+            />
+          </div>
+          <div>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: 6 }}>
+              <label htmlFor="away-elo-slider" className="mono" style={{ fontSize: 11, color: "var(--ink-soft)" }}>
+                {awayClub} ({(awayElo ?? 0) + awayDelta})
+              </label>
+              <span className="mono tnum" style={{ fontSize: 11.5, color: awayDelta > 0 ? "var(--win)" : awayDelta < 0 ? "var(--loss)" : "var(--muted)" }}>
+                {awayDelta > 0 ? `+${awayDelta}` : awayDelta} Elo
+              </span>
+            </div>
+            <input
+              id="away-elo-slider"
+              type="range"
+              min={-100}
+              max={100}
+              step={5}
+              value={awayDelta}
+              onChange={(e) => setAwayDelta(Number(e.target.value))}
+              style={{ width: "100%", accentColor: "var(--accent)" }}
+            />
+          </div>
+          <div style={{ gridColumn: "1 / -1", display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
+            <span className="mono" style={{ fontSize: 10.5, color: "var(--muted)" }}>
+              Rule of thumb: key starter out ≈ −30 Elo · major injury crisis ≈ −65 Elo · key return ≈ +25 Elo
+            </span>
+            {isAdjusted && (
+              <button
+                type="button"
+                onClick={() => { setHomeDelta(0); setAwayDelta(0); }}
+                className="parlay-clear-btn"
+              >
+                Reset to model baseline
+              </button>
+            )}
+          </div>
+        </div>
+      )}
 
       <p style={{ fontSize: 13.5, color: "var(--ink-soft)", margin: "10px 0 14px" }}>
         Fair odds are simply <span className="mono">1 / probability</span> with zero bookmaker margin. Select an outcome and enter any market price to check mathematical edge and expected value.
       </p>
 
       <div className="odds-markets">
-        {markets.map((m) => {
+        {liveMarkets.map((m) => {
           const isSelected = m.id === active.id;
           return (
             <button

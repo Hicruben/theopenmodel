@@ -1,8 +1,9 @@
 import Link from "next/link";
 
 export const metadata = {
-  title: "Football predictions explained for beginners",
-  description: "A simple guide to home wins, draws, away wins, percentages, team strength and season chances. No football or statistics knowledge needed.",
+  title: "Football predictions explained — win %, fair odds, Over 2.5 & parlays",
+  description: "A plain-English guide to football win probabilities, fair odds, expected value (EV), Over 2.5 / BTTS, fixture difficulty and why parlays shrink faster than expected.",
+  alternates: { canonical: "/guide/" },
 };
 
 export default function Guide() {
@@ -58,25 +59,47 @@ export default function Guide() {
         direction the current numbers do not expect.
       </p>
 
-      <h2>6. How are past predictions checked?</h2>
+      <h2>6. What are “fair odds” and expected value (EV)?</h2>
       <p>
-        We publish a prediction before the match, compare its most likely result with the final score,
-        and keep both correct and incorrect results visible. The project&apos;s separate international model
-        had 70 correct top picks from 102 completed World Cup matches through 15 July 2026. That history
-        is evidence about past performance, not a guarantee for a future match.{" "}
-        <Link href="/record/">See the past results</Link>.
+        Every probability has a break-even decimal price: <b>Fair Odds = 1 / probability</b>. For
+        example, a 50% win chance equals fair odds of <b>2.00</b> with zero bookmaker margin. On every
+        match page, you can enter a market price to compare the implied probability against our model
+        and check whether the mathematical expected value (EV) is positive or negative.{" "}
+        <Link href="/predictions/today/">Try it on today&apos;s matches →</Link>
       </p>
 
-      <h2>7. What can the prediction miss?</h2>
+      <h2>7. How do Over 2.5 goals and BTTS probabilities work?</h2>
       <p>
-        Football contains luck, red cards, injuries, tactical changes and human decisions. A model can
-        organise what is known before kickoff, but it cannot remove uncertainty. Treat a higher number
-        as “more likely,” never as “certain.”
+        Because the model calculates a full scoreline probability grid (0–0, 1–0, 2–1, 3–1, etc.),
+        adding up all scorelines with 3 or more total goals gives the <b>Over 2.5 goals</b> probability,
+        and adding up all scorelines where both teams score at least once gives <b>BTTS</b>.{" "}
+        <Link href="/predictions/over-2-5-goals/">See Over 2.5 goals</Link> ·{" "}
+        <Link href="/predictions/btts/">See BTTS predictions</Link>.
+      </p>
+
+      <h2>8. Why do parlays (accumulators) hit less often than expected?</h2>
+      <p>
+        When you combine independent matches, probabilities multiply rather than average. Three
+        70% favourites feel “safe,” yet <code>0.70 × 0.70 × 0.70 = 34.3%</code> — roughly a 1-in-3
+        chance. Our <Link href="/tools/parlay/">Parlay reality check</Link> lets you test any multi-leg
+        combination before you assume it is likely.
+      </p>
+
+      <h2>9. How are past predictions checked — and what can the model miss?</h2>
+      <p>
+        We lock predictions in a public Git snapshot before kickoff, compare our top pick against the
+        final score (and closing market odds), and keep both hits and misses visible on{" "}
+        <Link href="/record/">the public track record</Link>. Football still contains injuries, red
+        cards, tactical shifts and luck — use the <b>±100 Elo injury slider</b> on any match page to
+        test how team news shifts the numbers, and check upcoming{" "}
+        <Link href="/tools/schedule/">fixture difficulty</Link> before judging recent form.
       </p>
 
       <div className="beginner-guide-actions">
-        <Link href="/matches/" className="signal-button">See upcoming predictions <span aria-hidden>→</span></Link>
-        <Link href="/methodology/" className="text-action">Read the technical methodology <span aria-hidden>↗</span></Link>
+        <Link href="/predictions/today/" className="signal-button">Today&apos;s predictions <span aria-hidden>→</span></Link>
+        <Link href="/tools/parlay/" className="text-action">Parlay reality check <span aria-hidden>→</span></Link>
+        <Link href="/tools/schedule/" className="text-action">Fixture difficulty <span aria-hidden>→</span></Link>
+        <Link href="/methodology/" className="text-action">Technical methodology <span aria-hidden>↗</span></Link>
       </div>
     </main>
   );

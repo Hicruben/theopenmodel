@@ -1,22 +1,25 @@
 import Link from "next/link";
+import { clubRecord } from "@/lib/record";
 
 export const metadata = {
   title: "About — who runs The Open Model and why",
-  description: "An independent football prediction project that explains its percentages and keeps correct and incorrect past results visible.",
+  description: "An independent open-source football prediction engine covering Europe's top five leagues with live pre-kickoff verification, fair odds, and public CSV/JSON data.",
+  alternates: { canonical: "/about/" },
 };
 
 export default function About() {
+  const rec = clubRecord();
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "The Open Model",
     url: "https://theopenmodel.com",
-    description: "Independent football prediction project with a public, checkable World Cup track record.",
+    description: "Independent open-source football prediction project with daily verified club-season and World Cup track records.",
     foundingDate: "2026",
     sameAs: [
+      "https://github.com/Hicruben/theopenmodel",
       "https://github.com/Hicruben/world-cup-2026-prediction-model",
       "https://t.me/world26ai",
-      "https://cup26matches.com",
     ],
   };
 
@@ -36,13 +39,15 @@ export default function About() {
         World Cup 2026 prediction model</a>. It compares team strength, estimates possible scores
         and turns those scores into a chance of each match result. Through 15 July 2026, its top pick
         was correct in <b>70 of 102 completed matches</b>, and it identified all four semi-finalists
-        before the quarter-finals. The tournament record is still being updated at{" "}
-        <a href="https://cup26matches.com">cup26matches.com</a>.
+        before the quarter-finals.
       </p>
       <p>
-        We then adapted the same type of score-probability framework for club football, using European
-        club-strength ratings. This site covers Europe&apos;s top five leagues. The club model starts
-        its own results history when the 2026–27 league season begins in August.
+        We then adapted the same Elo → Dixon-Coles → Monte Carlo framework for year-round club
+        football across Europe&apos;s top five leagues (Premier League, La Liga, Serie A, Bundesliga and
+        Ligue 1). Every morning, the site locks pre-kickoff probabilities into a public Git snapshot,
+        syncs final scores and closing market odds, and scores its live 2026–27 club record
+        {rec.n > 0 ? ` (${rec.hits} correct top picks from ${rec.n} locked matches so far)` : ""} in public on{" "}
+        <Link href="/record/">the track record page</Link>.
       </p>
 
       <h2>Who runs it</h2>

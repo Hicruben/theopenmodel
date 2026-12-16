@@ -83,6 +83,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <li><Link href="/news/">Football news</Link></li>
                 <li><Link href="/tools/">Football tools</Link></li>
                 <li><Link href="/tools/parlay/">Parlay reality check</Link></li>
+                <li><Link href="/tools/schedule/">Fixture difficulty (next 5)</Link></li>
                 <li><Link href="/tools/scenario/">What-if season simulator</Link></li>
                 <li><Link href="/clearest-calls/">Most confident predictions</Link></li>
                 <li><Link href="/movers/">Teams getting stronger or weaker</Link></li>

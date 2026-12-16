@@ -6,6 +6,7 @@ import { fairOdds, matchEditorialTags } from "@/lib/editorial";
 import { pct } from "@/lib/ui";
 import { Crest } from "../../components/Crest";
 import { Kickoff } from "../../components/Kickoff";
+import { CopyBriefingButton } from "../../components/CopyBriefingButton";
 
 export const metadata = {
   title: "Weekend Football Predictions — Saturday & Sunday Win % and Fair Odds",
@@ -58,6 +59,14 @@ export default function WeekendPredictionsPage() {
     items: enriched.filter((x) => x.f.league.slug === l.slug),
   })).filter((g) => g.items.length > 0);
 
+  const weekendBriefing = [
+    `The Open Model — Weekend Football Briefing (${enriched.length} matches)`,
+    topFavourites[0] ? `• Weekend banker: ${topFavourites[0].f.home.club} vs ${topFavourites[0].f.away.club} — ${topFavourites[0].pick} ${pct(topFavourites[0].topProb)} (fair ${fairOdds(topFavourites[0].topProb)})` : "",
+    upsetCandidate ? `• Upset watch: ${upsetCandidate.f.home.club} vs ${upsetCandidate.f.away.club} (${pct(upsetCandidate.p.home)} / ${pct(upsetCandidate.p.draw)} / ${pct(upsetCandidate.p.away)})` : "",
+    goalFest ? `• Highest xG: ${goalFest.f.home.club} vs ${goalFest.f.away.club} (${(goalFest.p.xgHome + goalFest.p.xgAway).toFixed(2)} xG, Over 2.5 ${pct(goalFest.mk.over25)})` : "",
+    `Full weekend slate & fair odds: https://theopenmodel.com/predictions/weekend/`,
+  ].filter(Boolean).join("\n");
+
   return (
     <main className="wrap" style={{ maxWidth: 1080 }}>
       <p className="crumbs">
@@ -82,6 +91,7 @@ export default function WeekendPredictionsPage() {
         <Link href="/record/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
           Public track record →
         </Link>
+        <CopyBriefingButton text={weekendBriefing} label="Copy weekend briefing" />
       </div>
 
       {topFavourites[0] && upsetCandidate && goalFest && (
