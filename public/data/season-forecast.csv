@@ -1,82 +1,82 @@
 league,slug,club,elo,xPts,pTitle,pTop4,pRelegation
-premier-league,arsenal,"Arsenal",2065.7,83.6,0.789,0.9926,0
-premier-league,man-city,"Man City",1973.1,72.3,0.1316,0.8272,0
-premier-league,liverpool,"Liverpool",1915.9,65.1,0.0254,0.4942,0.0002
-premier-league,aston-villa,"Aston Villa",1899,62.8,0.0154,0.3762,0.0006
-premier-league,brentford,"Brentford",1899.3,62.8,0.0154,0.3696,0.0002
-premier-league,brighton,"Brighton",1890.5,62,0.0128,0.3294,0.0008
-premier-league,bournemouth,"Bournemouth",1864.9,58.6,0.0052,0.1872,0.0026
-premier-league,leeds,"Leeds",1846.8,56.2,0.0022,0.1328,0.0048
-premier-league,chelsea,"Chelsea",1839.9,55.1,0.0008,0.099,0.0082
-premier-league,newcastle,"Newcastle",1833.2,54.3,0.002,0.0808,0.0116
-premier-league,man-united,"Man United",1800.5,49.7,0.0002,0.0286,0.04
-premier-league,forest,"Forest",1796.5,49.4,0,0.0296,0.0436
-premier-league,tottenham,"Tottenham",1791.7,48.8,0,0.018,0.0412
-premier-league,everton,"Everton",1791.7,48.7,0,0.0198,0.0498
-premier-league,fulham,"Fulham",1777.2,47,0,0.0134,0.073
-premier-league,crystal-palace,"Crystal Palace",1728.7,40.8,0,0.001,0.2482
-premier-league,sunderland,"Sunderland",1715.3,39.3,0,0.0006,0.315
-premier-league,hull,"Hull",1676.8,34.5,0,0,0.5838
-premier-league,coventry,"Coventry",1656,31.9,0,0,0.7248
-premier-league,ipswich,"Ipswich",1626,28.7,0,0,0.8516
-la-liga,barcelona,"Barcelona",2012.8,91.6,0.7538,1,0
-la-liga,real-madrid,"Real Madrid",1947.9,84.7,0.225,0.9948,0
-la-liga,atletico,"Atletico",1856.1,73.9,0.0198,0.9,0
-la-liga,betis,"Betis",1772.7,63.3,0.0012,0.43,0.0008
-la-liga,villarreal,"Villarreal",1761.6,61.9,0.0002,0.3496,0.001
-la-liga,bilbao,"Bilbao",1714.1,55.9,0,0.1282,0.0114
-la-liga,sevilla,"Sevilla",1680.6,51.4,0,0.041,0.0326
-la-liga,valencia,"Valencia",1680.2,51.1,0,0.0402,0.0394
-la-liga,alaves,"Alaves",1664.2,49.2,0,0.0256,0.0642
-la-liga,sociedad,"Sociedad",1660.8,48.9,0,0.0238,0.0704
-la-liga,rayo-vallecano,"Rayo Vallecano",1658.9,48.7,0,0.0214,0.0664
-la-liga,celta,"Celta",1655.1,47.9,0,0.0204,0.078
-la-liga,espanyol,"Espanyol",1633.3,45.3,0,0.0072,0.141
-la-liga,osasuna,"Osasuna",1628.5,44.7,0,0.007,0.1582
-la-liga,santander,"Santander",1606.7,42.1,0,0.0024,0.256
-la-liga,elche,"Elche",1606.1,41.9,0,0.002,0.2566
-la-liga,levante,"Levante",1604.2,41.9,0,0.0032,0.26
-la-liga,getafe,"Getafe",1595.2,40.4,0,0.0022,0.3272
-la-liga,depor,"Depor",1585.6,39.3,0,0.001,0.3802
-la-liga,malaga,"Malaga",1500.3,29.6,0,0,0.8566
-serie-a,inter,"Inter",1900.4,81.1,0.599,0.9568,0
-serie-a,roma,"Roma",1843.4,73.9,0.179,0.7864,0
-serie-a,milan,"Milan",1811,69.9,0.0732,0.589,0
-serie-a,lazio,"Lazio",1807.7,69.4,0.0746,0.574,0
-serie-a,como,"Como",1793.7,67.5,0.0464,0.4662,0
-serie-a,napoli,"Napoli",1748.6,61.8,0.0104,0.2066,0.0002
-serie-a,juventus,"Juventus",1743.9,61,0.007,0.1746,0.0014
-serie-a,atalanta,"Atalanta",1735.4,59.7,0.0068,0.1374,0.0008
-serie-a,bologna,"Bologna",1718.3,57.7,0.0034,0.0926,0.004
-serie-a,frosinone,"Frosinone",1657.9,49.9,0.0002,0.0126,0.0316
-serie-a,torino,"Torino",1618.4,44.9,0,0.0008,0.1116
-serie-a,genoa,"Genoa",1614.3,44.1,0,0.0014,0.1248
-serie-a,fiorentina,"Fiorentina",1609.1,43.7,0,0.0012,0.1486
-serie-a,monza,"Monza",1582.8,40.4,0,0,0.2678
-serie-a,cagliari,"Cagliari",1578.2,39.8,0,0.0002,0.2942
-serie-a,sassuolo,"Sassuolo",1568,38.7,0,0,0.3442
-serie-a,udinese,"Udinese",1567.3,38.4,0,0,0.3556
-serie-a,parma,"Parma",1564.5,38,0,0,0.3726
-serie-a,venezia,"Venezia",1553.4,36.7,0,0.0002,0.4524
-serie-a,lecce,"Lecce",1546.5,35.8,0,0,0.4902
-bundesliga,bayern,"Bayern",1966.7,79.4,0.832,0.9976,0
-bundesliga,dortmund,"Dortmund",1859.2,68.2,0.1146,0.9188,0
-bundesliga,leverkusen,"Leverkusen",1820.8,64.1,0.037,0.8032,0
-bundesliga,freiburg,"Freiburg",1771.8,58.3,0.009,0.5024,0.0004
-bundesliga,rb-leipzig,"RB Leipzig",1745.2,55.1,0.0044,0.319,0.0014
-bundesliga,stuttgart,"Stuttgart",1724.6,52.8,0.0018,0.2114,0.005
-bundesliga,frankfurt,"Frankfurt",1680.4,47.5,0.0004,0.072,0.0232
-bundesliga,hoffenheim,"Hoffenheim",1677.1,47,0,0.0634,0.027
-bundesliga,augsburg,"Augsburg",1672.1,46.6,0,0.0582,0.0326
-bundesliga,mainz,"Mainz",1642.5,43,0.0006,0.0226,0.0794
-bundesliga,werder,"Werder",1638.5,42.8,0,0.019,0.0836
-bundesliga,koeln,"Koeln",1600.7,38.4,0,0.0026,0.2084
-bundesliga,elversberg,"Elversberg",1589.7,37.3,0,0.004,0.2528
-bundesliga,hamburg,"Hamburg",1582,36.4,0.0002,0.0024,0.2926
-bundesliga,gladbach,"Gladbach",1574.7,35.5,0,0.0024,0.342
-bundesliga,union-berlin,"Union Berlin",1557.9,33.6,0,0.0002,0.449
-bundesliga,paderborn,"Paderborn",1540.3,32,0,0.0006,0.5472
-bundesliga,schalke,"Schalke",1523.5,30.1,0,0.0002,0.6554
+premier-league,arsenal,"Arsenal",2068.3,83.9,0.7952,0.9914,0
+premier-league,man-city,"Man City",1975.3,72.8,0.129,0.8322,0
+premier-league,liverpool,"Liverpool",1920.9,65.7,0.0258,0.5126,0.0002
+premier-league,aston-villa,"Aston Villa",1914.2,64.9,0.0234,0.4686,0
+premier-league,brighton,"Brighton",1895.4,62.4,0.0108,0.3428,0
+premier-league,brentford,"Brentford",1875.5,59.9,0.0066,0.239,0.0012
+premier-league,bournemouth,"Bournemouth",1858.3,57.6,0.0038,0.1538,0.0044
+premier-league,leeds,"Leeds",1857.8,57.5,0.0022,0.1544,0.0054
+premier-league,newcastle,"Newcastle",1857,57.2,0.0028,0.1434,0.005
+premier-league,chelsea,"Chelsea",1824.6,53,0.0002,0.0614,0.0136
+premier-league,forest,"Forest",1804.5,50.6,0,0.0324,0.029
+premier-league,man-united,"Man United",1797.9,49.8,0,0.0254,0.0386
+premier-league,tottenham,"Tottenham",1786.7,48.3,0.0002,0.0172,0.0528
+premier-league,everton,"Everton",1783.6,47.9,0,0.0174,0.057
+premier-league,fulham,"Fulham",1766.1,45.5,0,0.0064,0.0946
+premier-league,crystal-palace,"Crystal Palace",1730.2,40.9,0,0.0014,0.2348
+premier-league,sunderland,"Sunderland",1713.8,39,0,0,0.3242
+premier-league,hull,"Hull",1674.5,34.3,0,0.0002,0.5966
+premier-league,coventry,"Coventry",1662.6,32.9,0,0,0.6688
+premier-league,ipswich,"Ipswich",1621.1,28,0,0,0.8738
+la-liga,barcelona,"Barcelona",2015.9,91.7,0.731,0.9994,0
+la-liga,real-madrid,"Real Madrid",1953.2,85.4,0.2434,0.998,0
+la-liga,atletico,"Atletico",1865.5,75,0.0236,0.9124,0
+la-liga,villarreal,"Villarreal",1773.7,63.5,0.001,0.4236,0
+la-liga,betis,"Betis",1762.9,62.2,0.001,0.3426,0.001
+la-liga,bilbao,"Bilbao",1723.9,57,0,0.1394,0.0042
+la-liga,sevilla,"Sevilla",1692.3,52.7,0,0.0576,0.0186
+la-liga,alaves,"Alaves",1674.1,50.4,0,0.031,0.0444
+la-liga,rayo-vallecano,"Rayo Vallecano",1663.3,49.2,0,0.0196,0.0536
+la-liga,valencia,"Valencia",1660.6,48.8,0,0.0188,0.0596
+la-liga,sociedad,"Sociedad",1658.1,48.6,0,0.0204,0.061
+la-liga,espanyol,"Espanyol",1653,47.9,0,0.0164,0.0692
+la-liga,celta,"Celta",1645.7,46.8,0,0.0094,0.098
+la-liga,osasuna,"Osasuna",1616.4,43.3,0,0.005,0.1886
+la-liga,getafe,"Getafe",1603.6,41.5,0,0.0026,0.264
+la-liga,levante,"Levante",1595.8,40.8,0,0.0004,0.2964
+la-liga,elche,"Elche",1596.2,40.7,0,0.002,0.2876
+la-liga,santander,"Santander",1595.1,40.5,0,0.0014,0.304
+la-liga,depor,"Depor",1580,38.9,0,0,0.3854
+la-liga,malaga,"Malaga",1496,29.1,0,0,0.8644
+serie-a,inter,"Inter",1906.4,81.5,0.635,0.9604,0
+serie-a,lazio,"Lazio",1821.9,71.2,0.1008,0.6416,0
+serie-a,roma,"Roma",1818.2,70.8,0.1006,0.6196,0
+serie-a,milan,"Milan",1808.6,69.4,0.0684,0.5554,0.0002
+serie-a,como,"Como",1796.1,67.9,0.0494,0.4614,0
+serie-a,juventus,"Juventus",1769.1,64.2,0.021,0.2912,0
+serie-a,napoli,"Napoli",1750.1,61.7,0.0126,0.194,0.0006
+serie-a,atalanta,"Atalanta",1733.9,59.7,0.007,0.1354,0.001
+serie-a,bologna,"Bologna",1731.4,59.6,0.0052,0.1286,0.0006
+serie-a,frosinone,"Frosinone",1643.7,48.1,0,0.0064,0.0524
+serie-a,torino,"Torino",1625.5,45.8,0,0.003,0.0844
+serie-a,fiorentina,"Fiorentina",1596,41.9,0,0.0004,0.1884
+serie-a,genoa,"Genoa",1594.6,41.8,0,0.0008,0.1936
+serie-a,monza,"Monza",1593.9,41.6,0,0.001,0.1998
+serie-a,udinese,"Udinese",1587,40.7,0,0.0002,0.2442
+serie-a,sassuolo,"Sassuolo",1582.1,40.4,0,0.0002,0.249
+serie-a,cagliari,"Cagliari",1571.1,38.9,0,0,0.3202
+serie-a,parma,"Parma",1550.4,36.4,0,0,0.4532
+serie-a,venezia,"Venezia",1542.4,35.4,0,0.0002,0.498
+serie-a,lecce,"Lecce",1540.5,35.3,0,0.0002,0.5144
+bundesliga,bayern,"Bayern",1969.5,79.5,0.8542,0.9984,0
+bundesliga,dortmund,"Dortmund",1842.1,66.2,0.067,0.854,0
+bundesliga,leverkusen,"Leverkusen",1829,65,0.0576,0.8164,0
+bundesliga,freiburg,"Freiburg",1778.7,59.2,0.0136,0.5196,0
+bundesliga,rb-leipzig,"RB Leipzig",1762.3,57.2,0.006,0.3974,0.0004
+bundesliga,stuttgart,"Stuttgart",1717.7,52,0.001,0.1658,0.0062
+bundesliga,hoffenheim,"Hoffenheim",1692.9,49.1,0,0.092,0.015
+bundesliga,augsburg,"Augsburg",1677,47.1,0.0002,0.0598,0.025
+bundesliga,frankfurt,"Frankfurt",1672.2,46.6,0.0004,0.054,0.0296
+bundesliga,mainz,"Mainz",1639.6,42.8,0,0.0186,0.0738
+bundesliga,werder,"Werder",1635.6,42.3,0,0.0152,0.086
+bundesliga,koeln,"Koeln",1603.6,38.7,0,0.0028,0.1854
+bundesliga,elversberg,"Elversberg",1587.6,36.9,0,0.0026,0.262
+bundesliga,hamburg,"Hamburg",1584.1,36.6,0,0.0022,0.2732
+bundesliga,gladbach,"Gladbach",1565.1,34.4,0,0.0008,0.3738
+bundesliga,union-berlin,"Union Berlin",1542.1,32,0,0.0002,0.5336
+bundesliga,paderborn,"Paderborn",1535.4,31.4,0,0.0002,0.5604
+bundesliga,schalke,"Schalke",1533.1,31,0,0,0.5756
 ligue-1,paris-sg,"Paris SG",1985.9,82.3,0.9818,0.9996,0
 ligue-1,marseille,"Marseille",1754.1,57.7,0.0056,0.5694,0.0006
 ligue-1,lens,"Lens",1736.4,55.4,0.0036,0.4448,0.0026
