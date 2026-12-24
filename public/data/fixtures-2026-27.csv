@@ -741,26 +741,26 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2026-12-20T17:30:00+00:00,serie-a,"Regular Season - 16","Frosinone","Lazio",0.2211,0.2684,0.5105,1.07,1.71,https://theopenmodel.com/match/frosinone-vs-lazio-2026-12-20/
 2026-12-20T17:30:00+00:00,serie-a,"Regular Season - 16","Venezia","Monza",0.3544,0.2849,0.3607,1.38,1.4,https://theopenmodel.com/match/venezia-vs-monza-2026-12-20/
 2026-12-20T17:30:00+00:00,serie-a,"Regular Season - 16","Lecce","Inter",0.0768,0.1945,0.7287,0.6,2.18,https://theopenmodel.com/match/lecce-vs-inter-2026-12-20/
-2026-12-26T15:00:00+00:00,premier-league,"Regular Season - 17","Man United","Forest",0.4063,0.2832,0.3106,1.5,1.29,https://theopenmodel.com/match/man-united-vs-forest-2026-12-26/
-2026-12-26T15:00:00+00:00,premier-league,"Regular Season - 17","Newcastle","Man City",0.2812,0.2801,0.4386,1.22,1.56,https://theopenmodel.com/match/newcastle-vs-man-city-2026-12-26/
+2026-12-26T12:30:00+00:00,premier-league,"Regular Season - 17","Aston Villa","Leeds",0.4812,0.274,0.2448,1.65,1.13,https://theopenmodel.com/match/aston-villa-vs-leeds-2026-12-26/
 2026-12-26T15:00:00+00:00,premier-league,"Regular Season - 17","Fulham","Brighton",0.2698,0.2785,0.4517,1.19,1.59,https://theopenmodel.com/match/fulham-vs-brighton-2026-12-26/
 2026-12-26T15:00:00+00:00,premier-league,"Regular Season - 17","Everton","Sunderland",0.4973,0.2711,0.2316,1.69,1.09,https://theopenmodel.com/match/everton-vs-sunderland-2026-12-26/
 2026-12-26T15:00:00+00:00,premier-league,"Regular Season - 17","Tottenham","Bournemouth",0.3318,0.2844,0.3838,1.33,1.45,https://theopenmodel.com/match/tottenham-vs-bournemouth-2026-12-26/
-2026-12-26T15:00:00+00:00,premier-league,"Regular Season - 17","Crystal Palace","Arsenal",0.0935,0.2083,0.6982,0.67,2.11,https://theopenmodel.com/match/crystal-palace-vs-arsenal-2026-12-26/
 2026-12-26T15:00:00+00:00,premier-league,"Regular Season - 17","Ipswich","Brentford",0.1538,0.2444,0.6018,0.88,1.9,https://theopenmodel.com/match/ipswich-vs-brentford-2026-12-26/
-2026-12-26T15:00:00+00:00,premier-league,"Regular Season - 17","Hull","Liverpool",0.1603,0.2474,0.5923,0.9,1.88,https://theopenmodel.com/match/hull-vs-liverpool-2026-12-26/
-2026-12-26T15:00:00+00:00,premier-league,"Regular Season - 17","Aston Villa","Leeds",0.4812,0.274,0.2448,1.65,1.13,https://theopenmodel.com/match/aston-villa-vs-leeds-2026-12-26/
-2026-12-26T15:00:00+00:00,premier-league,"Regular Season - 17","Coventry","Chelsea",0.2368,0.2723,0.491,1.11,1.67,https://theopenmodel.com/match/coventry-vs-chelsea-2026-12-26/
-2026-12-30T20:00:00+00:00,premier-league,"Regular Season - 18","Man United","Sunderland",0.5146,0.2676,0.2179,1.72,1.06,https://theopenmodel.com/match/man-united-vs-sunderland-2026-12-30/
-2026-12-30T20:00:00+00:00,premier-league,"Regular Season - 18","Newcastle","Forest",0.4765,0.2748,0.2487,1.64,1.14,https://theopenmodel.com/match/newcastle-vs-forest-2026-12-30/
-2026-12-30T20:00:00+00:00,premier-league,"Regular Season - 18","Fulham","Arsenal",0.1175,0.2248,0.6576,0.76,2.02,https://theopenmodel.com/match/fulham-vs-arsenal-2026-12-30/
-2026-12-30T20:00:00+00:00,premier-league,"Regular Season - 18","Everton","Man City",0.2084,0.2649,0.5267,1.03,1.75,https://theopenmodel.com/match/everton-vs-man-city-2026-12-30/
-2026-12-30T20:00:00+00:00,premier-league,"Regular Season - 18","Tottenham","Brighton",0.2914,0.2814,0.4272,1.24,1.54,https://theopenmodel.com/match/tottenham-vs-brighton-2026-12-30/
-2026-12-30T20:00:00+00:00,premier-league,"Regular Season - 18","Crystal Palace","Bournemouth",0.271,0.2787,0.4503,1.19,1.59,https://theopenmodel.com/match/crystal-palace-vs-bournemouth-2026-12-30/
-2026-12-30T20:00:00+00:00,premier-league,"Regular Season - 18","Ipswich","Chelsea",0.1975,0.2615,0.5409,1,1.78,https://theopenmodel.com/match/ipswich-vs-chelsea-2026-12-30/
-2026-12-30T20:00:00+00:00,premier-league,"Regular Season - 18","Hull","Leeds",0.2162,0.2671,0.5166,1.05,1.73,https://theopenmodel.com/match/hull-vs-leeds-2026-12-30/
-2026-12-30T20:00:00+00:00,premier-league,"Regular Season - 18","Aston Villa","Liverpool",0.4061,0.2832,0.3107,1.5,1.29,https://theopenmodel.com/match/aston-villa-vs-liverpool-2026-12-30/
-2026-12-30T20:00:00+00:00,premier-league,"Regular Season - 18","Coventry","Brentford",0.1891,0.2587,0.5522,0.98,1.8,https://theopenmodel.com/match/coventry-vs-brentford-2026-12-30/
+2026-12-26T17:30:00+00:00,premier-league,"Regular Season - 17","Hull","Liverpool",0.1603,0.2474,0.5923,0.9,1.88,https://theopenmodel.com/match/hull-vs-liverpool-2026-12-26/
+2026-12-26T20:00:00+00:00,premier-league,"Regular Season - 17","Newcastle","Man City",0.2812,0.2801,0.4386,1.22,1.56,https://theopenmodel.com/match/newcastle-vs-man-city-2026-12-26/
+2026-12-27T14:00:00+00:00,premier-league,"Regular Season - 17","Coventry","Chelsea",0.2368,0.2723,0.491,1.11,1.67,https://theopenmodel.com/match/coventry-vs-chelsea-2026-12-27/
+2026-12-27T16:30:00+00:00,premier-league,"Regular Season - 17","Man United","Forest",0.4063,0.2832,0.3106,1.5,1.29,https://theopenmodel.com/match/man-united-vs-forest-2026-12-27/
+2026-12-27T19:00:00+00:00,premier-league,"Regular Season - 17","Crystal Palace","Arsenal",0.0935,0.2083,0.6982,0.67,2.11,https://theopenmodel.com/match/crystal-palace-vs-arsenal-2026-12-27/
+2026-12-29T19:30:00+00:00,premier-league,"Regular Season - 18","Tottenham","Brighton",0.2914,0.2814,0.4272,1.24,1.54,https://theopenmodel.com/match/tottenham-vs-brighton-2026-12-29/
+2026-12-29T19:30:00+00:00,premier-league,"Regular Season - 18","Hull","Leeds",0.2162,0.2671,0.5166,1.05,1.73,https://theopenmodel.com/match/hull-vs-leeds-2026-12-29/
+2026-12-29T20:15:00+00:00,premier-league,"Regular Season - 18","Everton","Man City",0.2084,0.2649,0.5267,1.03,1.75,https://theopenmodel.com/match/everton-vs-man-city-2026-12-29/
+2026-12-30T19:30:00+00:00,premier-league,"Regular Season - 18","Man United","Sunderland",0.5146,0.2676,0.2179,1.72,1.06,https://theopenmodel.com/match/man-united-vs-sunderland-2026-12-30/
+2026-12-30T19:30:00+00:00,premier-league,"Regular Season - 18","Newcastle","Forest",0.4765,0.2748,0.2487,1.64,1.14,https://theopenmodel.com/match/newcastle-vs-forest-2026-12-30/
+2026-12-30T19:30:00+00:00,premier-league,"Regular Season - 18","Fulham","Arsenal",0.1175,0.2248,0.6576,0.76,2.02,https://theopenmodel.com/match/fulham-vs-arsenal-2026-12-30/
+2026-12-30T19:30:00+00:00,premier-league,"Regular Season - 18","Crystal Palace","Bournemouth",0.271,0.2787,0.4503,1.19,1.59,https://theopenmodel.com/match/crystal-palace-vs-bournemouth-2026-12-30/
+2026-12-30T19:30:00+00:00,premier-league,"Regular Season - 18","Coventry","Brentford",0.1891,0.2587,0.5522,0.98,1.8,https://theopenmodel.com/match/coventry-vs-brentford-2026-12-30/
+2026-12-30T20:15:00+00:00,premier-league,"Regular Season - 18","Ipswich","Chelsea",0.1975,0.2615,0.5409,1,1.78,https://theopenmodel.com/match/ipswich-vs-chelsea-2026-12-30/
+2026-12-30T20:15:00+00:00,premier-league,"Regular Season - 18","Aston Villa","Liverpool",0.4061,0.2832,0.3107,1.5,1.29,https://theopenmodel.com/match/aston-villa-vs-liverpool-2026-12-30/
 2027-01-02T15:00:00+00:00,premier-league,"Regular Season - 19","Bournemouth","Aston Villa",0.3494,0.2849,0.3657,1.37,1.41,https://theopenmodel.com/match/bournemouth-vs-aston-villa-2027-01-02/
 2027-01-02T15:00:00+00:00,premier-league,"Regular Season - 19","Liverpool","Coventry",0.7177,0.1996,0.0827,2.16,0.62,https://theopenmodel.com/match/liverpool-vs-coventry-2027-01-02/
 2027-01-02T15:00:00+00:00,premier-league,"Regular Season - 19","Arsenal","Ipswich",0.8631,0.1157,0.0212,2.63,0.3,https://theopenmodel.com/match/arsenal-vs-ipswich-2027-01-02/

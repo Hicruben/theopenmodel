@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "license": "CC BY 4.0 — link to theopenmodel.com",
  "rows": [
   {
@@ -9649,30 +9649,17 @@
    "url": "https://theopenmodel.com/match/lecce-vs-inter-2026-12-20/"
   },
   {
-   "date": "2026-12-26T15:00:00+00:00",
+   "date": "2026-12-26T12:30:00+00:00",
    "league": "premier-league",
    "round": "Regular Season - 17",
-   "home": "Man United",
-   "away": "Forest",
-   "pHome": 0.4063,
-   "pDraw": 0.2832,
-   "pAway": 0.3106,
-   "xgHome": 1.5,
-   "xgAway": 1.29,
-   "url": "https://theopenmodel.com/match/man-united-vs-forest-2026-12-26/"
-  },
-  {
-   "date": "2026-12-26T15:00:00+00:00",
-   "league": "premier-league",
-   "round": "Regular Season - 17",
-   "home": "Newcastle",
-   "away": "Man City",
-   "pHome": 0.2812,
-   "pDraw": 0.2801,
-   "pAway": 0.4386,
-   "xgHome": 1.22,
-   "xgAway": 1.56,
-   "url": "https://theopenmodel.com/match/newcastle-vs-man-city-2026-12-26/"
+   "home": "Aston Villa",
+   "away": "Leeds",
+   "pHome": 0.4812,
+   "pDraw": 0.274,
+   "pAway": 0.2448,
+   "xgHome": 1.65,
+   "xgAway": 1.13,
+   "url": "https://theopenmodel.com/match/aston-villa-vs-leeds-2026-12-26/"
   },
   {
    "date": "2026-12-26T15:00:00+00:00",
@@ -9717,19 +9704,6 @@
    "date": "2026-12-26T15:00:00+00:00",
    "league": "premier-league",
    "round": "Regular Season - 17",
-   "home": "Crystal Palace",
-   "away": "Arsenal",
-   "pHome": 0.0935,
-   "pDraw": 0.2083,
-   "pAway": 0.6982,
-   "xgHome": 0.67,
-   "xgAway": 2.11,
-   "url": "https://theopenmodel.com/match/crystal-palace-vs-arsenal-2026-12-26/"
-  },
-  {
-   "date": "2026-12-26T15:00:00+00:00",
-   "league": "premier-league",
-   "round": "Regular Season - 17",
    "home": "Ipswich",
    "away": "Brentford",
    "pHome": 0.1538,
@@ -9740,7 +9714,7 @@
    "url": "https://theopenmodel.com/match/ipswich-vs-brentford-2026-12-26/"
   },
   {
-   "date": "2026-12-26T15:00:00+00:00",
+   "date": "2026-12-26T17:30:00+00:00",
    "league": "premier-league",
    "round": "Regular Season - 17",
    "home": "Hull",
@@ -9753,20 +9727,20 @@
    "url": "https://theopenmodel.com/match/hull-vs-liverpool-2026-12-26/"
   },
   {
-   "date": "2026-12-26T15:00:00+00:00",
+   "date": "2026-12-26T20:00:00+00:00",
    "league": "premier-league",
    "round": "Regular Season - 17",
-   "home": "Aston Villa",
-   "away": "Leeds",
-   "pHome": 0.4812,
-   "pDraw": 0.274,
-   "pAway": 0.2448,
-   "xgHome": 1.65,
-   "xgAway": 1.13,
-   "url": "https://theopenmodel.com/match/aston-villa-vs-leeds-2026-12-26/"
+   "home": "Newcastle",
+   "away": "Man City",
+   "pHome": 0.2812,
+   "pDraw": 0.2801,
+   "pAway": 0.4386,
+   "xgHome": 1.22,
+   "xgAway": 1.56,
+   "url": "https://theopenmodel.com/match/newcastle-vs-man-city-2026-12-26/"
   },
   {
-   "date": "2026-12-26T15:00:00+00:00",
+   "date": "2026-12-27T14:00:00+00:00",
    "league": "premier-league",
    "round": "Regular Season - 17",
    "home": "Coventry",
@@ -9776,10 +9750,75 @@
    "pAway": 0.491,
    "xgHome": 1.11,
    "xgAway": 1.67,
-   "url": "https://theopenmodel.com/match/coventry-vs-chelsea-2026-12-26/"
+   "url": "https://theopenmodel.com/match/coventry-vs-chelsea-2026-12-27/"
   },
   {
-   "date": "2026-12-30T20:00:00+00:00",
+   "date": "2026-12-27T16:30:00+00:00",
+   "league": "premier-league",
+   "round": "Regular Season - 17",
+   "home": "Man United",
+   "away": "Forest",
+   "pHome": 0.4063,
+   "pDraw": 0.2832,
+   "pAway": 0.3106,
+   "xgHome": 1.5,
+   "xgAway": 1.29,
+   "url": "https://theopenmodel.com/match/man-united-vs-forest-2026-12-27/"
+  },
+  {
+   "date": "2026-12-27T19:00:00+00:00",
+   "league": "premier-league",
+   "round": "Regular Season - 17",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "pHome": 0.0935,
+   "pDraw": 0.2083,
+   "pAway": 0.6982,
+   "xgHome": 0.67,
+   "xgAway": 2.11,
+   "url": "https://theopenmodel.com/match/crystal-palace-vs-arsenal-2026-12-27/"
+  },
+  {
+   "date": "2026-12-29T19:30:00+00:00",
+   "league": "premier-league",
+   "round": "Regular Season - 18",
+   "home": "Tottenham",
+   "away": "Brighton",
+   "pHome": 0.2914,
+   "pDraw": 0.2814,
+   "pAway": 0.4272,
+   "xgHome": 1.24,
+   "xgAway": 1.54,
+   "url": "https://theopenmodel.com/match/tottenham-vs-brighton-2026-12-29/"
+  },
+  {
+   "date": "2026-12-29T19:30:00+00:00",
+   "league": "premier-league",
+   "round": "Regular Season - 18",
+   "home": "Hull",
+   "away": "Leeds",
+   "pHome": 0.2162,
+   "pDraw": 0.2671,
+   "pAway": 0.5166,
+   "xgHome": 1.05,
+   "xgAway": 1.73,
+   "url": "https://theopenmodel.com/match/hull-vs-leeds-2026-12-29/"
+  },
+  {
+   "date": "2026-12-29T20:15:00+00:00",
+   "league": "premier-league",
+   "round": "Regular Season - 18",
+   "home": "Everton",
+   "away": "Man City",
+   "pHome": 0.2084,
+   "pDraw": 0.2649,
+   "pAway": 0.5267,
+   "xgHome": 1.03,
+   "xgAway": 1.75,
+   "url": "https://theopenmodel.com/match/everton-vs-man-city-2026-12-29/"
+  },
+  {
+   "date": "2026-12-30T19:30:00+00:00",
    "league": "premier-league",
    "round": "Regular Season - 18",
    "home": "Man United",
@@ -9792,7 +9831,7 @@
    "url": "https://theopenmodel.com/match/man-united-vs-sunderland-2026-12-30/"
   },
   {
-   "date": "2026-12-30T20:00:00+00:00",
+   "date": "2026-12-30T19:30:00+00:00",
    "league": "premier-league",
    "round": "Regular Season - 18",
    "home": "Newcastle",
@@ -9805,7 +9844,7 @@
    "url": "https://theopenmodel.com/match/newcastle-vs-forest-2026-12-30/"
   },
   {
-   "date": "2026-12-30T20:00:00+00:00",
+   "date": "2026-12-30T19:30:00+00:00",
    "league": "premier-league",
    "round": "Regular Season - 18",
    "home": "Fulham",
@@ -9818,33 +9857,7 @@
    "url": "https://theopenmodel.com/match/fulham-vs-arsenal-2026-12-30/"
   },
   {
-   "date": "2026-12-30T20:00:00+00:00",
-   "league": "premier-league",
-   "round": "Regular Season - 18",
-   "home": "Everton",
-   "away": "Man City",
-   "pHome": 0.2084,
-   "pDraw": 0.2649,
-   "pAway": 0.5267,
-   "xgHome": 1.03,
-   "xgAway": 1.75,
-   "url": "https://theopenmodel.com/match/everton-vs-man-city-2026-12-30/"
-  },
-  {
-   "date": "2026-12-30T20:00:00+00:00",
-   "league": "premier-league",
-   "round": "Regular Season - 18",
-   "home": "Tottenham",
-   "away": "Brighton",
-   "pHome": 0.2914,
-   "pDraw": 0.2814,
-   "pAway": 0.4272,
-   "xgHome": 1.24,
-   "xgAway": 1.54,
-   "url": "https://theopenmodel.com/match/tottenham-vs-brighton-2026-12-30/"
-  },
-  {
-   "date": "2026-12-30T20:00:00+00:00",
+   "date": "2026-12-30T19:30:00+00:00",
    "league": "premier-league",
    "round": "Regular Season - 18",
    "home": "Crystal Palace",
@@ -9857,7 +9870,20 @@
    "url": "https://theopenmodel.com/match/crystal-palace-vs-bournemouth-2026-12-30/"
   },
   {
-   "date": "2026-12-30T20:00:00+00:00",
+   "date": "2026-12-30T19:30:00+00:00",
+   "league": "premier-league",
+   "round": "Regular Season - 18",
+   "home": "Coventry",
+   "away": "Brentford",
+   "pHome": 0.1891,
+   "pDraw": 0.2587,
+   "pAway": 0.5522,
+   "xgHome": 0.98,
+   "xgAway": 1.8,
+   "url": "https://theopenmodel.com/match/coventry-vs-brentford-2026-12-30/"
+  },
+  {
+   "date": "2026-12-30T20:15:00+00:00",
    "league": "premier-league",
    "round": "Regular Season - 18",
    "home": "Ipswich",
@@ -9870,20 +9896,7 @@
    "url": "https://theopenmodel.com/match/ipswich-vs-chelsea-2026-12-30/"
   },
   {
-   "date": "2026-12-30T20:00:00+00:00",
-   "league": "premier-league",
-   "round": "Regular Season - 18",
-   "home": "Hull",
-   "away": "Leeds",
-   "pHome": 0.2162,
-   "pDraw": 0.2671,
-   "pAway": 0.5166,
-   "xgHome": 1.05,
-   "xgAway": 1.73,
-   "url": "https://theopenmodel.com/match/hull-vs-leeds-2026-12-30/"
-  },
-  {
-   "date": "2026-12-30T20:00:00+00:00",
+   "date": "2026-12-30T20:15:00+00:00",
    "league": "premier-league",
    "round": "Regular Season - 18",
    "home": "Aston Villa",
@@ -9894,19 +9907,6 @@
    "xgHome": 1.5,
    "xgAway": 1.29,
    "url": "https://theopenmodel.com/match/aston-villa-vs-liverpool-2026-12-30/"
-  },
-  {
-   "date": "2026-12-30T20:00:00+00:00",
-   "league": "premier-league",
-   "round": "Regular Season - 18",
-   "home": "Coventry",
-   "away": "Brentford",
-   "pHome": 0.1891,
-   "pDraw": 0.2587,
-   "pAway": 0.5522,
-   "xgHome": 0.98,
-   "xgAway": 1.8,
-   "url": "https://theopenmodel.com/match/coventry-vs-brentford-2026-12-30/"
   },
   {
    "date": "2027-01-02T15:00:00+00:00",
