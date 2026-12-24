@@ -1761,26 +1761,15 @@
    "away": "Crystal Palace"
   },
   {
-   "id": 1557534,
-   "date": "2026-12-26T15:00:00+00:00",
+   "id": 1557527,
+   "date": "2026-12-26T12:30:00+00:00",
    "round": "Regular Season - 17",
-   "venue": "Old Trafford",
-   "city": "Manchester",
-   "homeId": 33,
-   "awayId": 65,
-   "home": "Manchester United",
-   "away": "Nottingham Forest"
-  },
-  {
-   "id": 1557535,
-   "date": "2026-12-26T15:00:00+00:00",
-   "round": "Regular Season - 17",
-   "venue": "St. James' Park",
-   "city": "Newcastle",
-   "homeId": 34,
-   "awayId": 50,
-   "home": "Newcastle",
-   "away": "Manchester City"
+   "venue": "Villa Park",
+   "city": "Birmingham",
+   "homeId": 66,
+   "awayId": 63,
+   "home": "Aston Villa",
+   "away": "Leeds"
   },
   {
    "id": 1557531,
@@ -1816,17 +1805,6 @@
    "away": "Bournemouth"
   },
   {
-   "id": 1557529,
-   "date": "2026-12-26T15:00:00+00:00",
-   "round": "Regular Season - 17",
-   "venue": "Selhurst Park",
-   "city": "London",
-   "homeId": 52,
-   "awayId": 42,
-   "home": "Crystal Palace",
-   "away": "Arsenal"
-  },
-  {
    "id": 1557533,
    "date": "2026-12-26T15:00:00+00:00",
    "round": "Regular Season - 17",
@@ -1839,7 +1817,7 @@
   },
   {
    "id": 1557532,
-   "date": "2026-12-26T15:00:00+00:00",
+   "date": "2026-12-26T17:30:00+00:00",
    "round": "Regular Season - 17",
    "venue": "MKM Stadium",
    "city": "Hull",
@@ -1849,19 +1827,19 @@
    "away": "Liverpool"
   },
   {
-   "id": 1557527,
-   "date": "2026-12-26T15:00:00+00:00",
+   "id": 1557535,
+   "date": "2026-12-26T20:00:00+00:00",
    "round": "Regular Season - 17",
-   "venue": "Villa Park",
-   "city": "Birmingham",
-   "homeId": 66,
-   "awayId": 63,
-   "home": "Aston Villa",
-   "away": "Leeds"
+   "venue": "St. James' Park",
+   "city": "Newcastle",
+   "homeId": 34,
+   "awayId": 50,
+   "home": "Newcastle",
+   "away": "Manchester City"
   },
   {
    "id": 1557528,
-   "date": "2026-12-26T15:00:00+00:00",
+   "date": "2026-12-27T14:00:00+00:00",
    "round": "Regular Season - 17",
    "venue": "Coventry Building Society Arena",
    "city": "Coventry",
@@ -1871,8 +1849,63 @@
    "away": "Chelsea"
   },
   {
+   "id": 1557534,
+   "date": "2026-12-27T16:30:00+00:00",
+   "round": "Regular Season - 17",
+   "venue": "Old Trafford",
+   "city": "Manchester",
+   "homeId": 33,
+   "awayId": 65,
+   "home": "Manchester United",
+   "away": "Nottingham Forest"
+  },
+  {
+   "id": 1557529,
+   "date": "2026-12-27T19:00:00+00:00",
+   "round": "Regular Season - 17",
+   "venue": "Selhurst Park",
+   "city": "London",
+   "homeId": 52,
+   "awayId": 42,
+   "home": "Crystal Palace",
+   "away": "Arsenal"
+  },
+  {
+   "id": 1557546,
+   "date": "2026-12-29T19:30:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "Tottenham Hotspur Stadium",
+   "city": "London",
+   "homeId": 47,
+   "awayId": 51,
+   "home": "Tottenham",
+   "away": "Brighton"
+  },
+  {
+   "id": 1557542,
+   "date": "2026-12-29T19:30:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "MKM Stadium",
+   "city": "Hull",
+   "homeId": 64,
+   "awayId": 63,
+   "home": "Hull City",
+   "away": "Leeds"
+  },
+  {
+   "id": 1557540,
+   "date": "2026-12-29T20:15:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "Hill Dickinson Stadium",
+   "city": "Liverpool",
+   "homeId": 45,
+   "awayId": 50,
+   "home": "Everton",
+   "away": "Manchester City"
+  },
+  {
    "id": 1557544,
-   "date": "2026-12-30T20:00:00+00:00",
+   "date": "2026-12-30T19:30:00+00:00",
    "round": "Regular Season - 18",
    "venue": "Old Trafford",
    "city": "Manchester",
@@ -1883,7 +1916,7 @@
   },
   {
    "id": 1557545,
-   "date": "2026-12-30T20:00:00+00:00",
+   "date": "2026-12-30T19:30:00+00:00",
    "round": "Regular Season - 18",
    "venue": "St. James' Park",
    "city": "Newcastle",
@@ -1894,7 +1927,7 @@
   },
   {
    "id": 1557541,
-   "date": "2026-12-30T20:00:00+00:00",
+   "date": "2026-12-30T19:30:00+00:00",
    "round": "Regular Season - 18",
    "venue": "Craven Cottage",
    "city": "London",
@@ -1904,30 +1937,8 @@
    "away": "Arsenal"
   },
   {
-   "id": 1557540,
-   "date": "2026-12-30T20:00:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "Hill Dickinson Stadium",
-   "city": "Liverpool",
-   "homeId": 45,
-   "awayId": 50,
-   "home": "Everton",
-   "away": "Manchester City"
-  },
-  {
-   "id": 1557546,
-   "date": "2026-12-30T20:00:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "Tottenham Hotspur Stadium",
-   "city": "London",
-   "homeId": 47,
-   "awayId": 51,
-   "home": "Tottenham",
-   "away": "Brighton"
-  },
-  {
    "id": 1557539,
-   "date": "2026-12-30T20:00:00+00:00",
+   "date": "2026-12-30T19:30:00+00:00",
    "round": "Regular Season - 18",
    "venue": "Selhurst Park",
    "city": "London",
@@ -1937,8 +1948,19 @@
    "away": "Bournemouth"
   },
   {
+   "id": 1557538,
+   "date": "2026-12-30T19:30:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "Coventry Building Society Arena",
+   "city": "Coventry",
+   "homeId": 1346,
+   "awayId": 55,
+   "home": "Coventry",
+   "away": "Brentford"
+  },
+  {
    "id": 1557543,
-   "date": "2026-12-30T20:00:00+00:00",
+   "date": "2026-12-30T20:15:00+00:00",
    "round": "Regular Season - 18",
    "venue": "Portman Road",
    "city": "Ipswich",
@@ -1948,19 +1970,8 @@
    "away": "Chelsea"
   },
   {
-   "id": 1557542,
-   "date": "2026-12-30T20:00:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "MKM Stadium",
-   "city": "Hull",
-   "homeId": 64,
-   "awayId": 63,
-   "home": "Hull City",
-   "away": "Leeds"
-  },
-  {
    "id": 1557537,
-   "date": "2026-12-30T20:00:00+00:00",
+   "date": "2026-12-30T20:15:00+00:00",
    "round": "Regular Season - 18",
    "venue": "Villa Park",
    "city": "Birmingham",
@@ -1968,17 +1979,6 @@
    "awayId": 40,
    "home": "Aston Villa",
    "away": "Liverpool"
-  },
-  {
-   "id": 1557538,
-   "date": "2026-12-30T20:00:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "Coventry Building Society Arena",
-   "city": "Coventry",
-   "homeId": 1346,
-   "awayId": 55,
-   "home": "Coventry",
-   "away": "Brentford"
   },
   {
    "id": 1557548,
@@ -2204,7 +2204,7 @@
    "id": 1557575,
    "date": "2027-01-16T15:00:00+00:00",
    "round": "Regular Season - 21",
-   "venue": "St James’ Park",
+   "venue": "St James\u2019 Park",
    "city": "Newcastle",
    "homeId": 34,
    "awayId": 36,
@@ -2424,7 +2424,7 @@
    "id": 1557595,
    "date": "2027-01-30T15:00:00+00:00",
    "round": "Regular Season - 23",
-   "venue": "St James’ Park",
+   "venue": "St James\u2019 Park",
    "city": "Newcastle",
    "homeId": 34,
    "awayId": 51,
@@ -2655,7 +2655,7 @@
    "id": 1557615,
    "date": "2027-02-10T20:00:00+00:00",
    "round": "Regular Season - 25",
-   "venue": "St James’ Park",
+   "venue": "St James\u2019 Park",
    "city": "Newcastle",
    "homeId": 34,
    "awayId": 49,
@@ -2875,7 +2875,7 @@
    "id": 1557635,
    "date": "2027-02-27T15:00:00+00:00",
    "round": "Regular Season - 27",
-   "venue": "St James’ Park",
+   "venue": "St James\u2019 Park",
    "city": "Newcastle",
    "homeId": 34,
    "awayId": 55,
@@ -3194,7 +3194,7 @@
    "id": 1557665,
    "date": "2027-03-20T15:00:00+00:00",
    "round": "Regular Season - 30",
-   "venue": "St James’ Park",
+   "venue": "St James\u2019 Park",
    "city": "Newcastle",
    "homeId": 34,
    "awayId": 63,
@@ -3414,7 +3414,7 @@
    "id": 1557685,
    "date": "2027-04-17T14:00:00+00:00",
    "round": "Regular Season - 32",
-   "venue": "St James’ Park",
+   "venue": "St James\u2019 Park",
    "city": "Newcastle",
    "homeId": 34,
    "awayId": 47,
@@ -3535,7 +3535,7 @@
    "id": 1557694,
    "date": "2027-04-24T14:00:00+00:00",
    "round": "Regular Season - 33",
-   "venue": "St James’ Park",
+   "venue": "St James\u2019 Park",
    "city": "Newcastle",
    "homeId": 34,
    "awayId": 57,
@@ -3744,7 +3744,7 @@
    "id": 1557714,
    "date": "2027-05-08T14:00:00+00:00",
    "round": "Regular Season - 35",
-   "venue": "St James’ Park",
+   "venue": "St James\u2019 Park",
    "city": "Newcastle",
    "homeId": 34,
    "awayId": 1346,
@@ -3964,7 +3964,7 @@
    "id": 1557734,
    "date": "2027-05-23T14:00:00+00:00",
    "round": "Regular Season - 37",
-   "venue": "St James’ Park",
+   "venue": "St James\u2019 Park",
    "city": "Newcastle",
    "homeId": 34,
    "awayId": 52,
@@ -4197,7 +4197,7 @@
    "id": 1570341,
    "date": "2026-08-15T19:30:00+00:00",
    "round": "Regular Season - 1",
-   "venue": "Ramón Sánchez Pizjuán",
+   "venue": "Ram\u00f3n S\u00e1nchez Pizju\u00e1n",
    "city": "Seville",
    "homeId": 536,
    "awayId": 728,
@@ -4274,7 +4274,7 @@
    "id": 1570343,
    "date": "2026-08-22T15:00:00+00:00",
    "round": "Regular Season - 2",
-   "venue": "San Mamés",
+   "venue": "San Mam\u00e9s",
    "city": "Bilbao",
    "homeId": 531,
    "awayId": 536,
@@ -4318,7 +4318,7 @@
    "id": 1570348,
    "date": "2026-08-23T17:30:00+00:00",
    "round": "Regular Season - 2",
-   "venue": "Coliseum Alfonso Pérez",
+   "venue": "Coliseum Alfonso P\u00e9rez",
    "city": "Getafe",
    "homeId": 546,
    "awayId": 4665,
@@ -4329,7 +4329,7 @@
    "id": 1570346,
    "date": "2026-08-23T19:30:00+00:00",
    "round": "Regular Season - 2",
-   "venue": "Estadio Martínez Valero",
+   "venue": "Estadio Mart\u00ednez Valero",
    "city": "Elche",
    "homeId": 797,
    "awayId": 529,
@@ -4373,7 +4373,7 @@
    "id": 1570340,
    "date": "2026-08-26T19:00:00+00:00",
    "round": "Regular Season - 1",
-   "venue": "Bernabéu",
+   "venue": "Bernab\u00e9u",
    "city": "Madrid",
    "homeId": 541,
    "awayId": 548,
@@ -4384,7 +4384,7 @@
    "id": 1570336,
    "date": "2026-08-27T18:30:00+00:00",
    "round": "Regular Season - 1",
-   "venue": "Estadio Abanca Balaídos",
+   "venue": "Estadio Abanca Bala\u00eddos",
    "city": "Vigo",
    "homeId": 538,
    "awayId": 727,
@@ -4450,7 +4450,7 @@
    "id": 1570362,
    "date": "2026-08-29T19:30:00+00:00",
    "round": "Regular Season - 3",
-   "venue": "Ramón Sánchez Pizjuán",
+   "venue": "Ram\u00f3n S\u00e1nchez Pizju\u00e1n",
    "city": "Seville",
    "homeId": 536,
    "awayId": 530,
@@ -4461,7 +4461,7 @@
    "id": 1570360,
    "date": "2026-08-30T15:00:00+00:00",
    "round": "Regular Season - 3",
-   "venue": "Bernabéu",
+   "venue": "Bernab\u00e9u",
    "city": "Madrid",
    "homeId": 541,
    "awayId": 535,
@@ -4483,7 +4483,7 @@
    "id": 1570355,
    "date": "2026-08-30T19:30:00+00:00",
    "round": "Regular Season - 3",
-   "venue": "Estadio Abanca Balaídos",
+   "venue": "Estadio Abanca Bala\u00eddos",
    "city": "Vigo",
    "homeId": 538,
    "awayId": 531,
@@ -4538,7 +4538,7 @@
    "id": 1570364,
    "date": "2026-09-05T14:15:00+00:00",
    "round": "Regular Season - 4",
-   "venue": "San Mamés",
+   "venue": "San Mam\u00e9s",
    "city": "Bilbao",
    "homeId": 531,
    "awayId": 530,
@@ -4615,7 +4615,7 @@
    "id": 1570368,
    "date": "2026-09-07T17:00:00+00:00",
    "round": "Regular Season - 4",
-   "venue": "Coliseum Alfonso Pérez",
+   "venue": "Coliseum Alfonso P\u00e9rez",
    "city": "Getafe",
    "homeId": 546,
    "awayId": 538,
@@ -4626,7 +4626,7 @@
    "id": 1570366,
    "date": "2026-09-07T19:30:00+00:00",
    "round": "Regular Season - 4",
-   "venue": "Estadio Martínez Valero",
+   "venue": "Estadio Mart\u00ednez Valero",
    "city": "Elche",
    "homeId": 797,
    "awayId": 548,
@@ -12554,7 +12554,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 172,
-   "home": "Bayern München",
+   "home": "Bayern M\u00fcnchen",
    "away": "VfB Stuttgart"
   },
   {
@@ -12577,7 +12577,7 @@
    "homeId": 173,
    "awayId": 163,
    "home": "RB Leipzig",
-   "away": "Borussia Mönchengladbach"
+   "away": "Borussia M\u00f6nchengladbach"
   },
   {
    "id": 1575148,
@@ -12598,7 +12598,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 167,
-   "home": "1. FC Köln",
+   "home": "1. FC K\u00f6ln",
    "away": "1899 Hoffenheim"
   },
   {
@@ -12654,7 +12654,7 @@
    "homeId": 172,
    "awayId": 192,
    "home": "VfB Stuttgart",
-   "away": "1. FC Köln"
+   "away": "1. FC K\u00f6ln"
   },
   {
    "id": 1575155,
@@ -12675,7 +12675,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 1660,
-   "home": "Borussia Mönchengladbach",
+   "home": "Borussia M\u00f6nchengladbach",
    "away": "SV Elversberg"
   },
   {
@@ -12720,7 +12720,7 @@
    "homeId": 174,
    "awayId": 157,
    "home": "FC Schalke 04",
-   "away": "Bayern München"
+   "away": "Bayern M\u00fcnchen"
   },
   {
    "id": 1575154,
@@ -12764,7 +12764,7 @@
    "homeId": 160,
    "awayId": 163,
    "home": "SC Freiburg",
-   "away": "Borussia Mönchengladbach"
+   "away": "Borussia M\u00f6nchengladbach"
   },
   {
    "id": 1575163,
@@ -12818,7 +12818,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 162,
-   "home": "1. FC Köln",
+   "home": "1. FC K\u00f6ln",
    "away": "Werder Bremen"
   },
   {
@@ -12841,7 +12841,7 @@
    "homeId": 1660,
    "awayId": 157,
    "home": "SV Elversberg",
-   "away": "Bayern München"
+   "away": "Bayern M\u00fcnchen"
   },
   {
    "id": 1575167,
@@ -12851,7 +12851,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 182,
-   "home": "Bayern München",
+   "home": "Bayern M\u00fcnchen",
    "away": "Union Berlin"
   },
   {
@@ -12873,7 +12873,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 164,
-   "home": "Borussia Mönchengladbach",
+   "home": "Borussia M\u00f6nchengladbach",
    "away": "FSV Mainz 05"
   },
   {
@@ -12896,7 +12896,7 @@
    "homeId": 175,
    "awayId": 192,
    "home": "Hamburger SV",
-   "away": "1. FC Köln"
+   "away": "1. FC K\u00f6ln"
   },
   {
    "id": 1575168,
@@ -12995,7 +12995,7 @@
    "homeId": 170,
    "awayId": 157,
    "home": "FC Augsburg",
-   "away": "Bayern München"
+   "away": "Bayern M\u00fcnchen"
   },
   {
    "id": 1575177,
@@ -13038,8 +13038,8 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 163,
-   "home": "1. FC Köln",
-   "away": "Borussia Mönchengladbach"
+   "home": "1. FC K\u00f6ln",
+   "away": "Borussia M\u00f6nchengladbach"
   },
   {
    "id": 1575185,
@@ -13049,7 +13049,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 173,
-   "home": "Bayern München",
+   "home": "Bayern M\u00fcnchen",
    "away": "RB Leipzig"
   },
   {
@@ -13071,7 +13071,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 167,
-   "home": "Borussia Mönchengladbach",
+   "home": "Borussia M\u00f6nchengladbach",
    "away": "1899 Hoffenheim"
   },
   {
@@ -13094,7 +13094,7 @@
    "homeId": 169,
    "awayId": 192,
    "home": "Eintracht Frankfurt",
-   "away": "1. FC Köln"
+   "away": "1. FC K\u00f6ln"
   },
   {
    "id": 1575192,
@@ -13149,7 +13149,7 @@
    "homeId": 160,
    "awayId": 157,
    "home": "SC Freiburg",
-   "away": "Bayern München"
+   "away": "Bayern M\u00fcnchen"
   },
   {
    "id": 1575200,
@@ -13204,7 +13204,7 @@
    "homeId": 172,
    "awayId": 163,
    "home": "VfB Stuttgart",
-   "away": "Borussia Mönchengladbach"
+   "away": "Borussia M\u00f6nchengladbach"
   },
   {
    "id": 1575195,
@@ -13236,7 +13236,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 174,
-   "home": "1. FC Köln",
+   "home": "1. FC K\u00f6ln",
    "away": "FC Schalke 04"
   },
   {
@@ -13247,7 +13247,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 165,
-   "home": "Bayern München",
+   "home": "Bayern M\u00fcnchen",
    "away": "Borussia Dortmund"
   },
   {
@@ -13269,7 +13269,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 185,
-   "home": "Borussia Mönchengladbach",
+   "home": "Borussia M\u00f6nchengladbach",
    "away": "SC Paderborn 07"
   },
   {
@@ -13325,7 +13325,7 @@
    "homeId": 182,
    "awayId": 192,
    "home": "Union Berlin",
-   "away": "1. FC Köln"
+   "away": "1. FC K\u00f6ln"
   },
   {
    "id": 1575211,
@@ -13358,7 +13358,7 @@
    "homeId": 164,
    "awayId": 157,
    "home": "FSV Mainz 05",
-   "away": "Bayern München"
+   "away": "Bayern M\u00fcnchen"
   },
   {
    "id": 1575212,
@@ -13413,7 +13413,7 @@
    "homeId": 175,
    "awayId": 163,
    "home": "Hamburger SV",
-   "away": "Borussia Mönchengladbach"
+   "away": "Borussia M\u00f6nchengladbach"
   },
   {
    "id": 1575220,
@@ -13434,7 +13434,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 168,
-   "home": "1. FC Köln",
+   "home": "1. FC K\u00f6ln",
    "away": "Bayer Leverkusen"
   },
   {
@@ -13445,8 +13445,8 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 192,
-   "home": "Bayern München",
-   "away": "1. FC Köln"
+   "home": "Bayern M\u00fcnchen",
+   "away": "1. FC K\u00f6ln"
   },
   {
    "id": 1575227,
@@ -13467,7 +13467,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 165,
-   "home": "Borussia Mönchengladbach",
+   "home": "Borussia M\u00f6nchengladbach",
    "away": "Borussia Dortmund"
   },
   {
@@ -13556,7 +13556,7 @@
    "homeId": 162,
    "awayId": 163,
    "home": "Werder Bremen",
-   "away": "Borussia Mönchengladbach"
+   "away": "Borussia M\u00f6nchengladbach"
   },
   {
    "id": 1575234,
@@ -13611,7 +13611,7 @@
    "homeId": 175,
    "awayId": 157,
    "home": "Hamburger SV",
-   "away": "Bayern München"
+   "away": "Bayern M\u00fcnchen"
   },
   {
    "id": 1575238,
@@ -13632,7 +13632,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 1660,
-   "home": "1. FC Köln",
+   "home": "1. FC K\u00f6ln",
    "away": "SV Elversberg"
   },
   {
@@ -13643,7 +13643,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 185,
-   "home": "Bayern München",
+   "home": "Bayern M\u00fcnchen",
    "away": "SC Paderborn 07"
   },
   {
@@ -13666,7 +13666,7 @@
    "homeId": 168,
    "awayId": 163,
    "home": "Bayer Leverkusen",
-   "away": "Borussia Mönchengladbach"
+   "away": "Borussia M\u00f6nchengladbach"
   },
   {
    "id": 1575243,
@@ -13688,7 +13688,7 @@
    "homeId": 170,
    "awayId": 192,
    "home": "FC Augsburg",
-   "away": "1. FC Köln"
+   "away": "1. FC K\u00f6ln"
   },
   {
    "id": 1575240,
@@ -13753,7 +13753,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 169,
-   "home": "Borussia Mönchengladbach",
+   "home": "Borussia M\u00f6nchengladbach",
    "away": "Eintracht Frankfurt"
   },
   {
@@ -13787,7 +13787,7 @@
    "homeId": 167,
    "awayId": 157,
    "home": "1899 Hoffenheim",
-   "away": "Bayern München"
+   "away": "Bayern M\u00fcnchen"
   },
   {
    "id": 1575251,
@@ -13830,7 +13830,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 173,
-   "home": "1. FC Köln",
+   "home": "1. FC K\u00f6ln",
    "away": "RB Leipzig"
   },
   {
@@ -13841,7 +13841,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 162,
-   "home": "Bayern München",
+   "home": "Bayern M\u00fcnchen",
    "away": "Werder Bremen"
   },
   {
@@ -13864,7 +13864,7 @@
    "homeId": 164,
    "awayId": 192,
    "home": "FSV Mainz 05",
-   "away": "1. FC Köln"
+   "away": "1. FC K\u00f6ln"
   },
   {
    "id": 1575259,
@@ -13908,7 +13908,7 @@
    "homeId": 174,
    "awayId": 163,
    "home": "FC Schalke 04",
-   "away": "Borussia Mönchengladbach"
+   "away": "Borussia M\u00f6nchengladbach"
   },
   {
    "id": 1575262,
@@ -13951,8 +13951,8 @@
    "city": null,
    "homeId": 163,
    "awayId": 157,
-   "home": "Borussia Mönchengladbach",
-   "away": "Bayern München"
+   "home": "Borussia M\u00f6nchengladbach",
+   "away": "Bayern M\u00fcnchen"
   },
   {
    "id": 1575266,
@@ -14028,7 +14028,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 160,
-   "home": "1. FC Köln",
+   "home": "1. FC K\u00f6ln",
    "away": "SC Freiburg"
   },
   {
@@ -14039,7 +14039,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 168,
-   "home": "Bayern München",
+   "home": "Bayern M\u00fcnchen",
    "away": "Bayer Leverkusen"
   },
   {
@@ -14073,7 +14073,7 @@
    "homeId": 170,
    "awayId": 163,
    "home": "FC Augsburg",
-   "away": "Borussia Mönchengladbach"
+   "away": "Borussia M\u00f6nchengladbach"
   },
   {
    "id": 1575276,
@@ -14116,7 +14116,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 165,
-   "home": "1. FC Köln",
+   "home": "1. FC K\u00f6ln",
    "away": "Borussia Dortmund"
   },
   {
@@ -14149,7 +14149,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 182,
-   "home": "Borussia Mönchengladbach",
+   "home": "Borussia M\u00f6nchengladbach",
    "away": "Union Berlin"
   },
   {
@@ -14194,7 +14194,7 @@
    "homeId": 169,
    "awayId": 157,
    "home": "Eintracht Frankfurt",
-   "away": "Bayern München"
+   "away": "Bayern M\u00fcnchen"
   },
   {
    "id": 1575285,
@@ -14227,7 +14227,7 @@
    "homeId": 185,
    "awayId": 192,
    "home": "SC Paderborn 07",
-   "away": "1. FC Köln"
+   "away": "1. FC K\u00f6ln"
   },
   {
    "id": 1575299,
@@ -14248,7 +14248,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 173,
-   "home": "Borussia Mönchengladbach",
+   "home": "Borussia M\u00f6nchengladbach",
    "away": "RB Leipzig"
   },
   {
@@ -14260,7 +14260,7 @@
    "homeId": 167,
    "awayId": 192,
    "home": "1899 Hoffenheim",
-   "away": "1. FC Köln"
+   "away": "1. FC K\u00f6ln"
   },
   {
    "id": 1575295,
@@ -14293,7 +14293,7 @@
    "homeId": 172,
    "awayId": 157,
    "home": "VfB Stuttgart",
-   "away": "Bayern München"
+   "away": "Bayern M\u00fcnchen"
   },
   {
    "id": 1575300,
@@ -14336,7 +14336,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 174,
-   "home": "Bayern München",
+   "home": "Bayern M\u00fcnchen",
    "away": "FC Schalke 04"
   },
   {
@@ -14413,7 +14413,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 172,
-   "home": "1. FC Köln",
+   "home": "1. FC K\u00f6ln",
    "away": "VfB Stuttgart"
   },
   {
@@ -14425,7 +14425,7 @@
    "homeId": 1660,
    "awayId": 163,
    "home": "SV Elversberg",
-   "away": "Borussia Mönchengladbach"
+   "away": "Borussia M\u00f6nchengladbach"
   },
   {
    "id": 1575311,
@@ -14435,7 +14435,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 1660,
-   "home": "Bayern München",
+   "home": "Bayern M\u00fcnchen",
    "away": "SV Elversberg"
   },
   {
@@ -14447,7 +14447,7 @@
    "homeId": 162,
    "awayId": 192,
    "home": "Werder Bremen",
-   "away": "1. FC Köln"
+   "away": "1. FC K\u00f6ln"
   },
   {
    "id": 1575315,
@@ -14457,7 +14457,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 160,
-   "home": "Borussia Mönchengladbach",
+   "home": "Borussia M\u00f6nchengladbach",
    "away": "SC Freiburg"
   },
   {
@@ -14546,7 +14546,7 @@
    "homeId": 164,
    "awayId": 163,
    "home": "FSV Mainz 05",
-   "away": "Borussia Mönchengladbach"
+   "away": "Borussia M\u00f6nchengladbach"
   },
   {
    "id": 1575320,
@@ -14601,7 +14601,7 @@
    "homeId": 182,
    "awayId": 157,
    "home": "Union Berlin",
-   "away": "Bayern München"
+   "away": "Bayern M\u00fcnchen"
   },
   {
    "id": 1575327,
@@ -14611,7 +14611,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 175,
-   "home": "1. FC Köln",
+   "home": "1. FC K\u00f6ln",
    "away": "Hamburger SV"
   },
   {
@@ -14633,7 +14633,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 170,
-   "home": "Bayern München",
+   "home": "Bayern M\u00fcnchen",
    "away": "FC Augsburg"
   },
   {
@@ -14655,8 +14655,8 @@
    "city": null,
    "homeId": 163,
    "awayId": 192,
-   "home": "Borussia Mönchengladbach",
-   "away": "1. FC Köln"
+   "home": "Borussia M\u00f6nchengladbach",
+   "away": "1. FC K\u00f6ln"
   },
   {
    "id": 1575331,
@@ -14766,7 +14766,7 @@
    "homeId": 167,
    "awayId": 163,
    "home": "1899 Hoffenheim",
-   "away": "Borussia Mönchengladbach"
+   "away": "Borussia M\u00f6nchengladbach"
   },
   {
    "id": 1575343,
@@ -14799,7 +14799,7 @@
    "homeId": 173,
    "awayId": 157,
    "home": "RB Leipzig",
-   "away": "Bayern München"
+   "away": "Bayern M\u00fcnchen"
   },
   {
    "id": 1575346,
@@ -14820,7 +14820,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 169,
-   "home": "1. FC Köln",
+   "home": "1. FC K\u00f6ln",
    "away": "Eintracht Frankfurt"
   },
   {
@@ -14831,7 +14831,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 160,
-   "home": "Bayern München",
+   "home": "Bayern M\u00fcnchen",
    "away": "SC Freiburg"
   },
   {
@@ -14853,7 +14853,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 172,
-   "home": "Borussia Mönchengladbach",
+   "home": "Borussia M\u00f6nchengladbach",
    "away": "VfB Stuttgart"
   },
   {
@@ -14887,7 +14887,7 @@
    "homeId": 174,
    "awayId": 192,
    "home": "FC Schalke 04",
-   "away": "1. FC Köln"
+   "away": "1. FC K\u00f6ln"
   },
   {
    "id": 1575352,
@@ -14953,7 +14953,7 @@
    "homeId": 165,
    "awayId": 157,
    "home": "Borussia Dortmund",
-   "away": "Bayern München"
+   "away": "Bayern M\u00fcnchen"
   },
   {
    "id": 1575359,
@@ -15008,7 +15008,7 @@
    "homeId": 185,
    "awayId": 163,
    "home": "SC Paderborn 07",
-   "away": "Borussia Mönchengladbach"
+   "away": "Borussia M\u00f6nchengladbach"
   },
   {
    "id": 1575363,
@@ -15018,7 +15018,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 182,
-   "home": "1. FC Köln",
+   "home": "1. FC K\u00f6ln",
    "away": "Union Berlin"
   },
   {
@@ -15029,7 +15029,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 164,
-   "home": "Bayern München",
+   "home": "Bayern M\u00fcnchen",
    "away": "FSV Mainz 05"
   },
   {
@@ -15051,7 +15051,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 175,
-   "home": "Borussia Mönchengladbach",
+   "home": "Borussia M\u00f6nchengladbach",
    "away": "Hamburger SV"
   },
   {
@@ -15063,7 +15063,7 @@
    "homeId": 168,
    "awayId": 192,
    "home": "Bayer Leverkusen",
-   "away": "1. FC Köln"
+   "away": "1. FC K\u00f6ln"
   },
   {
    "id": 1575367,
@@ -15151,7 +15151,7 @@
    "homeId": 165,
    "awayId": 163,
    "home": "Borussia Dortmund",
-   "away": "Borussia Mönchengladbach"
+   "away": "Borussia M\u00f6nchengladbach"
   },
   {
    "id": 1575377,
@@ -15216,8 +15216,8 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 157,
-   "home": "1. FC Köln",
-   "away": "Bayern München"
+   "home": "1. FC K\u00f6ln",
+   "away": "Bayern M\u00fcnchen"
   },
   {
    "id": 1575383,
@@ -15227,7 +15227,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 175,
-   "home": "Bayern München",
+   "home": "Bayern M\u00fcnchen",
    "away": "Hamburger SV"
   },
   {
@@ -15238,7 +15238,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 162,
-   "home": "Borussia Mönchengladbach",
+   "home": "Borussia M\u00f6nchengladbach",
    "away": "Werder Bremen"
   },
   {
@@ -15316,7 +15316,7 @@
    "homeId": 1660,
    "awayId": 192,
    "home": "SV Elversberg",
-   "away": "1. FC Köln"
+   "away": "1. FC K\u00f6ln"
   },
   {
    "id": 1575399,
@@ -15337,7 +15337,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 168,
-   "home": "Borussia Mönchengladbach",
+   "home": "Borussia M\u00f6nchengladbach",
    "away": "Bayer Leverkusen"
   },
   {
@@ -15404,7 +15404,7 @@
    "homeId": 185,
    "awayId": 157,
    "home": "SC Paderborn 07",
-   "away": "Bayern München"
+   "away": "Bayern M\u00fcnchen"
   },
   {
    "id": 1575398,
@@ -15414,7 +15414,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 170,
-   "home": "1. FC Köln",
+   "home": "1. FC K\u00f6ln",
    "away": "FC Augsburg"
   },
   {
@@ -15425,7 +15425,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 167,
-   "home": "Bayern München",
+   "home": "Bayern M\u00fcnchen",
    "away": "1899 Hoffenheim"
   },
   {
@@ -15459,7 +15459,7 @@
    "homeId": 169,
    "awayId": 163,
    "home": "Eintracht Frankfurt",
-   "away": "Borussia Mönchengladbach"
+   "away": "Borussia M\u00f6nchengladbach"
   },
   {
    "id": 1575406,
@@ -15481,7 +15481,7 @@
    "homeId": 173,
    "awayId": 192,
    "home": "RB Leipzig",
-   "away": "1. FC Köln"
+   "away": "1. FC K\u00f6ln"
   },
   {
    "id": 1575408,
@@ -15525,7 +15525,7 @@
    "homeId": 162,
    "awayId": 157,
    "home": "Werder Bremen",
-   "away": "Bayern München"
+   "away": "Bayern M\u00fcnchen"
   },
   {
    "id": 1575414,
@@ -15535,7 +15535,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 174,
-   "home": "Borussia Mönchengladbach",
+   "home": "Borussia M\u00f6nchengladbach",
    "away": "FC Schalke 04"
   },
   {
@@ -15612,7 +15612,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 164,
-   "home": "1. FC Köln",
+   "home": "1. FC K\u00f6ln",
    "away": "FSV Mainz 05"
   },
   {
@@ -15623,8 +15623,8 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 163,
-   "home": "Bayern München",
-   "away": "Borussia Mönchengladbach"
+   "home": "Bayern M\u00fcnchen",
+   "away": "Borussia M\u00f6nchengladbach"
   },
   {
    "id": 1575422,
@@ -15635,7 +15635,7 @@
    "homeId": 160,
    "awayId": 192,
    "home": "SC Freiburg",
-   "away": "1. FC Köln"
+   "away": "1. FC K\u00f6ln"
   },
   {
    "id": 1575424,
@@ -15733,7 +15733,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 170,
-   "home": "Borussia Mönchengladbach",
+   "home": "Borussia M\u00f6nchengladbach",
    "away": "FC Augsburg"
   },
   {
@@ -15745,7 +15745,7 @@
    "homeId": 165,
    "awayId": 192,
    "home": "Borussia Dortmund",
-   "away": "1. FC Köln"
+   "away": "1. FC K\u00f6ln"
   },
   {
    "id": 1575434,
@@ -15767,7 +15767,7 @@
    "homeId": 168,
    "awayId": 157,
    "home": "Bayer Leverkusen",
-   "away": "Bayern München"
+   "away": "Bayern M\u00fcnchen"
   },
   {
    "id": 1575436,
@@ -15821,7 +15821,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 169,
-   "home": "Bayern München",
+   "home": "Bayern M\u00fcnchen",
    "away": "Eintracht Frankfurt"
   },
   {
@@ -15888,7 +15888,7 @@
    "homeId": 182,
    "awayId": 163,
    "home": "Union Berlin",
-   "away": "Borussia Mönchengladbach"
+   "away": "Borussia M\u00f6nchengladbach"
   },
   {
    "id": 1575443,
@@ -15898,7 +15898,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 185,
-   "home": "1. FC Köln",
+   "home": "1. FC K\u00f6ln",
    "away": "SC Paderborn 07"
   },
   {
@@ -15918,7 +15918,7 @@
    "id": 1552733,
    "date": "2026-08-21T18:45:00+00:00",
    "round": "Regular Season - 1",
-   "venue": "CEPAC Vélodrome",
+   "venue": "CEPAC V\u00e9lodrome",
    "city": "Marseille",
    "homeId": 81,
    "awayId": 95,
@@ -16072,7 +16072,7 @@
    "id": 1552738,
    "date": "2026-08-29T18:45:00+00:00",
    "round": "Regular Season - 2",
-   "venue": "Stade de l'Abbé-Deschamps",
+   "venue": "Stade de l'Abb\u00e9-Deschamps",
    "city": "Auxerre",
    "homeId": 108,
    "awayId": 77,
@@ -16204,7 +16204,7 @@
    "id": 1552751,
    "date": "2026-09-06T18:45:00+00:00",
    "round": "Regular Season - 3",
-   "venue": "CEPAC Vélodrome",
+   "venue": "CEPAC V\u00e9lodrome",
    "city": "Marseille",
    "homeId": 81,
    "awayId": 114,

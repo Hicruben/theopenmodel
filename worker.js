@@ -13,6 +13,16 @@
 
 const UMAMI_ORIGIN = "https://cup26matches.com:8443";
 
+// Preserve old match URLs when TV selections move a fixture to a different date.
+const MATCH_REDIRECTS = {
+  "/match/man-united-vs-forest-2026-12-26": "/match/man-united-vs-forest-2026-12-27/",
+  "/match/crystal-palace-vs-arsenal-2026-12-26": "/match/crystal-palace-vs-arsenal-2026-12-27/",
+  "/match/coventry-vs-chelsea-2026-12-26": "/match/coventry-vs-chelsea-2026-12-27/",
+  "/match/everton-vs-man-city-2026-12-30": "/match/everton-vs-man-city-2026-12-29/",
+  "/match/tottenham-vs-brighton-2026-12-30": "/match/tottenham-vs-brighton-2026-12-29/",
+  "/match/hull-vs-leeds-2026-12-30": "/match/hull-vs-leeds-2026-12-29/",
+};
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -30,6 +40,13 @@ export default {
     // moves to the honest name.
     if (url.pathname === "/best-bets" || url.pathname === "/best-bets/") {
       return Response.redirect(`${url.origin}/clearest-calls/`, 301);
+    }
+
+    const normalizedPath = url.pathname.endsWith("/") && url.pathname.length > 1
+      ? url.pathname.slice(0, -1)
+      : url.pathname;
+    if (MATCH_REDIRECTS[normalizedPath]) {
+      return Response.redirect(`${url.origin}${MATCH_REDIRECTS[normalizedPath]}`, 301);
     }
 
     if (url.pathname === "/stats.js") {
