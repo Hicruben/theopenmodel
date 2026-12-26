@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "license": "CC BY 4.0 — link to theopenmodel.com",
  "description": "Every match prediction published before kickoff, with the result once played. lockedOn is the date the prediction was committed to this repository; the git history of data/snapshots/ is the independent proof it preceded the match.",
  "scored": 442,
- "pending": 20,
+ "pending": 38,
  "rows": [
   {
    "id": 1570333,
@@ -8415,7 +8415,7 @@
     "d": 0.274,
     "a": 0.2448
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -8434,7 +8434,7 @@
     "d": 0.2785,
     "a": 0.4517
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -8453,7 +8453,7 @@
     "d": 0.2711,
     "a": 0.2316
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -8472,7 +8472,7 @@
     "d": 0.2844,
     "a": 0.3838
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -8491,7 +8491,7 @@
     "d": 0.2444,
     "a": 0.6018
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -8510,7 +8510,7 @@
     "d": 0.2474,
     "a": 0.5923
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -8529,7 +8529,7 @@
     "d": 0.2801,
     "a": 0.4386
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -8548,7 +8548,7 @@
     "d": 0.2723,
     "a": 0.491
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -8567,7 +8567,7 @@
     "d": 0.2832,
     "a": 0.3106
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -8586,7 +8586,7 @@
     "d": 0.2083,
     "a": 0.6982
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -8605,7 +8605,7 @@
     "d": 0.2814,
     "a": 0.4272
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -8624,7 +8624,7 @@
     "d": 0.2671,
     "a": 0.5166
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -8643,7 +8643,7 @@
     "d": 0.2649,
     "a": 0.5267
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -8662,7 +8662,7 @@
     "d": 0.2676,
     "a": 0.2179
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -8681,7 +8681,7 @@
     "d": 0.2748,
     "a": 0.2487
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "home",
    "hg": null,
    "ag": null,
@@ -8700,7 +8700,7 @@
     "d": 0.2248,
     "a": 0.6576
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -8719,7 +8719,7 @@
     "d": 0.2787,
     "a": 0.4503
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -8738,7 +8738,7 @@
     "d": 0.2587,
     "a": 0.5522
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -8757,7 +8757,7 @@
     "d": 0.2615,
     "a": 0.5409
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "away",
    "hg": null,
    "ag": null,
@@ -8776,8 +8776,350 @@
     "d": 0.2832,
     "a": 0.3107
    },
-   "lockedOn": "2026-12-25",
+   "lockedOn": "2026-12-26",
    "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557548,
+   "slug": "bournemouth-vs-aston-villa-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Bournemouth",
+   "away": "Aston Villa",
+   "p": {
+    "h": 0.3494,
+    "d": 0.2849,
+    "a": 0.3657
+   },
+   "lockedOn": "2026-12-26",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557553,
+   "slug": "liverpool-vs-coventry-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Liverpool",
+   "away": "Coventry",
+   "p": {
+    "h": 0.7177,
+    "d": 0.1996,
+    "a": 0.0827
+   },
+   "lockedOn": "2026-12-26",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557547,
+   "slug": "arsenal-vs-ipswich-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Arsenal",
+   "away": "Ipswich",
+   "p": {
+    "h": 0.8631,
+    "d": 0.1157,
+    "a": 0.0212
+   },
+   "lockedOn": "2026-12-26",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557551,
+   "slug": "chelsea-vs-newcastle-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Chelsea",
+   "away": "Newcastle",
+   "p": {
+    "h": 0.3762,
+    "d": 0.2847,
+    "a": 0.3391
+   },
+   "lockedOn": "2026-12-26",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557554,
+   "slug": "man-city-vs-tottenham-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Man City",
+   "away": "Tottenham",
+   "p": {
+    "h": 0.639,
+    "d": 0.2318,
+    "a": 0.1292
+   },
+   "lockedOn": "2026-12-26",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557550,
+   "slug": "brighton-vs-man-united-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Brighton",
+   "away": "Man United",
+   "p": {
+    "h": 0.5307,
+    "d": 0.264,
+    "a": 0.2053
+   },
+   "lockedOn": "2026-12-26",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557549,
+   "slug": "brentford-vs-crystal-palace-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Brentford",
+   "away": "Crystal Palace",
+   "p": {
+    "h": 0.588,
+    "d": 0.2487,
+    "a": 0.1633
+   },
+   "lockedOn": "2026-12-26",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557552,
+   "slug": "leeds-vs-everton-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Leeds",
+   "away": "Everton",
+   "p": {
+    "h": 0.5026,
+    "d": 0.27,
+    "a": 0.2273
+   },
+   "lockedOn": "2026-12-26",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557555,
+   "slug": "forest-vs-fulham-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Forest",
+   "away": "Fulham",
+   "p": {
+    "h": 0.4596,
+    "d": 0.2774,
+    "a": 0.263
+   },
+   "lockedOn": "2026-12-26",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1557556,
+   "slug": "sunderland-vs-hull-2027-01-02",
+   "league": "premier-league",
+   "date": "2027-01-02T15:00:00+00:00",
+   "home": "Sunderland",
+   "away": "Hull",
+   "p": {
+    "h": 0.4607,
+    "d": 0.2772,
+    "a": 0.2621
+   },
+   "lockedOn": "2026-12-26",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552857,
+   "slug": "lille-vs-strasbourg-2027-01-02",
+   "league": "ligue-1",
+   "date": "2027-01-02T16:00:00+00:00",
+   "home": "Lille",
+   "away": "Strasbourg",
+   "p": {
+    "h": 0.5147,
+    "d": 0.2675,
+    "a": 0.2178
+   },
+   "lockedOn": "2026-12-26",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552859,
+   "slug": "monaco-vs-nice-2027-01-02",
+   "league": "ligue-1",
+   "date": "2027-01-02T16:00:00+00:00",
+   "home": "Monaco",
+   "away": "Nice",
+   "p": {
+    "h": 0.5417,
+    "d": 0.2614,
+    "a": 0.197
+   },
+   "lockedOn": "2026-12-26",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552861,
+   "slug": "toulouse-vs-angers-2027-01-02",
+   "league": "ligue-1",
+   "date": "2027-01-02T16:00:00+00:00",
+   "home": "Toulouse",
+   "away": "Angers",
+   "p": {
+    "h": 0.596,
+    "d": 0.2462,
+    "a": 0.1578
+   },
+   "lockedOn": "2026-12-26",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552858,
+   "slug": "lorient-vs-auxerre-2027-01-02",
+   "league": "ligue-1",
+   "date": "2027-01-02T16:00:00+00:00",
+   "home": "Lorient",
+   "away": "Auxerre",
+   "p": {
+    "h": 0.5186,
+    "d": 0.2667,
+    "a": 0.2147
+   },
+   "lockedOn": "2026-12-26",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552855,
+   "slug": "brest-vs-marseille-2027-01-02",
+   "league": "ligue-1",
+   "date": "2027-01-02T16:00:00+00:00",
+   "home": "Brest",
+   "away": "Marseille",
+   "p": {
+    "h": 0.3005,
+    "d": 0.2823,
+    "a": 0.4172
+   },
+   "lockedOn": "2026-12-26",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552862,
+   "slug": "troyes-vs-rennes-2027-01-02",
+   "league": "ligue-1",
+   "date": "2027-01-02T16:00:00+00:00",
+   "home": "Troyes",
+   "away": "Rennes",
+   "p": {
+    "h": 0.2057,
+    "d": 0.2641,
+    "a": 0.5302
+   },
+   "lockedOn": "2026-12-26",
+   "pick": "away",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552860,
+   "slug": "paris-fc-vs-le-havre-2027-01-02",
+   "league": "ligue-1",
+   "date": "2027-01-02T16:00:00+00:00",
+   "home": "Paris FC",
+   "away": "Le Havre",
+   "p": {
+    "h": 0.5956,
+    "d": 0.2464,
+    "a": 0.158
+   },
+   "lockedOn": "2026-12-26",
+   "pick": "home",
+   "hg": null,
+   "ag": null,
+   "actual": null,
+   "correct": null
+  },
+  {
+   "id": 1552856,
+   "slug": "le-mans-vs-lyon-2027-01-02",
+   "league": "ligue-1",
+   "date": "2027-01-02T16:00:00+00:00",
+   "home": "Le Mans",
+   "away": "Lyon",
+   "p": {
+    "h": 0.1929,
+    "d": 0.26,
+    "a": 0.5471
+   },
+   "lockedOn": "2026-12-26",
+   "pick": "away",
    "hg": null,
    "ag": null,
    "actual": null,
