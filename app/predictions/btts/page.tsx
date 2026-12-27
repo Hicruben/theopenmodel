@@ -10,7 +10,13 @@ export const metadata = {
   title: "BTTS Predictions Today — Both Teams to Score % & Fair Odds",
   description:
     "Daily updated Both Teams to Score (BTTS) football predictions across Europe's top five leagues. Statistical probabilities, expected goals and break-even fair odds from our open-source model.",
-  alternates: { canonical: "/predictions/btts/" },
+  alternates: {
+    canonical: "/predictions/btts/",
+    languages: {
+      en: "/predictions/btts/",
+      es: "/es/predicciones/ambos-marcan/",
+    },
+  },
 };
 
 export default function BttsPredictionsPage() {

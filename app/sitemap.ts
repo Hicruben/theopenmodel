@@ -21,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE}/es/predicciones/hoy/`, changeFrequency: "daily", priority: 0.9, lastModified: now },
     { url: `${SITE}/es/predicciones/fin-de-semana/`, changeFrequency: "daily", priority: 0.9, lastModified: now },
     { url: `${SITE}/es/predicciones/mas-de-2-5-goles/`, changeFrequency: "daily", priority: 0.85, lastModified: now },
+    { url: `${SITE}/es/predicciones/ambos-marcan/`, changeFrequency: "daily", priority: 0.85, lastModified: now },
     { url: `${SITE}/matches/`, changeFrequency: "daily", priority: 0.9, lastModified: now },
     { url: `${SITE}/scores/`, changeFrequency: "daily", priority: 0.85, lastModified: now },
     { url: `${SITE}/tools/`, changeFrequency: "weekly", priority: 0.8 },

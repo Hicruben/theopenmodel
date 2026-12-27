@@ -6,7 +6,7 @@ import { seasonOdds } from "@/lib/season";
 import { leagueClubs, flagUrl } from "@/lib/data";
 import { squadOf } from "@/lib/players";
 import { eloHistory, eloDelta, tinySpark } from "@/lib/history";
-import { resultByFixtureId } from "@/lib/record";
+import { resultByFixtureId, reverseFixtureResult } from "@/lib/record";
 import { matchEditorialTags } from "@/lib/editorial";
 import { pct, shade } from "@/lib/ui";
 import { Crest } from "../../components/Crest";
@@ -24,12 +24,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const p = matchProb(f.home.elo, f.away.elo);
   const { top } = scoreGrid(f.home.elo, f.away.elo);
   const best = top[0];
+  const shortDayMon = new Date(f.date).toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
   const shortDate = new Date(f.date).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
   const topProb = Math.max(p.home, p.draw, p.away);
+  const topPct = Math.round(topProb * 100);
   const fair = topProb > 0.01 ? (1 / topProb).toFixed(2) : "—";
+  const leanLabel = p.home >= p.away && p.home >= p.draw ? "Home" : p.away >= p.home && p.away >= p.draw ? "Away" : "Draw";
   return {
-    title: `${f.home.club} vs ${f.away.club} Prediction & Odds (${shortDate}) — Win % & Score`,
-    description: `${f.league.name} (${shortDate}): ${f.home.club} ${(p.home * 100).toFixed(0)}%, draw ${(p.draw * 100).toFixed(0)}%, ${f.away.club} ${(p.away * 100).toFixed(0)}% (fair odds ${fair}). Most likely score ${best.h}–${best.a}, Over 2.5 & BTTS probabilities.`,
+    title: `${f.home.club} vs ${f.away.club} (${shortDayMon}): ${topPct}% ${leanLabel}, ${best.h}–${best.a} & Fair Odds`,
+    description: `${f.league.name} (${f.round}, ${shortDate}): ${f.home.club} ${(p.home * 100).toFixed(0)}%, draw ${(p.draw * 100).toFixed(0)}%, ${f.away.club} ${(p.away * 100).toFixed(0)}% (fair odds ${fair}). Most likely score ${best.h}–${best.a}, Over 2.5 & BTTS probabilities.`,
     alternates: { canonical: `/match/${f.slug}/` },
   };
 }
@@ -54,6 +57,7 @@ export default async function MatchPage({ params }: { params: Promise<{ slug: st
   const best = top[0];
   const editorialTags = matchEditorialTags(p, mk);
   const finalResult = resultByFixtureId(f.id);
+  const reverseMeeting = reverseFixtureResult(f.home.club, f.away.club, f.league.slug, f.id);
   const actualSide = finalResult
     ? finalResult.hg > finalResult.ag ? "home" : finalResult.ag > finalResult.hg ? "away" : "draw"
     : null;
@@ -276,15 +280,20 @@ export default async function MatchPage({ params }: { params: Promise<{ slug: st
       <section className="panel" style={{ marginTop: 22, maxWidth: 760, borderLeft: "2px solid var(--accent)" }}>
         <span className="eyebrow plain">Model reading — citable summary</span>
         <p style={{ fontSize: 14.5, lineHeight: 1.65, margin: "10px 0 0", color: "var(--ink)" }}>
-          The Open Model gives <b>{f.home.club}</b> a <b className="tnum">{pct(p.home)}</b> chance of
-          beating <b>{f.away.club}</b> at home in the {f.league.name} on {f.date.slice(0, 10)}, with{" "}
+          In {f.league.name} ({f.round}) on {f.date.slice(0, 10)}{f.venue ? ` at ${f.venue}` : ""}, The Open Model gives{" "}
+          <b>{f.home.club}</b> a <b className="tnum">{pct(p.home)}</b> chance of beating <b>{f.away.club}</b> at home, with{" "}
           <b className="tnum">{pct(p.draw)}</b> for the draw and <b className="tnum">{pct(p.away)}</b>{" "}
           for an away win. The single most likely score is <b className="tnum">{best.h}–{best.a}</b>{" "}
           ({pct(best.p)}), with average simulated goals of {p.xgHome.toFixed(2)}–{p.xgAway.toFixed(2)};
           the chance of both teams scoring is {pct(mk.btts)} and of three or more total goals{" "}
-          {pct(mk.over25)}. Estimates come from an Elo → Dixon-Coles → Monte Carlo model,
-          walk-forward backtested on 913 internationals (ranked probability score 0.175 vs 0.241 for
-          random guessing) with a <Link href="/record/">public prediction record</Link>.
+          {pct(mk.over25)}.
+          {reverseMeeting && (
+            <> Earlier in the 2026–27 season ({reverseMeeting.date.slice(0, 10)}),{" "}
+            <b>{reverseMeeting.home}</b> played <b>{reverseMeeting.away}</b> and finished{" "}
+            <b className="tnum">{reverseMeeting.hg}–{reverseMeeting.ag}</b>.</>
+          )}{" "}
+          Estimates come from an Elo → Dixon-Coles → Monte Carlo model with a{" "}
+          <Link href="/record/">public prediction record</Link>.
         </p>
         <p className="foot-src">
           Source: The Open Model (theopenmodel.com) · probabilities as of the latest daily build ·

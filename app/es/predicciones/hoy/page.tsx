@@ -8,9 +8,9 @@ import { Crest } from "../../../components/Crest";
 import { Kickoff } from "../../../components/Kickoff";
 
 export const metadata = {
-  title: "Predicciones de Fútbol Hoy — Probabilidades, Goles y Cuotas Justas",
+  title: "Predicciones de Fútbol Hoy: Probabilidades, xG y Cuotas Justas",
   description:
-    "Pronósticos estadísticos de fútbol para los partidos de hoy en las cinco grandes ligas de Europa: probabilidades Elo → Dixon-Coles, Más de 2.5 goles, Ambos Marcan y cuotas justas.",
+    "Pronósticos de fútbol hoy con probabilidades Elo → Dixon-Coles, Más de 2.5 goles, Ambos Marcan y cuotas justas sin margen en las 5 grandes ligas de Europa.",
   alternates: {
     canonical: "/es/predicciones/hoy/",
     languages: {
@@ -81,6 +81,12 @@ export default function SpanishTodayPredictionsPage() {
       <div style={{ display: "flex", flexWrap: "wrap", gap: 10, margin: "16px 0 24px" }}>
         <Link href="/es/predicciones/fin-de-semana/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
           Pronósticos fin de semana →
+        </Link>
+        <Link href="/es/predicciones/mas-de-2-5-goles/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
+          Más de 2.5 goles →
+        </Link>
+        <Link href="/es/predicciones/ambos-marcan/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
+          Ambos marcan (BTTS) →
         </Link>
         <Link href="/es/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
           Supercomputadora por liga →

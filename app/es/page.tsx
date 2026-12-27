@@ -51,6 +51,9 @@ export default function SpanishHubPage() {
         <Link href="/es/predicciones/mas-de-2-5-goles/" className="btn" style={{ fontSize: 12.5, padding: "9px 16px" }}>
           Más de 2.5 goles →
         </Link>
+        <Link href="/es/predicciones/ambos-marcan/" className="btn" style={{ fontSize: 12.5, padding: "9px 16px" }}>
+          Ambos marcan (BTTS) →
+        </Link>
         <Link href="/tools/parlay/" className="btn" style={{ fontSize: 12.5, padding: "9px 16px" }}>
           Calculadora de combinadas (Parlay) →
         </Link>

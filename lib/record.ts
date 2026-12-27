@@ -120,6 +120,27 @@ export function resultByFixtureId(id: number): MatchResult | null {
   return resultsMapCache.get(id) ?? null;
 }
 
+export function reverseFixtureResult(
+  homeClub: string,
+  awayClub: string,
+  leagueSlug: string,
+  excludeId: number
+): MatchResult | null {
+  if (!resultsMapCache) {
+    resultsMapCache = new Map(loadResults().map((r) => [r.id, r]));
+  }
+  for (const r of resultsMapCache.values()) {
+    if (r.id === excludeId || r.league !== leagueSlug) continue;
+    if (
+      (r.home === awayClub && r.away === homeClub) ||
+      (r.home === homeClub && r.away === awayClub)
+    ) {
+      return r;
+    }
+  }
+  return null;
+}
+
 function loadResults(): MatchResult[] {
   const p = join(process.cwd(), "data", "results-2026.json");
   if (!existsSync(p)) return [];

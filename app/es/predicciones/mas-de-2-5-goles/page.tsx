@@ -48,6 +48,9 @@ export default function SpanishOver25Page() {
         <Link href="/es/predicciones/fin-de-semana/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
           Pronósticos fin de semana →
         </Link>
+        <Link href="/es/predicciones/ambos-marcan/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
+          Ambos marcan (BTTS) →
+        </Link>
         <Link href="/predictions/over-2-5-goals/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
           English version →
         </Link>
