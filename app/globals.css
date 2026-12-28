@@ -3439,3 +3439,236 @@ a.portal-live-row:hover { background: var(--accent-dim); }
   .parlay-picks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .odds-ev-box { grid-template-columns: 1fr; }
 }
+
+
+/* ── Editorial Form Strip, Live Table & Champions League ── */
+.form-pips {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.form-pip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 21px;
+  height: 21px;
+  border-radius: 2px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0;
+  border: 1px solid var(--rule-strong);
+  background: var(--paper);
+  color: var(--ink-soft);
+  cursor: default;
+}
+.form-pip.is-w {
+  border-color: rgba(76, 192, 109, 0.55);
+  background: rgba(76, 192, 109, 0.14);
+  color: var(--win);
+}
+.form-pip.is-d {
+  border-color: var(--rule-strong);
+  background: rgba(153, 160, 139, 0.1);
+  color: var(--ink-soft);
+}
+.form-pip.is-l {
+  border-color: rgba(224, 90, 58, 0.55);
+  background: rgba(224, 90, 58, 0.14);
+  color: var(--loss);
+}
+
+.form-compare {
+  margin-top: 22px;
+  border: 1px solid var(--rule-strong);
+  background: var(--rule-strong);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+}
+.form-club-cell {
+  background: var(--panel);
+  padding: 18px 20px;
+  display: grid;
+  gap: 12px;
+}
+.form-club-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+}
+.form-club-name {
+  font-family: var(--font-head);
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -.01em;
+  text-decoration: none;
+  color: var(--ink);
+}
+.form-club-name:hover { color: var(--accent); text-decoration: none; }
+.form-club-rank {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: .04em;
+  color: var(--accent);
+}
+.form-club-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding-top: 10px;
+  border-top: 1px solid var(--rule);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted);
+}
+.form-club-stats b { color: var(--ink); font-weight: 600; }
+.form-club-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--rule);
+}
+
+.team-ledger-bar {
+  margin-top: 18px;
+  border: 1px solid var(--rule-strong);
+  background: var(--rule-strong);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+}
+.team-ledger-cell {
+  background: var(--panel);
+  padding: 14px 16px;
+  display: grid;
+  gap: 5px;
+}
+.team-ledger-cell small {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.team-ledger-cell strong {
+  font-family: var(--font-head);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--ink);
+}
+.team-ledger-cell strong.is-accent { color: var(--accent); }
+
+/* ── UEFA Champions League Editorial Hub ────────────────── */
+.ucl-kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--rule-strong);
+  border: 1px solid var(--rule-strong);
+  margin-bottom: 40px;
+}
+.ucl-kpi {
+  background: var(--panel);
+  padding: 22px 24px;
+  display: grid;
+  gap: 6px;
+}
+.ucl-kpi-kicker {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.ucl-kpi-main {
+  font-family: var(--font-head);
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--ink);
+}
+.ucl-kpi-main em {
+  font-style: normal;
+  color: var(--accent);
+}
+.ucl-kpi-sub {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--ink-soft);
+}
+.ucl-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin: 0 0 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--rule-strong);
+}
+.ucl-section-head h2 {
+  margin: 0;
+  font-family: var(--font-head);
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  text-transform: uppercase;
+}
+.ucl-section-head span {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted);
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+.ucl-match-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 48px;
+}
+.ucl-matchcard {
+  display: grid;
+  gap: 12px;
+  padding: 18px 20px;
+  border: 1px solid var(--rule-strong);
+  border-radius: 2px;
+  background: var(--panel);
+}
+.ucl-matchcard-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--rule);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted);
+}
+.ucl-matchcard-foot b { color: var(--accent); font-weight: 600; }
+.ucl-zone-r16 td:first-child { box-shadow: inset 3px 0 0 var(--win); }
+.ucl-zone-po td:first-child { box-shadow: inset 3px 0 0 var(--accent); }
+.ucl-zone-out td:first-child { box-shadow: inset 3px 0 0 var(--loss); }
+.ucl-zone-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 12px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--muted);
+}
+.ucl-zone-legend span { display: inline-flex; align-items: center; gap: 7px; }
+.ucl-zone-legend i { display: inline-block; width: 10px; height: 10px; }
+
+@media (max-width: 820px) {
+  .form-compare, .ucl-kpi-strip, .ucl-match-grid { grid-template-columns: 1fr; }
+  .team-ledger-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

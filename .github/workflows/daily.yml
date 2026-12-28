@@ -43,6 +43,13 @@ jobs:
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
         run: node scripts/fetch-fixtures-free.mjs
 
+      # Free UEFA Champions League standings & match schedule (football-data.org CL + ClubElo).
+      - name: Refresh UEFA Champions League data
+        continue-on-error: true
+        env:
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+        run: node scripts/fetch-ucl.mjs
+
       - name: Build (fetch data, lock snapshot, static export)
         env:
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}

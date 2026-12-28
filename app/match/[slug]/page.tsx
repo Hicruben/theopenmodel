@@ -7,6 +7,7 @@ import { leagueClubs, flagUrl } from "@/lib/data";
 import { squadOf } from "@/lib/players";
 import { eloHistory, eloDelta, tinySpark } from "@/lib/history";
 import { resultByFixtureId, reverseFixtureResult } from "@/lib/record";
+import { clubLiveStanding } from "@/lib/form";
 import { matchEditorialTags } from "@/lib/editorial";
 import { pct, shade } from "@/lib/ui";
 import { Crest } from "../../components/Crest";
@@ -58,6 +59,8 @@ export default async function MatchPage({ params }: { params: Promise<{ slug: st
   const editorialTags = matchEditorialTags(p, mk);
   const finalResult = resultByFixtureId(f.id);
   const reverseMeeting = reverseFixtureResult(f.home.club, f.away.club, f.league.slug, f.id);
+  const liveH = clubLiveStanding(f.league.slug, f.home.club);
+  const liveA = clubLiveStanding(f.league.slug, f.away.club);
   const actualSide = finalResult
     ? finalResult.hg > finalResult.ag ? "home" : finalResult.ag > finalResult.hg ? "away" : "draw"
     : null;
@@ -209,56 +212,73 @@ export default async function MatchPage({ params }: { params: Promise<{ slug: st
         awayElo={f.away.elo}
       />
 
-      {(sparkH || sparkA) && (
-        <section className="panel" style={{ marginTop: 22 }}>
-          <span className="eyebrow plain">Recent form &amp; 6-month Elo momentum</span>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 18, marginTop: 14 }}>
-            {[
-              { club: f.home, rank: rankH, delta: deltaH, spark: sparkH },
-              { club: f.away, rank: rankA, delta: deltaA, spark: sparkA },
-            ].map(({ club, rank, delta, spark }) => (
-              <div
-                key={club.slug}
-                style={{
-                  border: "1px solid var(--rule-strong)",
-                  borderRadius: 2,
-                  background: "var(--paper)",
-                  padding: "12px 14px",
-                  display: "flex",
-                  justifyContent: "space-between",
-                  alignItems: "center",
-                  gap: 12,
-                }}
-              >
+      {(sparkH || sparkA || liveH || liveA) && (
+        <section className="form-compare" aria-label="Live league form and Elo momentum">
+          {[
+            { club: f.home, rank: rankH, delta: deltaH, spark: sparkH, live: liveH },
+            { club: f.away, rank: rankA, delta: deltaA, spark: sparkA, live: liveA },
+          ].map(({ club, rank, delta, spark, live }) => (
+            <div key={club.slug} className="form-club-cell">
+              <div className="form-club-head">
+                <Link href={`/team/${club.slug}/`} className="form-club-name">
+                  {club.club}
+                </Link>
+                <span className="form-club-rank tnum">
+                  {live ? `LIVE #${live.pos} · ${live.pts} PTS` : `PROJ #${rank}`}
+                </span>
+              </div>
+
+              {live && (
+                <div className="form-club-stats tnum">
+                  <span>Record <b>{live.won}W–{live.draw}D–{live.lost}L</b></span>
+                  <span>GD <b>{live.gd >= 0 ? `+${live.gd}` : live.gd}</b></span>
+                  <span>Elo <b>{club.elo}</b></span>
+                </div>
+              )}
+
+              <div className="form-club-foot">
                 <div>
-                  <Link href={`/team/${club.slug}/`} style={{ fontWeight: 600, fontSize: 15 }}>
-                    {club.club}
-                  </Link>
-                  <div className="mono tnum" style={{ fontSize: 12, color: "var(--muted)", marginTop: 4 }}>
-                    Elo {club.elo} · Proj. #{rank}
-                  </div>
+                  {live && live.form.length > 0 ? (
+                    <div style={{ display: "grid", gap: 6 }}>
+                      <span className="eyebrow plain">Last {live.form.length} matches</span>
+                      <span className="form-pips">
+                        {live.form.map((fm, idx) => (
+                          <span
+                            key={`${fm.date}-${idx}`}
+                            className={`form-pip ${fm.outcome === "W" ? "is-w" : fm.outcome === "L" ? "is-l" : "is-d"}`}
+                            title={`${fm.date}: ${fm.isHome ? "vs" : "@"} ${fm.opponent} (${fm.gf}–${fm.ga})`}
+                          >
+                            {fm.outcome}
+                          </span>
+                        ))}
+                      </span>
+                    </div>
+                  ) : (
+                    <span className="mono tnum" style={{ fontSize: 11.5, color: "var(--muted)" }}>
+                      Elo {club.elo} · Proj. #{rank}
+                    </span>
+                  )}
                   {delta != null && (
                     <div
                       className="mono tnum"
                       style={{
-                        fontSize: 12,
-                        fontWeight: 600,
-                        marginTop: 4,
+                        fontSize: 11,
+                        marginTop: 6,
                         color: delta > 0 ? "var(--win)" : delta < 0 ? "var(--loss)" : "var(--muted)",
                       }}
                     >
-                      {delta > 0 ? `+${delta}` : delta} Elo (last 60d)
+                      {delta > 0 ? `+${delta}` : delta} Elo (60d)
                     </div>
                   )}
                 </div>
                 {spark && (
-                  <svg width="160" height="36" viewBox="0 0 160 36" aria-label={`${club.club} 6-month Elo trend`}>
+                  <svg width="136" height="34" viewBox="0 0 160 36" aria-label={`${club.club} 6-month Elo trend`}>
                     <path d={spark} fill="none" stroke="var(--accent)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                 )}
               </div>
-            ))}
-          </div>
+            </div>
+          ))}
         </section>
       )}
 

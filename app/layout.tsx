@@ -80,6 +80,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <li><Link href="/predictions/btts/">BTTS predictions</Link></li>
                 <li><Link href="/matches/">Match predictions</Link></li>
                 <li><Link href="/leagues/">Leagues</Link></li>
+                <li><Link href="/champions-league/">Champions League (UCL)</Link></li>
                 <li><Link href="/news/">Football news</Link></li>
                 <li><Link href="/tools/">Football tools</Link></li>
                 <li><Link href="/tools/parlay/">Parlay reality check</Link></li>

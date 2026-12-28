@@ -11,6 +11,7 @@ import { useEffect, useState } from "react";
 const LINKS = [
   { href: "/", label: "Today" },
   { href: "/leagues/", label: "Season outlook" },
+  { href: "/champions-league/", label: "UCL" },
   { href: "/matches/", label: "Predictions" },
   { href: "/record/", label: "Track record" },
   { href: "/data/", label: "Free data" },

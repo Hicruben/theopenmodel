@@ -1,0 +1,4148 @@
+{
+ "updated": "2026-12-28T03:56:05.047Z",
+ "season": 2026,
+ "standings": [
+  {
+   "pos": 1,
+   "id": 86,
+   "name": "Real Madrid",
+   "fullName": "Real Madrid CF",
+   "tla": "RMA",
+   "crest": "https://crests.football-data.org/86.png",
+   "played": 6,
+   "won": 6,
+   "draw": 0,
+   "lost": 0,
+   "gf": 22,
+   "ga": 10,
+   "gd": 12,
+   "pts": 18,
+   "form": "W,W,W,W,W",
+   "elo": 1923
+  },
+  {
+   "pos": 2,
+   "id": 81,
+   "name": "Barça",
+   "fullName": "FC Barcelona",
+   "tla": "FCB",
+   "crest": "https://crests.football-data.org/81.png",
+   "played": 6,
+   "won": 5,
+   "draw": 0,
+   "lost": 1,
+   "gf": 20,
+   "ga": 8,
+   "gd": 12,
+   "pts": 15,
+   "form": "W,W,W,L,W",
+   "elo": 1952
+  },
+  {
+   "pos": 3,
+   "id": 524,
+   "name": "PSG",
+   "fullName": "Paris Saint-Germain FC",
+   "tla": "PSG",
+   "crest": "https://crests.football-data.org/524.png",
+   "played": 6,
+   "won": 4,
+   "draw": 2,
+   "lost": 0,
+   "gf": 23,
+   "ga": 8,
+   "gd": 15,
+   "pts": 14,
+   "form": "D,D,W,W,W",
+   "elo": 1968
+  },
+  {
+   "pos": 4,
+   "id": 7397,
+   "name": "Como 1907",
+   "fullName": "Como 1907",
+   "tla": "COM",
+   "crest": "https://crests.football-data.org/7397.png",
+   "played": 6,
+   "won": 4,
+   "draw": 1,
+   "lost": 1,
+   "gf": 20,
+   "ga": 6,
+   "gd": 14,
+   "pts": 13,
+   "form": "D,W,W,W,L",
+   "elo": 1760
+  },
+  {
+   "pos": 5,
+   "id": 90,
+   "name": "Real Betis",
+   "fullName": "Real Betis Balompié",
+   "tla": "BET",
+   "crest": "https://crests.football-data.org/90.png",
+   "played": 6,
+   "won": 4,
+   "draw": 1,
+   "lost": 1,
+   "gf": 10,
+   "ga": 6,
+   "gd": 4,
+   "pts": 13,
+   "form": "D,W,L,W,W",
+   "elo": 1747
+  },
+  {
+   "pos": 6,
+   "id": 4,
+   "name": "Dortmund",
+   "fullName": "Borussia Dortmund",
+   "tla": "BVB",
+   "crest": "https://crests.football-data.org/4.png",
+   "played": 6,
+   "won": 4,
+   "draw": 1,
+   "lost": 1,
+   "gf": 10,
+   "ga": 7,
+   "gd": 3,
+   "pts": 13,
+   "form": "W,D,W,W,L",
+   "elo": 1835
+  },
+  {
+   "pos": 7,
+   "id": 64,
+   "name": "Liverpool",
+   "fullName": "Liverpool FC",
+   "tla": "LIV",
+   "crest": "https://crests.football-data.org/64.png",
+   "played": 6,
+   "won": 4,
+   "draw": 0,
+   "lost": 2,
+   "gf": 18,
+   "ga": 12,
+   "gd": 6,
+   "pts": 12,
+   "form": "L,W,L,W,W",
+   "elo": 1911
+  },
+  {
+   "pos": 8,
+   "id": 498,
+   "name": "Sporting CP",
+   "fullName": "Sporting Clube de Portugal",
+   "tla": "SPO",
+   "crest": "https://crests.football-data.org/498.png",
+   "played": 6,
+   "won": 3,
+   "draw": 2,
+   "lost": 1,
+   "gf": 10,
+   "ga": 6,
+   "gd": 4,
+   "pts": 11,
+   "form": "D,D,W,L,W",
+   "elo": 1848
+  },
+  {
+   "pos": 9,
+   "id": 57,
+   "name": "Arsenal",
+   "fullName": "Arsenal FC",
+   "tla": "ARS",
+   "crest": "https://crests.football-data.org/57.png",
+   "played": 6,
+   "won": 3,
+   "draw": 2,
+   "lost": 1,
+   "gf": 11,
+   "ga": 8,
+   "gd": 3,
+   "pts": 11,
+   "form": "L,D,W,D,W",
+   "elo": 2064
+  },
+  {
+   "pos": 10,
+   "id": 58,
+   "name": "Aston Villa",
+   "fullName": "Aston Villa FC",
+   "tla": "AVL",
+   "crest": "https://crests.football-data.org/58.png",
+   "played": 6,
+   "won": 3,
+   "draw": 1,
+   "lost": 2,
+   "gf": 13,
+   "ga": 8,
+   "gd": 5,
+   "pts": 10,
+   "form": "D,L,L,W,W",
+   "elo": 1921
+  },
+  {
+   "pos": 11,
+   "id": 65,
+   "name": "Man City",
+   "fullName": "Manchester City FC",
+   "tla": "MCI",
+   "crest": "https://crests.football-data.org/65.png",
+   "played": 6,
+   "won": 3,
+   "draw": 1,
+   "lost": 2,
+   "gf": 15,
+   "ga": 11,
+   "gd": 4,
+   "pts": 10,
+   "form": "L,D,W,W,L",
+   "elo": 1971
+  },
+  {
+   "pos": 12,
+   "id": 610,
+   "name": "Galatasaray",
+   "fullName": "Galatasaray SK",
+   "tla": "GAL",
+   "crest": "https://crests.football-data.org/610.png",
+   "played": 6,
+   "won": 3,
+   "draw": 1,
+   "lost": 2,
+   "gf": 12,
+   "ga": 12,
+   "gd": 0,
+   "pts": 10,
+   "form": "D,W,W,W,L",
+   "elo": 1684
+  },
+  {
+   "pos": 13,
+   "id": 108,
+   "name": "Inter",
+   "fullName": "FC Internazionale Milano",
+   "tla": "INT",
+   "crest": "https://crests.football-data.org/108.png",
+   "played": 6,
+   "won": 3,
+   "draw": 0,
+   "lost": 3,
+   "gf": 11,
+   "ga": 8,
+   "gd": 3,
+   "pts": 9,
+   "form": "L,W,W,W,L",
+   "elo": 1889
+  },
+  {
+   "pos": 14,
+   "id": 503,
+   "name": "Porto",
+   "fullName": "FC Porto",
+   "tla": "FCP",
+   "crest": "https://crests.football-data.org/503.png",
+   "played": 6,
+   "won": 3,
+   "draw": 0,
+   "lost": 3,
+   "gf": 9,
+   "ga": 8,
+   "gd": 1,
+   "pts": 9,
+   "form": "W,W,W,L,L",
+   "elo": 1806
+  },
+  {
+   "pos": 15,
+   "id": 851,
+   "name": "Club Brugge",
+   "fullName": "Club Brugge KV",
+   "tla": "BRU",
+   "crest": "https://crests.football-data.org/851.png",
+   "played": 6,
+   "won": 3,
+   "draw": 0,
+   "lost": 3,
+   "gf": 12,
+   "ga": 12,
+   "gd": 0,
+   "pts": 9,
+   "form": "L,L,W,W,W",
+   "elo": 1757
+  },
+  {
+   "pos": 16,
+   "id": 94,
+   "name": "Villarreal",
+   "fullName": "Villarreal CF",
+   "tla": "VIL",
+   "crest": "https://crests.football-data.org/94.png",
+   "played": 6,
+   "won": 3,
+   "draw": 0,
+   "lost": 3,
+   "gf": 13,
+   "ga": 16,
+   "gd": -3,
+   "pts": 9,
+   "form": "W,W,L,L,W",
+   "elo": 1759
+  },
+  {
+   "pos": 17,
+   "id": 613,
+   "name": "Fenerbahçe",
+   "fullName": "Fenerbahçe SK",
+   "tla": "FEN",
+   "crest": "https://crests.football-data.org/613.png",
+   "played": 6,
+   "won": 2,
+   "draw": 3,
+   "lost": 1,
+   "gf": 9,
+   "ga": 13,
+   "gd": -4,
+   "pts": 9,
+   "form": "D,W,W,D,L",
+   "elo": 1656
+  },
+  {
+   "pos": 18,
+   "id": 5,
+   "name": "Bayern",
+   "fullName": "FC Bayern München",
+   "tla": "FCB",
+   "crest": "https://crests.football-data.org/5.png",
+   "played": 6,
+   "won": 2,
+   "draw": 2,
+   "lost": 2,
+   "gf": 16,
+   "ga": 12,
+   "gd": 4,
+   "pts": 8,
+   "form": "L,L,W,D,D",
+   "elo": 2001
+  },
+  {
+   "pos": 19,
+   "id": 78,
+   "name": "Atleti",
+   "fullName": "Club Atlético de Madrid",
+   "tla": "ATL",
+   "crest": "https://crests.football-data.org/78.png",
+   "played": 6,
+   "won": 2,
+   "draw": 2,
+   "lost": 2,
+   "gf": 7,
+   "ga": 6,
+   "gd": 1,
+   "pts": 8,
+   "form": "D,W,L,D,W",
+   "elo": 1828
+  },
+  {
+   "pos": 20,
+   "id": 66,
+   "name": "Man United",
+   "fullName": "Manchester United FC",
+   "tla": "MUN",
+   "crest": "https://crests.football-data.org/66.png",
+   "played": 6,
+   "won": 2,
+   "draw": 2,
+   "lost": 2,
+   "gf": 11,
+   "ga": 11,
+   "gd": 0,
+   "pts": 8,
+   "form": "D,D,W,L,L",
+   "elo": 1915
+  },
+  {
+   "pos": 21,
+   "id": 1887,
+   "name": "Shaktar",
+   "fullName": "FK Shakhtar Donetsk",
+   "tla": "SHD",
+   "crest": "https://crests.football-data.org/1887.png",
+   "played": 6,
+   "won": 2,
+   "draw": 1,
+   "lost": 3,
+   "gf": 7,
+   "ga": 5,
+   "gd": 2,
+   "pts": 7,
+   "form": "W,L,L,L,W",
+   "elo": 1242
+  },
+  {
+   "pos": 22,
+   "id": 2016,
+   "name": "LASK",
+   "fullName": "LASK Linz",
+   "tla": "LIN",
+   "crest": "https://crests.football-data.org/2016.png",
+   "played": 6,
+   "won": 2,
+   "draw": 1,
+   "lost": 3,
+   "gf": 12,
+   "ga": 12,
+   "gd": 0,
+   "pts": 7,
+   "form": "D,L,W,W,L",
+   "elo": 1453
+  },
+  {
+   "pos": 23,
+   "id": 10,
+   "name": "Stuttgart",
+   "fullName": "VfB Stuttgart",
+   "tla": "VFB",
+   "crest": "https://crests.football-data.org/10.png",
+   "played": 6,
+   "won": 2,
+   "draw": 1,
+   "lost": 3,
+   "gf": 7,
+   "ga": 7,
+   "gd": 0,
+   "pts": 7,
+   "form": "L,L,L,D,W",
+   "elo": 1764
+  },
+  {
+   "pos": 24,
+   "id": 5720,
+   "name": "Viking",
+   "fullName": "Viking FK",
+   "tla": "VIK",
+   "crest": "https://crests.football-data.org/5720.png",
+   "played": 6,
+   "won": 2,
+   "draw": 1,
+   "lost": 3,
+   "gf": 12,
+   "ga": 14,
+   "gd": -2,
+   "pts": 7,
+   "form": "W,L,W,L,D",
+   "elo": 1632
+  },
+  {
+   "pos": 25,
+   "id": 113,
+   "name": "Napoli",
+   "fullName": "SSC Napoli",
+   "tla": "NAP",
+   "crest": "https://crests.football-data.org/113.png",
+   "played": 6,
+   "won": 2,
+   "draw": 1,
+   "lost": 3,
+   "gf": 10,
+   "ga": 14,
+   "gd": -4,
+   "pts": 7,
+   "form": "W,D,L,W,L",
+   "elo": 1780
+  },
+  {
+   "pos": 26,
+   "id": 721,
+   "name": "RB Leipzig",
+   "fullName": "RB Leipzig",
+   "tla": "RBL",
+   "crest": "https://crests.football-data.org/721.png",
+   "played": 6,
+   "won": 2,
+   "draw": 1,
+   "lost": 3,
+   "gf": 9,
+   "ga": 13,
+   "gd": -4,
+   "pts": 7,
+   "form": "D,W,L,L,W",
+   "elo": 1762
+  },
+  {
+   "pos": 27,
+   "id": 521,
+   "name": "Lille",
+   "fullName": "Lille OSC",
+   "tla": "LIL",
+   "crest": "https://crests.football-data.org/521.png",
+   "played": 6,
+   "won": 2,
+   "draw": 1,
+   "lost": 3,
+   "gf": 7,
+   "ga": 11,
+   "gd": -4,
+   "pts": 7,
+   "form": "W,W,D,L,L",
+   "elo": 1744
+  },
+  {
+   "pos": 28,
+   "id": 5721,
+   "name": "Bodø/Glimt",
+   "fullName": "FK Bodø/Glimt",
+   "tla": "FK",
+   "crest": "https://crests.football-data.org/5721.png",
+   "played": 6,
+   "won": 2,
+   "draw": 1,
+   "lost": 3,
+   "gf": 5,
+   "ga": 13,
+   "gd": -8,
+   "pts": 7,
+   "form": "L,W,D,L,W",
+   "elo": 1167
+  },
+  {
+   "pos": 29,
+   "id": 100,
+   "name": "Roma",
+   "fullName": "AS Roma",
+   "tla": "ROM",
+   "crest": "https://crests.football-data.org/100.png",
+   "played": 6,
+   "won": 1,
+   "draw": 3,
+   "lost": 2,
+   "gf": 12,
+   "ga": 10,
+   "gd": 2,
+   "pts": 6,
+   "form": "D,D,L,W,L",
+   "elo": 1793
+  },
+  {
+   "pos": 30,
+   "id": 546,
+   "name": "RC Lens",
+   "fullName": "Racing Club de Lens",
+   "tla": "RCL",
+   "crest": "https://crests.football-data.org/546.png",
+   "played": 6,
+   "won": 2,
+   "draw": 0,
+   "lost": 4,
+   "gf": 9,
+   "ga": 19,
+   "gd": -10,
+   "pts": 6,
+   "form": "W,L,L,L,L",
+   "elo": 1767
+  },
+  {
+   "pos": 31,
+   "id": 674,
+   "name": "PSV",
+   "fullName": "PSV",
+   "tla": "PSV",
+   "crest": "https://crests.football-data.org/674.png",
+   "played": 6,
+   "won": 1,
+   "draw": 2,
+   "lost": 3,
+   "gf": 5,
+   "ga": 10,
+   "gd": -5,
+   "pts": 5,
+   "form": "D,L,L,W,L",
+   "elo": 1759
+  },
+  {
+   "pos": 32,
+   "id": 930,
+   "name": "Slavia Praha",
+   "fullName": "SK Slavia Praha",
+   "tla": "SLP",
+   "crest": "https://crests.football-data.org/930.png",
+   "played": 6,
+   "won": 1,
+   "draw": 1,
+   "lost": 4,
+   "gf": 10,
+   "ga": 13,
+   "gd": -3,
+   "pts": 4,
+   "form": "W,L,L,D,L",
+   "elo": 1654
+  },
+  {
+   "pos": 33,
+   "id": 1899,
+   "name": "PAE AEK",
+   "fullName": "PAE AEK",
+   "tla": "AEK",
+   "crest": "https://crests.football-data.org/1899.png",
+   "played": 6,
+   "won": 1,
+   "draw": 1,
+   "lost": 4,
+   "gf": 8,
+   "ga": 15,
+   "gd": -7,
+   "pts": 4,
+   "form": "D,L,L,L,L",
+   "elo": 1641
+  },
+  {
+   "pos": 34,
+   "id": 675,
+   "name": "Feyenoord",
+   "fullName": "Feyenoord Rotterdam",
+   "tla": "FEY",
+   "crest": "https://crests.football-data.org/675.png",
+   "played": 6,
+   "won": 1,
+   "draw": 0,
+   "lost": 5,
+   "gf": 6,
+   "ga": 15,
+   "gd": -9,
+   "pts": 3,
+   "form": "L,L,L,L,W",
+   "elo": 1603
+  },
+  {
+   "pos": 35,
+   "id": 10233,
+   "name": "Sabah FK",
+   "fullName": "Sabah FK",
+   "tla": "SAB",
+   "crest": "https://crests.football-data.org/10233.png",
+   "played": 6,
+   "won": 1,
+   "draw": 0,
+   "lost": 5,
+   "gf": 7,
+   "ga": 18,
+   "gd": -11,
+   "pts": 3,
+   "form": "L,L,L,L,W",
+   "elo": 1311
+  },
+  {
+   "pos": 36,
+   "id": 7509,
+   "name": "Sl. Bratislava",
+   "fullName": "ŠK Slovan Bratislava",
+   "tla": "SBA",
+   "crest": "https://crests.football-data.org/7509.png",
+   "played": 6,
+   "won": 0,
+   "draw": 0,
+   "lost": 6,
+   "gf": 1,
+   "ga": 22,
+   "gd": -21,
+   "pts": 0,
+   "form": "L,L,L,L,L",
+   "elo": 1367
+  }
+ ],
+ "matches": [
+  {
+   "id": 575323,
+   "date": "2026-09-08T16:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 1,
+   "status": "FINISHED",
+   "home": {
+    "id": 851,
+    "name": "Club Brugge",
+    "fullName": "Club Brugge KV",
+    "crest": "https://crests.football-data.org/851.png",
+    "elo": 1757
+   },
+   "away": {
+    "id": 58,
+    "name": "Aston Villa",
+    "fullName": "Aston Villa FC",
+    "crest": "https://crests.football-data.org/58.png",
+    "elo": 1921
+   },
+   "score": {
+    "h": 2,
+    "a": 3
+   }
+  },
+  {
+   "id": 575324,
+   "date": "2026-09-08T16:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 1,
+   "status": "FINISHED",
+   "home": {
+    "id": 1899,
+    "name": "PAE AEK",
+    "fullName": "PAE AEK",
+    "crest": "https://crests.football-data.org/1899.png",
+    "elo": 1641
+   },
+   "away": {
+    "id": 2016,
+    "name": "LASK",
+    "fullName": "LASK Linz",
+    "crest": "https://crests.football-data.org/2016.png",
+    "elo": 1453
+   },
+   "score": {
+    "h": 1,
+    "a": 0
+   }
+  },
+  {
+   "id": 575325,
+   "date": "2026-09-08T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 1,
+   "status": "FINISHED",
+   "home": {
+    "id": 86,
+    "name": "Real Madrid",
+    "fullName": "Real Madrid CF",
+    "crest": "https://crests.football-data.org/86.png",
+    "elo": 1923
+   },
+   "away": {
+    "id": 108,
+    "name": "Inter",
+    "fullName": "FC Internazionale Milano",
+    "crest": "https://crests.football-data.org/108.png",
+    "elo": 1889
+   },
+   "score": {
+    "h": 2,
+    "a": 1
+   }
+  },
+  {
+   "id": 575326,
+   "date": "2026-09-08T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 1,
+   "status": "FINISHED",
+   "home": {
+    "id": 503,
+    "name": "Porto",
+    "fullName": "FC Porto",
+    "crest": "https://crests.football-data.org/503.png",
+    "elo": 1806
+   },
+   "away": {
+    "id": 65,
+    "name": "Man City",
+    "fullName": "Manchester City FC",
+    "crest": "https://crests.football-data.org/65.png",
+    "elo": 1971
+   },
+   "score": {
+    "h": 0,
+    "a": 2
+   }
+  },
+  {
+   "id": 575327,
+   "date": "2026-09-08T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 1,
+   "status": "FINISHED",
+   "home": {
+    "id": 4,
+    "name": "Dortmund",
+    "fullName": "Borussia Dortmund",
+    "crest": "https://crests.football-data.org/4.png",
+    "elo": 1835
+   },
+   "away": {
+    "id": 94,
+    "name": "Villarreal",
+    "fullName": "Villarreal CF",
+    "crest": "https://crests.football-data.org/94.png",
+    "elo": 1759
+   },
+   "score": {
+    "h": 3,
+    "a": 2
+   }
+  },
+  {
+   "id": 575328,
+   "date": "2026-09-08T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 1,
+   "status": "FINISHED",
+   "home": {
+    "id": 521,
+    "name": "Lille",
+    "fullName": "Lille OSC",
+    "crest": "https://crests.football-data.org/521.png",
+    "elo": 1744
+   },
+   "away": {
+    "id": 90,
+    "name": "Real Betis",
+    "fullName": "Real Betis Balompié",
+    "crest": "https://crests.football-data.org/90.png",
+    "elo": 1747
+   },
+   "score": {
+    "h": 2,
+    "a": 3
+   }
+  },
+  {
+   "id": 575329,
+   "date": "2026-09-09T16:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 1,
+   "status": "FINISHED",
+   "home": {
+    "id": 81,
+    "name": "Barça",
+    "fullName": "FC Barcelona",
+    "crest": "https://crests.football-data.org/81.png",
+    "elo": 1952
+   },
+   "away": {
+    "id": 675,
+    "name": "Feyenoord",
+    "fullName": "Feyenoord Rotterdam",
+    "crest": "https://crests.football-data.org/675.png",
+    "elo": 1603
+   },
+   "score": {
+    "h": 5,
+    "a": 1
+   }
+  },
+  {
+   "id": 575330,
+   "date": "2026-09-09T16:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 1,
+   "status": "FINISHED",
+   "home": {
+    "id": 10,
+    "name": "Stuttgart",
+    "fullName": "VfB Stuttgart",
+    "crest": "https://crests.football-data.org/10.png",
+    "elo": 1764
+   },
+   "away": {
+    "id": 5720,
+    "name": "Viking",
+    "fullName": "Viking FK",
+    "crest": "https://crests.football-data.org/5720.png",
+    "elo": 1632
+   },
+   "score": {
+    "h": 3,
+    "a": 1
+   }
+  },
+  {
+   "id": 575331,
+   "date": "2026-09-09T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 1,
+   "status": "FINISHED",
+   "home": {
+    "id": 64,
+    "name": "Liverpool",
+    "fullName": "Liverpool FC",
+    "crest": "https://crests.football-data.org/64.png",
+    "elo": 1911
+   },
+   "away": {
+    "id": 78,
+    "name": "Atleti",
+    "fullName": "Club Atlético de Madrid",
+    "crest": "https://crests.football-data.org/78.png",
+    "elo": 1828
+   },
+   "score": {
+    "h": 2,
+    "a": 1
+   }
+  },
+  {
+   "id": 575332,
+   "date": "2026-09-09T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 1,
+   "status": "FINISHED",
+   "home": {
+    "id": 524,
+    "name": "PSG",
+    "fullName": "Paris Saint-Germain FC",
+    "crest": "https://crests.football-data.org/524.png",
+    "elo": 1968
+   },
+   "away": {
+    "id": 7509,
+    "name": "Sl. Bratislava",
+    "fullName": "ŠK Slovan Bratislava",
+    "crest": "https://crests.football-data.org/7509.png",
+    "elo": 1367
+   },
+   "score": {
+    "h": 6,
+    "a": 1
+   }
+  },
+  {
+   "id": 575333,
+   "date": "2026-09-09T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 1,
+   "status": "FINISHED",
+   "home": {
+    "id": 113,
+    "name": "Napoli",
+    "fullName": "SSC Napoli",
+    "crest": "https://crests.football-data.org/113.png",
+    "elo": 1780
+   },
+   "away": {
+    "id": 57,
+    "name": "Arsenal",
+    "fullName": "Arsenal FC",
+    "crest": "https://crests.football-data.org/57.png",
+    "elo": 2064
+   },
+   "score": {
+    "h": 0,
+    "a": 1
+   }
+  },
+  {
+   "id": 575334,
+   "date": "2026-09-09T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 1,
+   "status": "FINISHED",
+   "home": {
+    "id": 498,
+    "name": "Sporting CP",
+    "fullName": "Sporting Clube de Portugal",
+    "crest": "https://crests.football-data.org/498.png",
+    "elo": 1848
+   },
+   "away": {
+    "id": 610,
+    "name": "Galatasaray",
+    "fullName": "Galatasaray SK",
+    "crest": "https://crests.football-data.org/610.png",
+    "elo": 1684
+   },
+   "score": {
+    "h": 3,
+    "a": 1
+   }
+  },
+  {
+   "id": 575335,
+   "date": "2026-09-10T16:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 1,
+   "status": "FINISHED",
+   "home": {
+    "id": 613,
+    "name": "Fenerbahçe",
+    "fullName": "Fenerbahçe SK",
+    "crest": "https://crests.football-data.org/613.png",
+    "elo": 1656
+   },
+   "away": {
+    "id": 100,
+    "name": "Roma",
+    "fullName": "AS Roma",
+    "crest": "https://crests.football-data.org/100.png",
+    "elo": 1793
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   }
+  },
+  {
+   "id": 575336,
+   "date": "2026-09-10T16:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 1,
+   "status": "FINISHED",
+   "home": {
+    "id": 674,
+    "name": "PSV",
+    "fullName": "PSV",
+    "crest": "https://crests.football-data.org/674.png",
+    "elo": 1759
+   },
+   "away": {
+    "id": 1887,
+    "name": "Shaktar",
+    "fullName": "FK Shakhtar Donetsk",
+    "crest": "https://crests.football-data.org/1887.png",
+    "elo": 1242
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   }
+  },
+  {
+   "id": 575337,
+   "date": "2026-09-10T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 1,
+   "status": "FINISHED",
+   "home": {
+    "id": 5,
+    "name": "Bayern",
+    "fullName": "FC Bayern München",
+    "crest": "https://crests.football-data.org/5.png",
+    "elo": 2001
+   },
+   "away": {
+    "id": 5721,
+    "name": "Bodø/Glimt",
+    "fullName": "FK Bodø/Glimt",
+    "crest": "https://crests.football-data.org/5721.png",
+    "elo": 1167
+   },
+   "score": {
+    "h": 5,
+    "a": 0
+   }
+  },
+  {
+   "id": 575338,
+   "date": "2026-09-10T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 1,
+   "status": "FINISHED",
+   "home": {
+    "id": 66,
+    "name": "Man United",
+    "fullName": "Manchester United FC",
+    "crest": "https://crests.football-data.org/66.png",
+    "elo": 1915
+   },
+   "away": {
+    "id": 10233,
+    "name": "Sabah FK",
+    "fullName": "Sabah FK",
+    "crest": "https://crests.football-data.org/10233.png",
+    "elo": 1311
+   },
+   "score": {
+    "h": 4,
+    "a": 0
+   }
+  },
+  {
+   "id": 575339,
+   "date": "2026-09-10T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 1,
+   "status": "FINISHED",
+   "home": {
+    "id": 7397,
+    "name": "Como 1907",
+    "fullName": "Como 1907",
+    "crest": "https://crests.football-data.org/7397.png",
+    "elo": 1760
+   },
+   "away": {
+    "id": 721,
+    "name": "RB Leipzig",
+    "fullName": "RB Leipzig",
+    "crest": "https://crests.football-data.org/721.png",
+    "elo": 1762
+   },
+   "score": {
+    "h": 4,
+    "a": 1
+   }
+  },
+  {
+   "id": 575340,
+   "date": "2026-09-10T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 1,
+   "status": "FINISHED",
+   "home": {
+    "id": 930,
+    "name": "Slavia Praha",
+    "fullName": "SK Slavia Praha",
+    "crest": "https://crests.football-data.org/930.png",
+    "elo": 1654
+   },
+   "away": {
+    "id": 546,
+    "name": "RC Lens",
+    "fullName": "Racing Club de Lens",
+    "crest": "https://crests.football-data.org/546.png",
+    "elo": 1767
+   },
+   "score": {
+    "h": 2,
+    "a": 3
+   }
+  },
+  {
+   "id": 575341,
+   "date": "2026-10-13T16:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 2,
+   "status": "FINISHED",
+   "home": {
+    "id": 546,
+    "name": "RC Lens",
+    "fullName": "Racing Club de Lens",
+    "crest": "https://crests.football-data.org/546.png",
+    "elo": 1767
+   },
+   "away": {
+    "id": 498,
+    "name": "Sporting CP",
+    "fullName": "Sporting Clube de Portugal",
+    "crest": "https://crests.football-data.org/498.png",
+    "elo": 1848
+   },
+   "score": {
+    "h": 0,
+    "a": 2
+   }
+  },
+  {
+   "id": 575342,
+   "date": "2026-10-13T16:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 2,
+   "status": "FINISHED",
+   "home": {
+    "id": 10233,
+    "name": "Sabah FK",
+    "fullName": "Sabah FK",
+    "crest": "https://crests.football-data.org/10233.png",
+    "elo": 1311
+   },
+   "away": {
+    "id": 930,
+    "name": "Slavia Praha",
+    "fullName": "SK Slavia Praha",
+    "crest": "https://crests.football-data.org/930.png",
+    "elo": 1654
+   },
+   "score": {
+    "h": 2,
+    "a": 0
+   }
+  },
+  {
+   "id": 575343,
+   "date": "2026-10-13T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 2,
+   "status": "FINISHED",
+   "home": {
+    "id": 108,
+    "name": "Inter",
+    "fullName": "FC Internazionale Milano",
+    "crest": "https://crests.football-data.org/108.png",
+    "elo": 1889
+   },
+   "away": {
+    "id": 851,
+    "name": "Club Brugge",
+    "fullName": "Club Brugge KV",
+    "crest": "https://crests.football-data.org/851.png",
+    "elo": 1757
+   },
+   "score": {
+    "h": 3,
+    "a": 4
+   }
+  },
+  {
+   "id": 575344,
+   "date": "2026-10-13T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 2,
+   "status": "FINISHED",
+   "home": {
+    "id": 610,
+    "name": "Galatasaray",
+    "fullName": "Galatasaray SK",
+    "crest": "https://crests.football-data.org/610.png",
+    "elo": 1684
+   },
+   "away": {
+    "id": 81,
+    "name": "Barça",
+    "fullName": "FC Barcelona",
+    "crest": "https://crests.football-data.org/81.png",
+    "elo": 1952
+   },
+   "score": {
+    "h": 1,
+    "a": 4
+   }
+  },
+  {
+   "id": 575345,
+   "date": "2026-10-13T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 2,
+   "status": "FINISHED",
+   "home": {
+    "id": 78,
+    "name": "Atleti",
+    "fullName": "Club Atlético de Madrid",
+    "crest": "https://crests.football-data.org/78.png",
+    "elo": 1828
+   },
+   "away": {
+    "id": 66,
+    "name": "Man United",
+    "fullName": "Manchester United FC",
+    "crest": "https://crests.football-data.org/66.png",
+    "elo": 1915
+   },
+   "score": {
+    "h": 2,
+    "a": 0
+   }
+  },
+  {
+   "id": 575346,
+   "date": "2026-10-13T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 2,
+   "status": "FINISHED",
+   "home": {
+    "id": 57,
+    "name": "Arsenal",
+    "fullName": "Arsenal FC",
+    "crest": "https://crests.football-data.org/57.png",
+    "elo": 2064
+   },
+   "away": {
+    "id": 521,
+    "name": "Lille",
+    "fullName": "Lille OSC",
+    "crest": "https://crests.football-data.org/521.png",
+    "elo": 1744
+   },
+   "score": {
+    "h": 3,
+    "a": 0
+   }
+  },
+  {
+   "id": 575347,
+   "date": "2026-10-13T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 2,
+   "status": "FINISHED",
+   "home": {
+    "id": 5720,
+    "name": "Viking",
+    "fullName": "Viking FK",
+    "crest": "https://crests.football-data.org/5720.png",
+    "elo": 1632
+   },
+   "away": {
+    "id": 5,
+    "name": "Bayern",
+    "fullName": "FC Bayern München",
+    "crest": "https://crests.football-data.org/5.png",
+    "elo": 2001
+   },
+   "score": {
+    "h": 3,
+    "a": 3
+   }
+  },
+  {
+   "id": 575348,
+   "date": "2026-10-13T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 2,
+   "status": "FINISHED",
+   "home": {
+    "id": 721,
+    "name": "RB Leipzig",
+    "fullName": "RB Leipzig",
+    "crest": "https://crests.football-data.org/721.png",
+    "elo": 1762
+   },
+   "away": {
+    "id": 674,
+    "name": "PSV",
+    "fullName": "PSV",
+    "crest": "https://crests.football-data.org/674.png",
+    "elo": 1759
+   },
+   "score": {
+    "h": 1,
+    "a": 0
+   }
+  },
+  {
+   "id": 575349,
+   "date": "2026-10-13T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 2,
+   "status": "FINISHED",
+   "home": {
+    "id": 94,
+    "name": "Villarreal",
+    "fullName": "Villarreal CF",
+    "crest": "https://crests.football-data.org/94.png",
+    "elo": 1759
+   },
+   "away": {
+    "id": 113,
+    "name": "Napoli",
+    "fullName": "SSC Napoli",
+    "crest": "https://crests.football-data.org/113.png",
+    "elo": 1780
+   },
+   "score": {
+    "h": 3,
+    "a": 1
+   }
+  },
+  {
+   "id": 575350,
+   "date": "2026-10-14T16:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 2,
+   "status": "FINISHED",
+   "home": {
+    "id": 2016,
+    "name": "LASK",
+    "fullName": "LASK Linz",
+    "crest": "https://crests.football-data.org/2016.png",
+    "elo": 1453
+   },
+   "away": {
+    "id": 64,
+    "name": "Liverpool",
+    "fullName": "Liverpool FC",
+    "crest": "https://crests.football-data.org/64.png",
+    "elo": 1911
+   },
+   "score": {
+    "h": 3,
+    "a": 6
+   }
+  },
+  {
+   "id": 575351,
+   "date": "2026-10-14T16:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 2,
+   "status": "FINISHED",
+   "home": {
+    "id": 675,
+    "name": "Feyenoord",
+    "fullName": "Feyenoord Rotterdam",
+    "crest": "https://crests.football-data.org/675.png",
+    "elo": 1603
+   },
+   "away": {
+    "id": 7397,
+    "name": "Como 1907",
+    "fullName": "Como 1907",
+    "crest": "https://crests.football-data.org/7397.png",
+    "elo": 1760
+   },
+   "score": {
+    "h": 3,
+    "a": 2
+   }
+  },
+  {
+   "id": 575352,
+   "date": "2026-10-14T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 2,
+   "status": "FINISHED",
+   "home": {
+    "id": 100,
+    "name": "Roma",
+    "fullName": "AS Roma",
+    "crest": "https://crests.football-data.org/100.png",
+    "elo": 1793
+   },
+   "away": {
+    "id": 86,
+    "name": "Real Madrid",
+    "fullName": "Real Madrid CF",
+    "crest": "https://crests.football-data.org/86.png",
+    "elo": 1923
+   },
+   "score": {
+    "h": 3,
+    "a": 4
+   }
+  },
+  {
+   "id": 575353,
+   "date": "2026-10-14T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 2,
+   "status": "FINISHED",
+   "home": {
+    "id": 65,
+    "name": "Man City",
+    "fullName": "Manchester City FC",
+    "crest": "https://crests.football-data.org/65.png",
+    "elo": 1971
+   },
+   "away": {
+    "id": 524,
+    "name": "PSG",
+    "fullName": "Paris Saint-Germain FC",
+    "crest": "https://crests.football-data.org/524.png",
+    "elo": 1968
+   },
+   "score": {
+    "h": 2,
+    "a": 4
+   }
+  },
+  {
+   "id": 575354,
+   "date": "2026-10-14T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 2,
+   "status": "FINISHED",
+   "home": {
+    "id": 5721,
+    "name": "Bodø/Glimt",
+    "fullName": "FK Bodø/Glimt",
+    "crest": "https://crests.football-data.org/5721.png",
+    "elo": 1167
+   },
+   "away": {
+    "id": 4,
+    "name": "Dortmund",
+    "fullName": "Borussia Dortmund",
+    "crest": "https://crests.football-data.org/4.png",
+    "elo": 1835
+   },
+   "score": {
+    "h": 1,
+    "a": 0
+   }
+  },
+  {
+   "id": 575355,
+   "date": "2026-10-14T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 2,
+   "status": "FINISHED",
+   "home": {
+    "id": 58,
+    "name": "Aston Villa",
+    "fullName": "Aston Villa FC",
+    "crest": "https://crests.football-data.org/58.png",
+    "elo": 1921
+   },
+   "away": {
+    "id": 613,
+    "name": "Fenerbahçe",
+    "fullName": "Fenerbahçe SK",
+    "crest": "https://crests.football-data.org/613.png",
+    "elo": 1656
+   },
+   "score": {
+    "h": 6,
+    "a": 0
+   }
+  },
+  {
+   "id": 575356,
+   "date": "2026-10-14T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 2,
+   "status": "FINISHED",
+   "home": {
+    "id": 90,
+    "name": "Real Betis",
+    "fullName": "Real Betis Balompié",
+    "crest": "https://crests.football-data.org/90.png",
+    "elo": 1747
+   },
+   "away": {
+    "id": 503,
+    "name": "Porto",
+    "fullName": "FC Porto",
+    "crest": "https://crests.football-data.org/503.png",
+    "elo": 1806
+   },
+   "score": {
+    "h": 3,
+    "a": 2
+   }
+  },
+  {
+   "id": 575357,
+   "date": "2026-10-14T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 2,
+   "status": "FINISHED",
+   "home": {
+    "id": 1887,
+    "name": "Shaktar",
+    "fullName": "FK Shakhtar Donetsk",
+    "crest": "https://crests.football-data.org/1887.png",
+    "elo": 1242
+   },
+   "away": {
+    "id": 1899,
+    "name": "PAE AEK",
+    "fullName": "PAE AEK",
+    "crest": "https://crests.football-data.org/1899.png",
+    "elo": 1641
+   },
+   "score": {
+    "h": 3,
+    "a": 1
+   }
+  },
+  {
+   "id": 575358,
+   "date": "2026-10-14T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 2,
+   "status": "FINISHED",
+   "home": {
+    "id": 7509,
+    "name": "Sl. Bratislava",
+    "fullName": "ŠK Slovan Bratislava",
+    "crest": "https://crests.football-data.org/7509.png",
+    "elo": 1367
+   },
+   "away": {
+    "id": 10,
+    "name": "Stuttgart",
+    "fullName": "VfB Stuttgart",
+    "crest": "https://crests.football-data.org/10.png",
+    "elo": 1764
+   },
+   "score": {
+    "h": 0,
+    "a": 3
+   }
+  },
+  {
+   "id": 575359,
+   "date": "2026-10-20T16:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 3,
+   "status": "FINISHED",
+   "home": {
+    "id": 10233,
+    "name": "Sabah FK",
+    "fullName": "Sabah FK",
+    "crest": "https://crests.football-data.org/10233.png",
+    "elo": 1311
+   },
+   "away": {
+    "id": 4,
+    "name": "Dortmund",
+    "fullName": "Borussia Dortmund",
+    "crest": "https://crests.football-data.org/4.png",
+    "elo": 1835
+   },
+   "score": {
+    "h": 1,
+    "a": 2
+   }
+  },
+  {
+   "id": 575360,
+   "date": "2026-10-20T16:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 3,
+   "status": "FINISHED",
+   "home": {
+    "id": 613,
+    "name": "Fenerbahçe",
+    "fullName": "Fenerbahçe SK",
+    "crest": "https://crests.football-data.org/613.png",
+    "elo": 1656
+   },
+   "away": {
+    "id": 930,
+    "name": "Slavia Praha",
+    "fullName": "SK Slavia Praha",
+    "crest": "https://crests.football-data.org/930.png",
+    "elo": 1654
+   },
+   "score": {
+    "h": 2,
+    "a": 2
+   }
+  },
+  {
+   "id": 575361,
+   "date": "2026-10-20T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 3,
+   "status": "FINISHED",
+   "home": {
+    "id": 65,
+    "name": "Man City",
+    "fullName": "Manchester City FC",
+    "crest": "https://crests.football-data.org/65.png",
+    "elo": 1971
+   },
+   "away": {
+    "id": 1899,
+    "name": "PAE AEK",
+    "fullName": "PAE AEK",
+    "crest": "https://crests.football-data.org/1899.png",
+    "elo": 1641
+   },
+   "score": {
+    "h": 5,
+    "a": 1
+   }
+  },
+  {
+   "id": 575362,
+   "date": "2026-10-20T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 3,
+   "status": "FINISHED",
+   "home": {
+    "id": 10,
+    "name": "Stuttgart",
+    "fullName": "VfB Stuttgart",
+    "crest": "https://crests.football-data.org/10.png",
+    "elo": 1764
+   },
+   "away": {
+    "id": 78,
+    "name": "Atleti",
+    "fullName": "Club Atlético de Madrid",
+    "crest": "https://crests.football-data.org/78.png",
+    "elo": 1828
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   }
+  },
+  {
+   "id": 575363,
+   "date": "2026-10-20T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 3,
+   "status": "FINISHED",
+   "home": {
+    "id": 64,
+    "name": "Liverpool",
+    "fullName": "Liverpool FC",
+    "crest": "https://crests.football-data.org/64.png",
+    "elo": 1911
+   },
+   "away": {
+    "id": 94,
+    "name": "Villarreal",
+    "fullName": "Villarreal CF",
+    "crest": "https://crests.football-data.org/94.png",
+    "elo": 1759
+   },
+   "score": {
+    "h": 4,
+    "a": 3
+   }
+  },
+  {
+   "id": 575364,
+   "date": "2026-10-20T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 3,
+   "status": "FINISHED",
+   "home": {
+    "id": 100,
+    "name": "Roma",
+    "fullName": "AS Roma",
+    "crest": "https://crests.football-data.org/100.png",
+    "elo": 1793
+   },
+   "away": {
+    "id": 7509,
+    "name": "Sl. Bratislava",
+    "fullName": "ŠK Slovan Bratislava",
+    "crest": "https://crests.football-data.org/7509.png",
+    "elo": 1367
+   },
+   "score": {
+    "h": 4,
+    "a": 0
+   }
+  },
+  {
+   "id": 575365,
+   "date": "2026-10-20T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 3,
+   "status": "FINISHED",
+   "home": {
+    "id": 503,
+    "name": "Porto",
+    "fullName": "FC Porto",
+    "crest": "https://crests.football-data.org/503.png",
+    "elo": 1806
+   },
+   "away": {
+    "id": 674,
+    "name": "PSV",
+    "fullName": "PSV",
+    "crest": "https://crests.football-data.org/674.png",
+    "elo": 1759
+   },
+   "score": {
+    "h": 0,
+    "a": 1
+   }
+  },
+  {
+   "id": 575366,
+   "date": "2026-10-20T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 3,
+   "status": "FINISHED",
+   "home": {
+    "id": 113,
+    "name": "Napoli",
+    "fullName": "SSC Napoli",
+    "crest": "https://crests.football-data.org/113.png",
+    "elo": 1780
+   },
+   "away": {
+    "id": 5721,
+    "name": "Bodø/Glimt",
+    "fullName": "FK Bodø/Glimt",
+    "crest": "https://crests.football-data.org/5721.png",
+    "elo": 1167
+   },
+   "score": {
+    "h": 4,
+    "a": 3
+   }
+  },
+  {
+   "id": 575367,
+   "date": "2026-10-20T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 3,
+   "status": "FINISHED",
+   "home": {
+    "id": 524,
+    "name": "PSG",
+    "fullName": "Paris Saint-Germain FC",
+    "crest": "https://crests.football-data.org/524.png",
+    "elo": 1968
+   },
+   "away": {
+    "id": 81,
+    "name": "Barça",
+    "fullName": "FC Barcelona",
+    "crest": "https://crests.football-data.org/81.png",
+    "elo": 1952
+   },
+   "score": {
+    "h": 4,
+    "a": 2
+   }
+  },
+  {
+   "id": 575368,
+   "date": "2026-10-21T16:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 3,
+   "status": "FINISHED",
+   "home": {
+    "id": 7397,
+    "name": "Como 1907",
+    "fullName": "Como 1907",
+    "crest": "https://crests.football-data.org/7397.png",
+    "elo": 1760
+   },
+   "away": {
+    "id": 66,
+    "name": "Man United",
+    "fullName": "Manchester United FC",
+    "crest": "https://crests.football-data.org/66.png",
+    "elo": 1915
+   },
+   "score": {
+    "h": 4,
+    "a": 1
+   }
+  },
+  {
+   "id": 575369,
+   "date": "2026-10-21T16:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 3,
+   "status": "FINISHED",
+   "home": {
+    "id": 521,
+    "name": "Lille",
+    "fullName": "Lille OSC",
+    "crest": "https://crests.football-data.org/521.png",
+    "elo": 1744
+   },
+   "away": {
+    "id": 610,
+    "name": "Galatasaray",
+    "fullName": "Galatasaray SK",
+    "crest": "https://crests.football-data.org/610.png",
+    "elo": 1684
+   },
+   "score": {
+    "h": 2,
+    "a": 4
+   }
+  },
+  {
+   "id": 575370,
+   "date": "2026-10-21T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 3,
+   "status": "FINISHED",
+   "home": {
+    "id": 86,
+    "name": "Real Madrid",
+    "fullName": "Real Madrid CF",
+    "crest": "https://crests.football-data.org/86.png",
+    "elo": 1923
+   },
+   "away": {
+    "id": 721,
+    "name": "RB Leipzig",
+    "fullName": "RB Leipzig",
+    "crest": "https://crests.football-data.org/721.png",
+    "elo": 1762
+   },
+   "score": {
+    "h": 4,
+    "a": 1
+   }
+  },
+  {
+   "id": 575371,
+   "date": "2026-10-21T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 3,
+   "status": "FINISHED",
+   "home": {
+    "id": 108,
+    "name": "Inter",
+    "fullName": "FC Internazionale Milano",
+    "crest": "https://crests.football-data.org/108.png",
+    "elo": 1889
+   },
+   "away": {
+    "id": 1887,
+    "name": "Shaktar",
+    "fullName": "FK Shakhtar Donetsk",
+    "crest": "https://crests.football-data.org/1887.png",
+    "elo": 1242
+   },
+   "score": {
+    "h": 1,
+    "a": 0
+   }
+  },
+  {
+   "id": 575372,
+   "date": "2026-10-21T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 3,
+   "status": "FINISHED",
+   "home": {
+    "id": 5,
+    "name": "Bayern",
+    "fullName": "FC Bayern München",
+    "crest": "https://crests.football-data.org/5.png",
+    "elo": 2001
+   },
+   "away": {
+    "id": 57,
+    "name": "Arsenal",
+    "fullName": "Arsenal FC",
+    "crest": "https://crests.football-data.org/57.png",
+    "elo": 2064
+   },
+   "score": {
+    "h": 2,
+    "a": 2
+   }
+  },
+  {
+   "id": 575373,
+   "date": "2026-10-21T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 3,
+   "status": "FINISHED",
+   "home": {
+    "id": 851,
+    "name": "Club Brugge",
+    "fullName": "Club Brugge KV",
+    "crest": "https://crests.football-data.org/851.png",
+    "elo": 1757
+   },
+   "away": {
+    "id": 546,
+    "name": "RC Lens",
+    "fullName": "Racing Club de Lens",
+    "crest": "https://crests.football-data.org/546.png",
+    "elo": 1767
+   },
+   "score": {
+    "h": 3,
+    "a": 0
+   }
+  },
+  {
+   "id": 575374,
+   "date": "2026-10-21T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 3,
+   "status": "FINISHED",
+   "home": {
+    "id": 58,
+    "name": "Aston Villa",
+    "fullName": "Aston Villa FC",
+    "crest": "https://crests.football-data.org/58.png",
+    "elo": 1921
+   },
+   "away": {
+    "id": 5720,
+    "name": "Viking",
+    "fullName": "Viking FK",
+    "crest": "https://crests.football-data.org/5720.png",
+    "elo": 1632
+   },
+   "score": {
+    "h": 3,
+    "a": 1
+   }
+  },
+  {
+   "id": 575375,
+   "date": "2026-10-21T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 3,
+   "status": "FINISHED",
+   "home": {
+    "id": 498,
+    "name": "Sporting CP",
+    "fullName": "Sporting Clube de Portugal",
+    "crest": "https://crests.football-data.org/498.png",
+    "elo": 1848
+   },
+   "away": {
+    "id": 2016,
+    "name": "LASK",
+    "fullName": "LASK Linz",
+    "crest": "https://crests.football-data.org/2016.png",
+    "elo": 1453
+   },
+   "score": {
+    "h": 2,
+    "a": 3
+   }
+  },
+  {
+   "id": 575376,
+   "date": "2026-10-21T19:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 3,
+   "status": "FINISHED",
+   "home": {
+    "id": 90,
+    "name": "Real Betis",
+    "fullName": "Real Betis Balompié",
+    "crest": "https://crests.football-data.org/90.png",
+    "elo": 1747
+   },
+   "away": {
+    "id": 675,
+    "name": "Feyenoord",
+    "fullName": "Feyenoord Rotterdam",
+    "crest": "https://crests.football-data.org/675.png",
+    "elo": 1603
+   },
+   "score": {
+    "h": 1,
+    "a": 0
+   }
+  },
+  {
+   "id": 575377,
+   "date": "2026-11-03T17:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 4,
+   "status": "FINISHED",
+   "home": {
+    "id": 1887,
+    "name": "Shaktar",
+    "fullName": "FK Shakhtar Donetsk",
+    "crest": "https://crests.football-data.org/1887.png",
+    "elo": 1242
+   },
+   "away": {
+    "id": 498,
+    "name": "Sporting CP",
+    "fullName": "Sporting Clube de Portugal",
+    "crest": "https://crests.football-data.org/498.png",
+    "elo": 1848
+   },
+   "score": {
+    "h": 0,
+    "a": 1
+   }
+  },
+  {
+   "id": 575378,
+   "date": "2026-11-03T17:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 4,
+   "status": "FINISHED",
+   "home": {
+    "id": 610,
+    "name": "Galatasaray",
+    "fullName": "Galatasaray SK",
+    "crest": "https://crests.football-data.org/610.png",
+    "elo": 1684
+   },
+   "away": {
+    "id": 10,
+    "name": "Stuttgart",
+    "fullName": "VfB Stuttgart",
+    "crest": "https://crests.football-data.org/10.png",
+    "elo": 1764
+   },
+   "score": {
+    "h": 2,
+    "a": 0
+   }
+  },
+  {
+   "id": 575379,
+   "date": "2026-11-03T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 4,
+   "status": "FINISHED",
+   "home": {
+    "id": 675,
+    "name": "Feyenoord",
+    "fullName": "Feyenoord Rotterdam",
+    "crest": "https://crests.football-data.org/675.png",
+    "elo": 1603
+   },
+   "away": {
+    "id": 108,
+    "name": "Inter",
+    "fullName": "FC Internazionale Milano",
+    "crest": "https://crests.football-data.org/108.png",
+    "elo": 1889
+   },
+   "score": {
+    "h": 0,
+    "a": 3
+   }
+  },
+  {
+   "id": 575380,
+   "date": "2026-11-03T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 4,
+   "status": "FINISHED",
+   "home": {
+    "id": 81,
+    "name": "Barça",
+    "fullName": "FC Barcelona",
+    "crest": "https://crests.football-data.org/81.png",
+    "elo": 1952
+   },
+   "away": {
+    "id": 58,
+    "name": "Aston Villa",
+    "fullName": "Aston Villa FC",
+    "crest": "https://crests.football-data.org/58.png",
+    "elo": 1921
+   },
+   "score": {
+    "h": 3,
+    "a": 0
+   }
+  },
+  {
+   "id": 575381,
+   "date": "2026-11-03T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 4,
+   "status": "FINISHED",
+   "home": {
+    "id": 78,
+    "name": "Atleti",
+    "fullName": "Club Atlético de Madrid",
+    "crest": "https://crests.football-data.org/78.png",
+    "elo": 1828
+   },
+   "away": {
+    "id": 5,
+    "name": "Bayern",
+    "fullName": "FC Bayern München",
+    "crest": "https://crests.football-data.org/5.png",
+    "elo": 2001
+   },
+   "score": {
+    "h": 0,
+    "a": 2
+   }
+  },
+  {
+   "id": 575382,
+   "date": "2026-11-03T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 4,
+   "status": "FINISHED",
+   "home": {
+    "id": 94,
+    "name": "Villarreal",
+    "fullName": "Villarreal CF",
+    "crest": "https://crests.football-data.org/94.png",
+    "elo": 1759
+   },
+   "away": {
+    "id": 524,
+    "name": "PSG",
+    "fullName": "Paris Saint-Germain FC",
+    "crest": "https://crests.football-data.org/524.png",
+    "elo": 1968
+   },
+   "score": {
+    "h": 0,
+    "a": 6
+   }
+  },
+  {
+   "id": 575383,
+   "date": "2026-11-03T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 4,
+   "status": "FINISHED",
+   "home": {
+    "id": 66,
+    "name": "Man United",
+    "fullName": "Manchester United FC",
+    "crest": "https://crests.football-data.org/66.png",
+    "elo": 1915
+   },
+   "away": {
+    "id": 100,
+    "name": "Roma",
+    "fullName": "AS Roma",
+    "crest": "https://crests.football-data.org/100.png",
+    "elo": 1793
+   },
+   "score": {
+    "h": 3,
+    "a": 2
+   }
+  },
+  {
+   "id": 575384,
+   "date": "2026-11-03T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 4,
+   "status": "FINISHED",
+   "home": {
+    "id": 5721,
+    "name": "Bodø/Glimt",
+    "fullName": "FK Bodø/Glimt",
+    "crest": "https://crests.football-data.org/5721.png",
+    "elo": 1167
+   },
+   "away": {
+    "id": 521,
+    "name": "Lille",
+    "fullName": "Lille OSC",
+    "crest": "https://crests.football-data.org/521.png",
+    "elo": 1744
+   },
+   "score": {
+    "h": 0,
+    "a": 0
+   }
+  },
+  {
+   "id": 575385,
+   "date": "2026-11-03T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 4,
+   "status": "FINISHED",
+   "home": {
+    "id": 2016,
+    "name": "LASK",
+    "fullName": "LASK Linz",
+    "crest": "https://crests.football-data.org/2016.png",
+    "elo": 1453
+   },
+   "away": {
+    "id": 7509,
+    "name": "Sl. Bratislava",
+    "fullName": "ŠK Slovan Bratislava",
+    "crest": "https://crests.football-data.org/7509.png",
+    "elo": 1367
+   },
+   "score": {
+    "h": 4,
+    "a": 0
+   }
+  },
+  {
+   "id": 575386,
+   "date": "2026-11-04T17:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 4,
+   "status": "FINISHED",
+   "home": {
+    "id": 1899,
+    "name": "PAE AEK",
+    "fullName": "PAE AEK",
+    "crest": "https://crests.football-data.org/1899.png",
+    "elo": 1641
+   },
+   "away": {
+    "id": 86,
+    "name": "Real Madrid",
+    "fullName": "Real Madrid CF",
+    "crest": "https://crests.football-data.org/86.png",
+    "elo": 1923
+   },
+   "score": {
+    "h": 2,
+    "a": 3
+   }
+  },
+  {
+   "id": 575387,
+   "date": "2026-11-04T17:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 4,
+   "status": "FINISHED",
+   "home": {
+    "id": 613,
+    "name": "Fenerbahçe",
+    "fullName": "Fenerbahçe SK",
+    "crest": "https://crests.football-data.org/613.png",
+    "elo": 1656
+   },
+   "away": {
+    "id": 64,
+    "name": "Liverpool",
+    "fullName": "Liverpool FC",
+    "crest": "https://crests.football-data.org/64.png",
+    "elo": 1911
+   },
+   "score": {
+    "h": 3,
+    "a": 2
+   }
+  },
+  {
+   "id": 575388,
+   "date": "2026-11-04T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 4,
+   "status": "FINISHED",
+   "home": {
+    "id": 721,
+    "name": "RB Leipzig",
+    "fullName": "RB Leipzig",
+    "crest": "https://crests.football-data.org/721.png",
+    "elo": 1762
+   },
+   "away": {
+    "id": 65,
+    "name": "Man City",
+    "fullName": "Manchester City FC",
+    "crest": "https://crests.football-data.org/65.png",
+    "elo": 1971
+   },
+   "score": {
+    "h": 2,
+    "a": 3
+   }
+  },
+  {
+   "id": 575389,
+   "date": "2026-11-04T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 4,
+   "status": "FINISHED",
+   "home": {
+    "id": 930,
+    "name": "Slavia Praha",
+    "fullName": "SK Slavia Praha",
+    "crest": "https://crests.football-data.org/930.png",
+    "elo": 1654
+   },
+   "away": {
+    "id": 57,
+    "name": "Arsenal",
+    "fullName": "Arsenal FC",
+    "crest": "https://crests.football-data.org/57.png",
+    "elo": 2064
+   },
+   "score": {
+    "h": 1,
+    "a": 2
+   }
+  },
+  {
+   "id": 575390,
+   "date": "2026-11-04T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 4,
+   "status": "FINISHED",
+   "home": {
+    "id": 674,
+    "name": "PSV",
+    "fullName": "PSV",
+    "crest": "https://crests.football-data.org/674.png",
+    "elo": 1759
+   },
+   "away": {
+    "id": 851,
+    "name": "Club Brugge",
+    "fullName": "Club Brugge KV",
+    "crest": "https://crests.football-data.org/851.png",
+    "elo": 1757
+   },
+   "score": {
+    "h": 1,
+    "a": 2
+   }
+  },
+  {
+   "id": 575391,
+   "date": "2026-11-04T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 4,
+   "status": "FINISHED",
+   "home": {
+    "id": 4,
+    "name": "Dortmund",
+    "fullName": "Borussia Dortmund",
+    "crest": "https://crests.football-data.org/4.png",
+    "elo": 1835
+   },
+   "away": {
+    "id": 90,
+    "name": "Real Betis",
+    "fullName": "Real Betis Balompié",
+    "crest": "https://crests.football-data.org/90.png",
+    "elo": 1747
+   },
+   "score": {
+    "h": 2,
+    "a": 1
+   }
+  },
+  {
+   "id": 575392,
+   "date": "2026-11-04T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 4,
+   "status": "FINISHED",
+   "home": {
+    "id": 503,
+    "name": "Porto",
+    "fullName": "FC Porto",
+    "crest": "https://crests.football-data.org/503.png",
+    "elo": 1806
+   },
+   "away": {
+    "id": 113,
+    "name": "Napoli",
+    "fullName": "SSC Napoli",
+    "crest": "https://crests.football-data.org/113.png",
+    "elo": 1780
+   },
+   "score": {
+    "h": 4,
+    "a": 1
+   }
+  },
+  {
+   "id": 575393,
+   "date": "2026-11-04T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 4,
+   "status": "FINISHED",
+   "home": {
+    "id": 546,
+    "name": "RC Lens",
+    "fullName": "Racing Club de Lens",
+    "crest": "https://crests.football-data.org/546.png",
+    "elo": 1767
+   },
+   "away": {
+    "id": 7397,
+    "name": "Como 1907",
+    "fullName": "Como 1907",
+    "crest": "https://crests.football-data.org/7397.png",
+    "elo": 1760
+   },
+   "score": {
+    "h": 1,
+    "a": 9
+   }
+  },
+  {
+   "id": 575394,
+   "date": "2026-11-04T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 4,
+   "status": "FINISHED",
+   "home": {
+    "id": 5720,
+    "name": "Viking",
+    "fullName": "Viking FK",
+    "crest": "https://crests.football-data.org/5720.png",
+    "elo": 1632
+   },
+   "away": {
+    "id": 10233,
+    "name": "Sabah FK",
+    "fullName": "Sabah FK",
+    "crest": "https://crests.football-data.org/10233.png",
+    "elo": 1311
+   },
+   "score": {
+    "h": 4,
+    "a": 1
+   }
+  },
+  {
+   "id": 575395,
+   "date": "2026-11-24T17:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 5,
+   "status": "FINISHED",
+   "home": {
+    "id": 610,
+    "name": "Galatasaray",
+    "fullName": "Galatasaray SK",
+    "crest": "https://crests.football-data.org/610.png",
+    "elo": 1684
+   },
+   "away": {
+    "id": 58,
+    "name": "Aston Villa",
+    "fullName": "Aston Villa FC",
+    "crest": "https://crests.football-data.org/58.png",
+    "elo": 1921
+   },
+   "score": {
+    "h": 1,
+    "a": 0
+   }
+  },
+  {
+   "id": 575396,
+   "date": "2026-11-24T17:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 5,
+   "status": "FINISHED",
+   "home": {
+    "id": 5721,
+    "name": "Bodø/Glimt",
+    "fullName": "FK Bodø/Glimt",
+    "crest": "https://crests.football-data.org/5721.png",
+    "elo": 1167
+   },
+   "away": {
+    "id": 2016,
+    "name": "LASK",
+    "fullName": "LASK Linz",
+    "crest": "https://crests.football-data.org/2016.png",
+    "elo": 1453
+   },
+   "score": {
+    "h": 1,
+    "a": 0
+   }
+  },
+  {
+   "id": 575397,
+   "date": "2026-11-24T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 5,
+   "status": "FINISHED",
+   "home": {
+    "id": 86,
+    "name": "Real Madrid",
+    "fullName": "Real Madrid CF",
+    "crest": "https://crests.football-data.org/86.png",
+    "elo": 1923
+   },
+   "away": {
+    "id": 674,
+    "name": "PSV",
+    "fullName": "PSV",
+    "crest": "https://crests.football-data.org/674.png",
+    "elo": 1759
+   },
+   "score": {
+    "h": 5,
+    "a": 1
+   }
+  },
+  {
+   "id": 575398,
+   "date": "2026-11-24T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 5,
+   "status": "FINISHED",
+   "home": {
+    "id": 65,
+    "name": "Man City",
+    "fullName": "Manchester City FC",
+    "crest": "https://crests.football-data.org/65.png",
+    "elo": 1971
+   },
+   "away": {
+    "id": 113,
+    "name": "Napoli",
+    "fullName": "SSC Napoli",
+    "crest": "https://crests.football-data.org/113.png",
+    "elo": 1780
+   },
+   "score": {
+    "h": 2,
+    "a": 2
+   }
+  },
+  {
+   "id": 575399,
+   "date": "2026-11-24T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 5,
+   "status": "FINISHED",
+   "home": {
+    "id": 57,
+    "name": "Arsenal",
+    "fullName": "Arsenal FC",
+    "crest": "https://crests.football-data.org/57.png",
+    "elo": 2064
+   },
+   "away": {
+    "id": 4,
+    "name": "Dortmund",
+    "fullName": "Borussia Dortmund",
+    "crest": "https://crests.football-data.org/4.png",
+    "elo": 1835
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   }
+  },
+  {
+   "id": 575400,
+   "date": "2026-11-24T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 5,
+   "status": "FINISHED",
+   "home": {
+    "id": 675,
+    "name": "Feyenoord",
+    "fullName": "Feyenoord Rotterdam",
+    "crest": "https://crests.football-data.org/675.png",
+    "elo": 1603
+   },
+   "away": {
+    "id": 503,
+    "name": "Porto",
+    "fullName": "FC Porto",
+    "crest": "https://crests.football-data.org/503.png",
+    "elo": 1806
+   },
+   "score": {
+    "h": 0,
+    "a": 1
+   }
+  },
+  {
+   "id": 575401,
+   "date": "2026-11-24T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 5,
+   "status": "FINISHED",
+   "home": {
+    "id": 7509,
+    "name": "Sl. Bratislava",
+    "fullName": "ŠK Slovan Bratislava",
+    "crest": "https://crests.football-data.org/7509.png",
+    "elo": 1367
+   },
+   "away": {
+    "id": 90,
+    "name": "Real Betis",
+    "fullName": "Real Betis Balompié",
+    "crest": "https://crests.football-data.org/90.png",
+    "elo": 1747
+   },
+   "score": {
+    "h": 0,
+    "a": 2
+   }
+  },
+  {
+   "id": 575402,
+   "date": "2026-11-24T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 5,
+   "status": "FINISHED",
+   "home": {
+    "id": 721,
+    "name": "RB Leipzig",
+    "fullName": "RB Leipzig",
+    "crest": "https://crests.football-data.org/721.png",
+    "elo": 1762
+   },
+   "away": {
+    "id": 546,
+    "name": "RC Lens",
+    "fullName": "Racing Club de Lens",
+    "crest": "https://crests.football-data.org/546.png",
+    "elo": 1767
+   },
+   "score": {
+    "h": 3,
+    "a": 1
+   }
+  },
+  {
+   "id": 575403,
+   "date": "2026-11-24T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 5,
+   "status": "FINISHED",
+   "home": {
+    "id": 7397,
+    "name": "Como 1907",
+    "fullName": "Como 1907",
+    "crest": "https://crests.football-data.org/7397.png",
+    "elo": 1760
+   },
+   "away": {
+    "id": 1899,
+    "name": "PAE AEK",
+    "fullName": "PAE AEK",
+    "crest": "https://crests.football-data.org/1899.png",
+    "elo": 1641
+   },
+   "score": {
+    "h": 1,
+    "a": 0
+   }
+  },
+  {
+   "id": 575404,
+   "date": "2026-11-25T17:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 5,
+   "status": "FINISHED",
+   "home": {
+    "id": 10233,
+    "name": "Sabah FK",
+    "fullName": "Sabah FK",
+    "crest": "https://crests.football-data.org/10233.png",
+    "elo": 1311
+   },
+   "away": {
+    "id": 81,
+    "name": "Barça",
+    "fullName": "FC Barcelona",
+    "crest": "https://crests.football-data.org/81.png",
+    "elo": 1952
+   },
+   "score": {
+    "h": 1,
+    "a": 4
+   }
+  },
+  {
+   "id": 575405,
+   "date": "2026-11-25T17:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 5,
+   "status": "FINISHED",
+   "home": {
+    "id": 930,
+    "name": "Slavia Praha",
+    "fullName": "SK Slavia Praha",
+    "crest": "https://crests.football-data.org/930.png",
+    "elo": 1654
+   },
+   "away": {
+    "id": 94,
+    "name": "Villarreal",
+    "fullName": "Villarreal CF",
+    "crest": "https://crests.football-data.org/94.png",
+    "elo": 1759
+   },
+   "score": {
+    "h": 0,
+    "a": 1
+   }
+  },
+  {
+   "id": 575406,
+   "date": "2026-11-25T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 5,
+   "status": "FINISHED",
+   "home": {
+    "id": 108,
+    "name": "Inter",
+    "fullName": "FC Internazionale Milano",
+    "crest": "https://crests.football-data.org/108.png",
+    "elo": 1889
+   },
+   "away": {
+    "id": 10,
+    "name": "Stuttgart",
+    "fullName": "VfB Stuttgart",
+    "crest": "https://crests.football-data.org/10.png",
+    "elo": 1764
+   },
+   "score": {
+    "h": 2,
+    "a": 0
+   }
+  },
+  {
+   "id": 575407,
+   "date": "2026-11-25T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 5,
+   "status": "FINISHED",
+   "home": {
+    "id": 78,
+    "name": "Atleti",
+    "fullName": "Club Atlético de Madrid",
+    "crest": "https://crests.football-data.org/78.png",
+    "elo": 1828
+   },
+   "away": {
+    "id": 5720,
+    "name": "Viking",
+    "fullName": "Viking FK",
+    "crest": "https://crests.football-data.org/5720.png",
+    "elo": 1632
+   },
+   "score": {
+    "h": 2,
+    "a": 0
+   }
+  },
+  {
+   "id": 575408,
+   "date": "2026-11-25T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 5,
+   "status": "FINISHED",
+   "home": {
+    "id": 524,
+    "name": "PSG",
+    "fullName": "Paris Saint-Germain FC",
+    "crest": "https://crests.football-data.org/524.png",
+    "elo": 1968
+   },
+   "away": {
+    "id": 100,
+    "name": "Roma",
+    "fullName": "AS Roma",
+    "crest": "https://crests.football-data.org/100.png",
+    "elo": 1793
+   },
+   "score": {
+    "h": 2,
+    "a": 2
+   }
+  },
+  {
+   "id": 575409,
+   "date": "2026-11-25T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 5,
+   "status": "FINISHED",
+   "home": {
+    "id": 851,
+    "name": "Club Brugge",
+    "fullName": "Club Brugge KV",
+    "crest": "https://crests.football-data.org/851.png",
+    "elo": 1757
+   },
+   "away": {
+    "id": 64,
+    "name": "Liverpool",
+    "fullName": "Liverpool FC",
+    "crest": "https://crests.football-data.org/64.png",
+    "elo": 1911
+   },
+   "score": {
+    "h": 0,
+    "a": 3
+   }
+  },
+  {
+   "id": 575410,
+   "date": "2026-11-25T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 5,
+   "status": "FINISHED",
+   "home": {
+    "id": 521,
+    "name": "Lille",
+    "fullName": "Lille OSC",
+    "crest": "https://crests.football-data.org/521.png",
+    "elo": 1744
+   },
+   "away": {
+    "id": 5,
+    "name": "Bayern",
+    "fullName": "FC Bayern München",
+    "crest": "https://crests.football-data.org/5.png",
+    "elo": 2001
+   },
+   "score": {
+    "h": 2,
+    "a": 1
+   }
+  },
+  {
+   "id": 575411,
+   "date": "2026-11-25T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 5,
+   "status": "FINISHED",
+   "home": {
+    "id": 498,
+    "name": "Sporting CP",
+    "fullName": "Sporting Clube de Portugal",
+    "crest": "https://crests.football-data.org/498.png",
+    "elo": 1848
+   },
+   "away": {
+    "id": 66,
+    "name": "Man United",
+    "fullName": "Manchester United FC",
+    "crest": "https://crests.football-data.org/66.png",
+    "elo": 1915
+   },
+   "score": {
+    "h": 2,
+    "a": 2
+   }
+  },
+  {
+   "id": 575412,
+   "date": "2026-11-25T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 5,
+   "status": "FINISHED",
+   "home": {
+    "id": 1887,
+    "name": "Shaktar",
+    "fullName": "FK Shakhtar Donetsk",
+    "crest": "https://crests.football-data.org/1887.png",
+    "elo": 1242
+   },
+   "away": {
+    "id": 613,
+    "name": "Fenerbahçe",
+    "fullName": "Fenerbahçe SK",
+    "crest": "https://crests.football-data.org/613.png",
+    "elo": 1656
+   },
+   "score": {
+    "h": 0,
+    "a": 1
+   }
+  },
+  {
+   "id": 575413,
+   "date": "2026-12-08T17:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "status": "FINISHED",
+   "home": {
+    "id": 94,
+    "name": "Villarreal",
+    "fullName": "Villarreal CF",
+    "crest": "https://crests.football-data.org/94.png",
+    "elo": 1759
+   },
+   "away": {
+    "id": 10233,
+    "name": "Sabah FK",
+    "fullName": "Sabah FK",
+    "crest": "https://crests.football-data.org/10233.png",
+    "elo": 1311
+   },
+   "score": {
+    "h": 4,
+    "a": 2
+   }
+  },
+  {
+   "id": 575414,
+   "date": "2026-12-08T17:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "status": "FINISHED",
+   "home": {
+    "id": 5720,
+    "name": "Viking",
+    "fullName": "Viking FK",
+    "crest": "https://crests.football-data.org/5720.png",
+    "elo": 1632
+   },
+   "away": {
+    "id": 675,
+    "name": "Feyenoord",
+    "fullName": "Feyenoord Rotterdam",
+    "crest": "https://crests.football-data.org/675.png",
+    "elo": 1603
+   },
+   "score": {
+    "h": 3,
+    "a": 2
+   }
+  },
+  {
+   "id": 575415,
+   "date": "2026-12-08T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "status": "FINISHED",
+   "home": {
+    "id": 81,
+    "name": "Barça",
+    "fullName": "FC Barcelona",
+    "crest": "https://crests.football-data.org/81.png",
+    "elo": 1952
+   },
+   "away": {
+    "id": 65,
+    "name": "Man City",
+    "fullName": "Manchester City FC",
+    "crest": "https://crests.football-data.org/65.png",
+    "elo": 1971
+   },
+   "score": {
+    "h": 2,
+    "a": 1
+   }
+  },
+  {
+   "id": 575416,
+   "date": "2026-12-08T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "status": "FINISHED",
+   "home": {
+    "id": 58,
+    "name": "Aston Villa",
+    "fullName": "Aston Villa FC",
+    "crest": "https://crests.football-data.org/58.png",
+    "elo": 1921
+   },
+   "away": {
+    "id": 524,
+    "name": "PSG",
+    "fullName": "Paris Saint-Germain FC",
+    "crest": "https://crests.football-data.org/524.png",
+    "elo": 1968
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   }
+  },
+  {
+   "id": 575417,
+   "date": "2026-12-08T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "status": "FINISHED",
+   "home": {
+    "id": 5,
+    "name": "Bayern",
+    "fullName": "FC Bayern München",
+    "crest": "https://crests.football-data.org/5.png",
+    "elo": 2001
+   },
+   "away": {
+    "id": 930,
+    "name": "Slavia Praha",
+    "fullName": "SK Slavia Praha",
+    "crest": "https://crests.football-data.org/930.png",
+    "elo": 1654
+   },
+   "score": {
+    "h": 3,
+    "a": 5
+   }
+  },
+  {
+   "id": 575418,
+   "date": "2026-12-08T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "status": "FINISHED",
+   "home": {
+    "id": 113,
+    "name": "Napoli",
+    "fullName": "SSC Napoli",
+    "crest": "https://crests.football-data.org/113.png",
+    "elo": 1780
+   },
+   "away": {
+    "id": 851,
+    "name": "Club Brugge",
+    "fullName": "Club Brugge KV",
+    "crest": "https://crests.football-data.org/851.png",
+    "elo": 1757
+   },
+   "score": {
+    "h": 2,
+    "a": 1
+   }
+  },
+  {
+   "id": 575419,
+   "date": "2026-12-08T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "status": "FINISHED",
+   "home": {
+    "id": 100,
+    "name": "Roma",
+    "fullName": "AS Roma",
+    "crest": "https://crests.football-data.org/100.png",
+    "elo": 1793
+   },
+   "away": {
+    "id": 498,
+    "name": "Sporting CP",
+    "fullName": "Sporting Clube de Portugal",
+    "crest": "https://crests.football-data.org/498.png",
+    "elo": 1848
+   },
+   "score": {
+    "h": 0,
+    "a": 0
+   }
+  },
+  {
+   "id": 575420,
+   "date": "2026-12-08T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "status": "FINISHED",
+   "home": {
+    "id": 66,
+    "name": "Man United",
+    "fullName": "Manchester United FC",
+    "crest": "https://crests.football-data.org/66.png",
+    "elo": 1915
+   },
+   "away": {
+    "id": 721,
+    "name": "RB Leipzig",
+    "fullName": "RB Leipzig",
+    "crest": "https://crests.football-data.org/721.png",
+    "elo": 1762
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   }
+  },
+  {
+   "id": 575421,
+   "date": "2026-12-08T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "status": "FINISHED",
+   "home": {
+    "id": 1899,
+    "name": "PAE AEK",
+    "fullName": "PAE AEK",
+    "crest": "https://crests.football-data.org/1899.png",
+    "elo": 1641
+   },
+   "away": {
+    "id": 610,
+    "name": "Galatasaray",
+    "fullName": "Galatasaray SK",
+    "crest": "https://crests.football-data.org/610.png",
+    "elo": 1684
+   },
+   "score": {
+    "h": 3,
+    "a": 3
+   }
+  },
+  {
+   "id": 575422,
+   "date": "2026-12-09T17:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "status": "FINISHED",
+   "home": {
+    "id": 90,
+    "name": "Real Betis",
+    "fullName": "Real Betis Balompié",
+    "crest": "https://crests.football-data.org/90.png",
+    "elo": 1747
+   },
+   "away": {
+    "id": 7397,
+    "name": "Como 1907",
+    "fullName": "Como 1907",
+    "crest": "https://crests.football-data.org/7397.png",
+    "elo": 1760
+   },
+   "score": {
+    "h": 0,
+    "a": 0
+   }
+  },
+  {
+   "id": 575423,
+   "date": "2026-12-09T17:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "status": "FINISHED",
+   "home": {
+    "id": 7509,
+    "name": "Sl. Bratislava",
+    "fullName": "ŠK Slovan Bratislava",
+    "crest": "https://crests.football-data.org/7509.png",
+    "elo": 1367
+   },
+   "away": {
+    "id": 1887,
+    "name": "Shaktar",
+    "fullName": "FK Shakhtar Donetsk",
+    "crest": "https://crests.football-data.org/1887.png",
+    "elo": 1242
+   },
+   "score": {
+    "h": 0,
+    "a": 3
+   }
+  },
+  {
+   "id": 575280,
+   "date": "2026-12-09T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "status": "FINISHED",
+   "home": {
+    "id": 57,
+    "name": "Arsenal",
+    "fullName": "Arsenal FC",
+    "crest": "https://crests.football-data.org/57.png",
+    "elo": 2064
+   },
+   "away": {
+    "id": 86,
+    "name": "Real Madrid",
+    "fullName": "Real Madrid CF",
+    "crest": "https://crests.football-data.org/86.png",
+    "elo": 1923
+   },
+   "score": {
+    "h": 2,
+    "a": 4
+   }
+  },
+  {
+   "id": 575286,
+   "date": "2026-12-09T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "status": "FINISHED",
+   "home": {
+    "id": 4,
+    "name": "Dortmund",
+    "fullName": "Borussia Dortmund",
+    "crest": "https://crests.football-data.org/4.png",
+    "elo": 1835
+   },
+   "away": {
+    "id": 108,
+    "name": "Inter",
+    "fullName": "FC Internazionale Milano",
+    "crest": "https://crests.football-data.org/108.png",
+    "elo": 1889
+   },
+   "score": {
+    "h": 2,
+    "a": 1
+   }
+  },
+  {
+   "id": 575290,
+   "date": "2026-12-09T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "status": "FINISHED",
+   "home": {
+    "id": 674,
+    "name": "PSV",
+    "fullName": "PSV",
+    "crest": "https://crests.football-data.org/674.png",
+    "elo": 1759
+   },
+   "away": {
+    "id": 78,
+    "name": "Atleti",
+    "fullName": "Club Atlético de Madrid",
+    "crest": "https://crests.football-data.org/78.png",
+    "elo": 1828
+   },
+   "score": {
+    "h": 1,
+    "a": 1
+   }
+  },
+  {
+   "id": 575295,
+   "date": "2026-12-09T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "status": "FINISHED",
+   "home": {
+    "id": 64,
+    "name": "Liverpool",
+    "fullName": "Liverpool FC",
+    "crest": "https://crests.football-data.org/64.png",
+    "elo": 1911
+   },
+   "away": {
+    "id": 503,
+    "name": "Porto",
+    "fullName": "FC Porto",
+    "crest": "https://crests.football-data.org/503.png",
+    "elo": 1806
+   },
+   "score": {
+    "h": 1,
+    "a": 2
+   }
+  },
+  {
+   "id": 575315,
+   "date": "2026-12-09T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "status": "FINISHED",
+   "home": {
+    "id": 546,
+    "name": "RC Lens",
+    "fullName": "Racing Club de Lens",
+    "crest": "https://crests.football-data.org/546.png",
+    "elo": 1767
+   },
+   "away": {
+    "id": 5721,
+    "name": "Bodø/Glimt",
+    "fullName": "FK Bodø/Glimt",
+    "crest": "https://crests.football-data.org/5721.png",
+    "elo": 1167
+   },
+   "score": {
+    "h": 4,
+    "a": 0
+   }
+  },
+  {
+   "id": 575317,
+   "date": "2026-12-09T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "status": "FINISHED",
+   "home": {
+    "id": 2016,
+    "name": "LASK",
+    "fullName": "LASK Linz",
+    "crest": "https://crests.football-data.org/2016.png",
+    "elo": 1453
+   },
+   "away": {
+    "id": 613,
+    "name": "Fenerbahçe",
+    "fullName": "Fenerbahçe SK",
+    "crest": "https://crests.football-data.org/613.png",
+    "elo": 1656
+   },
+   "score": {
+    "h": 2,
+    "a": 2
+   }
+  },
+  {
+   "id": 575322,
+   "date": "2026-12-09T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 6,
+   "status": "FINISHED",
+   "home": {
+    "id": 10,
+    "name": "Stuttgart",
+    "fullName": "VfB Stuttgart",
+    "crest": "https://crests.football-data.org/10.png",
+    "elo": 1764
+   },
+   "away": {
+    "id": 521,
+    "name": "Lille",
+    "fullName": "Lille OSC",
+    "crest": "https://crests.football-data.org/521.png",
+    "elo": 1744
+   },
+   "score": {
+    "h": 0,
+    "a": 1
+   }
+  },
+  {
+   "id": 575292,
+   "date": "2027-01-19T17:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 7,
+   "status": "TIMED",
+   "home": {
+    "id": 5721,
+    "name": "Bodø/Glimt",
+    "fullName": "FK Bodø/Glimt",
+    "crest": "https://crests.football-data.org/5721.png",
+    "elo": 1167
+   },
+   "away": {
+    "id": 78,
+    "name": "Atleti",
+    "fullName": "Club Atlético de Madrid",
+    "crest": "https://crests.football-data.org/78.png",
+    "elo": 1828
+   },
+   "score": null
+  },
+  {
+   "id": 575318,
+   "date": "2027-01-19T17:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 7,
+   "status": "TIMED",
+   "home": {
+    "id": 610,
+    "name": "Galatasaray",
+    "fullName": "Galatasaray SK",
+    "crest": "https://crests.football-data.org/610.png",
+    "elo": 1684
+   },
+   "away": {
+    "id": 675,
+    "name": "Feyenoord",
+    "fullName": "Feyenoord Rotterdam",
+    "crest": "https://crests.football-data.org/675.png",
+    "elo": 1603
+   },
+   "score": null
+  },
+  {
+   "id": 575282,
+   "date": "2027-01-19T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 7,
+   "status": "TIMED",
+   "home": {
+    "id": 86,
+    "name": "Real Madrid",
+    "fullName": "Real Madrid CF",
+    "crest": "https://crests.football-data.org/86.png",
+    "elo": 1923
+   },
+   "away": {
+    "id": 2016,
+    "name": "LASK",
+    "fullName": "LASK Linz",
+    "crest": "https://crests.football-data.org/2016.png",
+    "elo": 1453
+   },
+   "score": null
+  },
+  {
+   "id": 575285,
+   "date": "2027-01-19T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 7,
+   "status": "TIMED",
+   "home": {
+    "id": 108,
+    "name": "Inter",
+    "fullName": "FC Internazionale Milano",
+    "crest": "https://crests.football-data.org/108.png",
+    "elo": 1889
+   },
+   "away": {
+    "id": 64,
+    "name": "Liverpool",
+    "fullName": "Liverpool FC",
+    "crest": "https://crests.football-data.org/64.png",
+    "elo": 1911
+   },
+   "score": null
+  },
+  {
+   "id": 575302,
+   "date": "2027-01-19T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 7,
+   "status": "TIMED",
+   "home": {
+    "id": 10,
+    "name": "Stuttgart",
+    "fullName": "VfB Stuttgart",
+    "crest": "https://crests.football-data.org/10.png",
+    "elo": 1764
+   },
+   "away": {
+    "id": 851,
+    "name": "Club Brugge",
+    "fullName": "Club Brugge KV",
+    "crest": "https://crests.football-data.org/851.png",
+    "elo": 1757
+   },
+   "score": null
+  },
+  {
+   "id": 575303,
+   "date": "2027-01-19T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 7,
+   "status": "TIMED",
+   "home": {
+    "id": 58,
+    "name": "Aston Villa",
+    "fullName": "Aston Villa FC",
+    "crest": "https://crests.football-data.org/58.png",
+    "elo": 1921
+   },
+   "away": {
+    "id": 4,
+    "name": "Dortmund",
+    "fullName": "Borussia Dortmund",
+    "crest": "https://crests.football-data.org/4.png",
+    "elo": 1835
+   },
+   "score": null
+  },
+  {
+   "id": 575307,
+   "date": "2027-01-19T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 7,
+   "status": "TIMED",
+   "home": {
+    "id": 1899,
+    "name": "PAE AEK",
+    "fullName": "PAE AEK",
+    "crest": "https://crests.football-data.org/1899.png",
+    "elo": 1641
+   },
+   "away": {
+    "id": 100,
+    "name": "Roma",
+    "fullName": "AS Roma",
+    "crest": "https://crests.football-data.org/100.png",
+    "elo": 1793
+   },
+   "score": null
+  },
+  {
+   "id": 575308,
+   "date": "2027-01-19T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 7,
+   "status": "TIMED",
+   "home": {
+    "id": 503,
+    "name": "Porto",
+    "fullName": "FC Porto",
+    "crest": "https://crests.football-data.org/503.png",
+    "elo": 1806
+   },
+   "away": {
+    "id": 930,
+    "name": "Slavia Praha",
+    "fullName": "SK Slavia Praha",
+    "crest": "https://crests.football-data.org/930.png",
+    "elo": 1654
+   },
+   "score": null
+  },
+  {
+   "id": 575321,
+   "date": "2027-01-19T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 7,
+   "status": "TIMED",
+   "home": {
+    "id": 521,
+    "name": "Lille",
+    "fullName": "Lille OSC",
+    "crest": "https://crests.football-data.org/521.png",
+    "elo": 1744
+   },
+   "away": {
+    "id": 7509,
+    "name": "Sl. Bratislava",
+    "fullName": "ŠK Slovan Bratislava",
+    "crest": "https://crests.football-data.org/7509.png",
+    "elo": 1367
+   },
+   "score": null
+  },
+  {
+   "id": 575314,
+   "date": "2027-01-20T17:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 7,
+   "status": "TIMED",
+   "home": {
+    "id": 613,
+    "name": "Fenerbahçe",
+    "fullName": "Fenerbahçe SK",
+    "crest": "https://crests.football-data.org/613.png",
+    "elo": 1656
+   },
+   "away": {
+    "id": 94,
+    "name": "Villarreal",
+    "fullName": "Villarreal CF",
+    "crest": "https://crests.football-data.org/94.png",
+    "elo": 1759
+   },
+   "score": null
+  },
+  {
+   "id": 575320,
+   "date": "2027-01-20T17:45:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 7,
+   "status": "TIMED",
+   "home": {
+    "id": 10233,
+    "name": "Sabah FK",
+    "fullName": "Sabah FK",
+    "crest": "https://crests.football-data.org/10233.png",
+    "elo": 1311
+   },
+   "away": {
+    "id": 113,
+    "name": "Napoli",
+    "fullName": "SSC Napoli",
+    "crest": "https://crests.football-data.org/113.png",
+    "elo": 1780
+   },
+   "score": null
+  },
+  {
+   "id": 575284,
+   "date": "2027-01-20T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 7,
+   "status": "TIMED",
+   "home": {
+    "id": 546,
+    "name": "RC Lens",
+    "fullName": "Racing Club de Lens",
+    "crest": "https://crests.football-data.org/546.png",
+    "elo": 1767
+   },
+   "away": {
+    "id": 65,
+    "name": "Man City",
+    "fullName": "Manchester City FC",
+    "crest": "https://crests.football-data.org/65.png",
+    "elo": 1971
+   },
+   "score": null
+  },
+  {
+   "id": 575288,
+   "date": "2027-01-20T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 7,
+   "status": "TIMED",
+   "home": {
+    "id": 498,
+    "name": "Sporting CP",
+    "fullName": "Sporting Clube de Portugal",
+    "crest": "https://crests.football-data.org/498.png",
+    "elo": 1848
+   },
+   "away": {
+    "id": 81,
+    "name": "Barça",
+    "fullName": "FC Barcelona",
+    "crest": "https://crests.football-data.org/81.png",
+    "elo": 1952
+   },
+   "score": null
+  },
+  {
+   "id": 575294,
+   "date": "2027-01-20T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 7,
+   "status": "TIMED",
+   "home": {
+    "id": 7397,
+    "name": "Como 1907",
+    "fullName": "Como 1907",
+    "crest": "https://crests.football-data.org/7397.png",
+    "elo": 1760
+   },
+   "away": {
+    "id": 524,
+    "name": "PSG",
+    "fullName": "Paris Saint-Germain FC",
+    "crest": "https://crests.football-data.org/524.png",
+    "elo": 1968
+   },
+   "score": null
+  },
+  {
+   "id": 575297,
+   "date": "2027-01-20T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 7,
+   "status": "TIMED",
+   "home": {
+    "id": 90,
+    "name": "Real Betis",
+    "fullName": "Real Betis Balompié",
+    "crest": "https://crests.football-data.org/90.png",
+    "elo": 1747
+   },
+   "away": {
+    "id": 57,
+    "name": "Arsenal",
+    "fullName": "Arsenal FC",
+    "crest": "https://crests.football-data.org/57.png",
+    "elo": 2064
+   },
+   "score": null
+  },
+  {
+   "id": 575300,
+   "date": "2027-01-20T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 7,
+   "status": "TIMED",
+   "home": {
+    "id": 66,
+    "name": "Man United",
+    "fullName": "Manchester United FC",
+    "crest": "https://crests.football-data.org/66.png",
+    "elo": 1915
+   },
+   "away": {
+    "id": 5,
+    "name": "Bayern",
+    "fullName": "FC Bayern München",
+    "crest": "https://crests.football-data.org/5.png",
+    "elo": 2001
+   },
+   "score": null
+  },
+  {
+   "id": 575312,
+   "date": "2027-01-20T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 7,
+   "status": "TIMED",
+   "home": {
+    "id": 5720,
+    "name": "Viking",
+    "fullName": "Viking FK",
+    "crest": "https://crests.football-data.org/5720.png",
+    "elo": 1632
+   },
+   "away": {
+    "id": 674,
+    "name": "PSV",
+    "fullName": "PSV",
+    "crest": "https://crests.football-data.org/674.png",
+    "elo": 1759
+   },
+   "score": null
+  },
+  {
+   "id": 575313,
+   "date": "2027-01-20T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 7,
+   "status": "TIMED",
+   "home": {
+    "id": 721,
+    "name": "RB Leipzig",
+    "fullName": "RB Leipzig",
+    "crest": "https://crests.football-data.org/721.png",
+    "elo": 1762
+   },
+   "away": {
+    "id": 1887,
+    "name": "Shaktar",
+    "fullName": "FK Shakhtar Donetsk",
+    "crest": "https://crests.football-data.org/1887.png",
+    "elo": 1242
+   },
+   "score": null
+  },
+  {
+   "id": 575281,
+   "date": "2027-01-27T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 8,
+   "status": "TIMED",
+   "home": {
+    "id": 1887,
+    "name": "Shaktar",
+    "fullName": "FK Shakhtar Donetsk",
+    "crest": "https://crests.football-data.org/1887.png",
+    "elo": 1242
+   },
+   "away": {
+    "id": 86,
+    "name": "Real Madrid",
+    "fullName": "Real Madrid CF",
+    "crest": "https://crests.football-data.org/86.png",
+    "elo": 1923
+   },
+   "score": null
+  },
+  {
+   "id": 575283,
+   "date": "2027-01-27T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 8,
+   "status": "TIMED",
+   "home": {
+    "id": 65,
+    "name": "Man City",
+    "fullName": "Manchester City FC",
+    "crest": "https://crests.football-data.org/65.png",
+    "elo": 1971
+   },
+   "away": {
+    "id": 498,
+    "name": "Sporting CP",
+    "fullName": "Sporting Clube de Portugal",
+    "crest": "https://crests.football-data.org/498.png",
+    "elo": 1848
+   },
+   "score": null
+  },
+  {
+   "id": 575287,
+   "date": "2027-01-27T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 8,
+   "status": "TIMED",
+   "home": {
+    "id": 7509,
+    "name": "Sl. Bratislava",
+    "fullName": "ŠK Slovan Bratislava",
+    "crest": "https://crests.football-data.org/7509.png",
+    "elo": 1367
+   },
+   "away": {
+    "id": 108,
+    "name": "Inter",
+    "fullName": "FC Internazionale Milano",
+    "crest": "https://crests.football-data.org/108.png",
+    "elo": 1889
+   },
+   "score": null
+  },
+  {
+   "id": 575289,
+   "date": "2027-01-27T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 8,
+   "status": "TIMED",
+   "home": {
+    "id": 81,
+    "name": "Barça",
+    "fullName": "FC Barcelona",
+    "crest": "https://crests.football-data.org/81.png",
+    "elo": 1952
+   },
+   "away": {
+    "id": 7397,
+    "name": "Como 1907",
+    "fullName": "Como 1907",
+    "crest": "https://crests.football-data.org/7397.png",
+    "elo": 1760
+   },
+   "score": null
+  },
+  {
+   "id": 575291,
+   "date": "2027-01-27T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 8,
+   "status": "TIMED",
+   "home": {
+    "id": 78,
+    "name": "Atleti",
+    "fullName": "Club Atlético de Madrid",
+    "crest": "https://crests.football-data.org/78.png",
+    "elo": 1828
+   },
+   "away": {
+    "id": 613,
+    "name": "Fenerbahçe",
+    "fullName": "Fenerbahçe SK",
+    "crest": "https://crests.football-data.org/613.png",
+    "elo": 1656
+   },
+   "score": null
+  },
+  {
+   "id": 575293,
+   "date": "2027-01-27T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 8,
+   "status": "TIMED",
+   "home": {
+    "id": 524,
+    "name": "PSG",
+    "fullName": "Paris Saint-Germain FC",
+    "crest": "https://crests.football-data.org/524.png",
+    "elo": 1968
+   },
+   "away": {
+    "id": 610,
+    "name": "Galatasaray",
+    "fullName": "Galatasaray SK",
+    "crest": "https://crests.football-data.org/610.png",
+    "elo": 1684
+   },
+   "score": null
+  },
+  {
+   "id": 575296,
+   "date": "2027-01-27T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 8,
+   "status": "TIMED",
+   "home": {
+    "id": 64,
+    "name": "Liverpool",
+    "fullName": "Liverpool FC",
+    "crest": "https://crests.football-data.org/64.png",
+    "elo": 1911
+   },
+   "away": {
+    "id": 546,
+    "name": "RC Lens",
+    "fullName": "Racing Club de Lens",
+    "crest": "https://crests.football-data.org/546.png",
+    "elo": 1767
+   },
+   "score": null
+  },
+  {
+   "id": 575298,
+   "date": "2027-01-27T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 8,
+   "status": "TIMED",
+   "home": {
+    "id": 57,
+    "name": "Arsenal",
+    "fullName": "Arsenal FC",
+    "crest": "https://crests.football-data.org/57.png",
+    "elo": 2064
+   },
+   "away": {
+    "id": 10233,
+    "name": "Sabah FK",
+    "fullName": "Sabah FK",
+    "crest": "https://crests.football-data.org/10233.png",
+    "elo": 1311
+   },
+   "score": null
+  },
+  {
+   "id": 575299,
+   "date": "2027-01-27T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 8,
+   "status": "TIMED",
+   "home": {
+    "id": 5,
+    "name": "Bayern",
+    "fullName": "FC Bayern München",
+    "crest": "https://crests.football-data.org/5.png",
+    "elo": 2001
+   },
+   "away": {
+    "id": 90,
+    "name": "Real Betis",
+    "fullName": "Real Betis Balompié",
+    "crest": "https://crests.football-data.org/90.png",
+    "elo": 1747
+   },
+   "score": null
+  },
+  {
+   "id": 575301,
+   "date": "2027-01-27T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 8,
+   "status": "TIMED",
+   "home": {
+    "id": 851,
+    "name": "Club Brugge",
+    "fullName": "Club Brugge KV",
+    "crest": "https://crests.football-data.org/851.png",
+    "elo": 1757
+   },
+   "away": {
+    "id": 5721,
+    "name": "Bodø/Glimt",
+    "fullName": "FK Bodø/Glimt",
+    "crest": "https://crests.football-data.org/5721.png",
+    "elo": 1167
+   },
+   "score": null
+  },
+  {
+   "id": 575304,
+   "date": "2027-01-27T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 8,
+   "status": "TIMED",
+   "home": {
+    "id": 4,
+    "name": "Dortmund",
+    "fullName": "Borussia Dortmund",
+    "crest": "https://crests.football-data.org/4.png",
+    "elo": 1835
+   },
+   "away": {
+    "id": 1899,
+    "name": "PAE AEK",
+    "fullName": "PAE AEK",
+    "crest": "https://crests.football-data.org/1899.png",
+    "elo": 1641
+   },
+   "score": null
+  },
+  {
+   "id": 575305,
+   "date": "2027-01-27T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 8,
+   "status": "TIMED",
+   "home": {
+    "id": 930,
+    "name": "Slavia Praha",
+    "fullName": "SK Slavia Praha",
+    "crest": "https://crests.football-data.org/930.png",
+    "elo": 1654
+   },
+   "away": {
+    "id": 58,
+    "name": "Aston Villa",
+    "fullName": "Aston Villa FC",
+    "crest": "https://crests.football-data.org/58.png",
+    "elo": 1921
+   },
+   "score": null
+  },
+  {
+   "id": 575306,
+   "date": "2027-01-27T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 8,
+   "status": "TIMED",
+   "home": {
+    "id": 100,
+    "name": "Roma",
+    "fullName": "AS Roma",
+    "crest": "https://crests.football-data.org/100.png",
+    "elo": 1793
+   },
+   "away": {
+    "id": 521,
+    "name": "Lille",
+    "fullName": "Lille OSC",
+    "crest": "https://crests.football-data.org/521.png",
+    "elo": 1744
+   },
+   "score": null
+  },
+  {
+   "id": 575309,
+   "date": "2027-01-27T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 8,
+   "status": "TIMED",
+   "home": {
+    "id": 2016,
+    "name": "LASK",
+    "fullName": "LASK Linz",
+    "crest": "https://crests.football-data.org/2016.png",
+    "elo": 1453
+   },
+   "away": {
+    "id": 503,
+    "name": "Porto",
+    "fullName": "FC Porto",
+    "crest": "https://crests.football-data.org/503.png",
+    "elo": 1806
+   },
+   "score": null
+  },
+  {
+   "id": 575310,
+   "date": "2027-01-27T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 8,
+   "status": "TIMED",
+   "home": {
+    "id": 94,
+    "name": "Villarreal",
+    "fullName": "Villarreal CF",
+    "crest": "https://crests.football-data.org/94.png",
+    "elo": 1759
+   },
+   "away": {
+    "id": 66,
+    "name": "Man United",
+    "fullName": "Manchester United FC",
+    "crest": "https://crests.football-data.org/66.png",
+    "elo": 1915
+   },
+   "score": null
+  },
+  {
+   "id": 575311,
+   "date": "2027-01-27T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 8,
+   "status": "TIMED",
+   "home": {
+    "id": 674,
+    "name": "PSV",
+    "fullName": "PSV",
+    "crest": "https://crests.football-data.org/674.png",
+    "elo": 1759
+   },
+   "away": {
+    "id": 10,
+    "name": "Stuttgart",
+    "fullName": "VfB Stuttgart",
+    "crest": "https://crests.football-data.org/10.png",
+    "elo": 1764
+   },
+   "score": null
+  },
+  {
+   "id": 575316,
+   "date": "2027-01-27T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 8,
+   "status": "TIMED",
+   "home": {
+    "id": 675,
+    "name": "Feyenoord",
+    "fullName": "Feyenoord Rotterdam",
+    "crest": "https://crests.football-data.org/675.png",
+    "elo": 1603
+   },
+   "away": {
+    "id": 721,
+    "name": "RB Leipzig",
+    "fullName": "RB Leipzig",
+    "crest": "https://crests.football-data.org/721.png",
+    "elo": 1762
+   },
+   "score": null
+  },
+  {
+   "id": 575319,
+   "date": "2027-01-27T20:00:00+00:00",
+   "stage": "LEAGUE_STAGE",
+   "matchday": 8,
+   "status": "TIMED",
+   "home": {
+    "id": 113,
+    "name": "Napoli",
+    "fullName": "SSC Napoli",
+    "crest": "https://crests.football-data.org/113.png",
+    "elo": 1780
+   },
+   "away": {
+    "id": 5720,
+    "name": "Viking",
+    "fullName": "Viking FK",
+    "crest": "https://crests.football-data.org/5720.png",
+    "elo": 1632
+   },
+   "score": null
+  }
+ ]
+}

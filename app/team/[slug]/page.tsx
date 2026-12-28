@@ -10,6 +10,7 @@ import { pct, shade } from "@/lib/ui";
 import { keyPlayers } from "@/lib/players";
 import { clubFixtures } from "@/lib/fixtures";
 import { clubScheduleDifficulty } from "@/lib/schedule";
+import { clubLiveStanding } from "@/lib/form";
 import { latestNews, timeAgo } from "@/lib/news";
 import { Crest } from "../../components/Crest";
 import { MatchCard } from "../../components/MatchCard";
@@ -63,6 +64,7 @@ export default async function TeamPage({ params }: { params: Promise<{ slug: str
   const hist = eloHistory(club.slug);
   const spark = sparkPath(hist);
   const schedDiff = clubScheduleDifficulty(club.slug, 5);
+  const liveRow = league ? clubLiveStanding(league.slug, club.club) : null;
   const ticks: { x: number; label: string }[] = [];
   if (hist.length > 1) {
     const step = (640 - 12) / (hist.length - 1);
@@ -99,6 +101,41 @@ export default async function TeamPage({ params }: { params: Promise<{ slug: str
           <b>Elo {club.elo}</b>
           <span style={{ color: "var(--muted)" }}> — team strength from ClubElo, the input the season simulation runs on</span>
         </p>
+        {liveRow && (
+          <div className="team-ledger-bar tnum" aria-label="Current season table standing and recent form">
+            <div className="team-ledger-cell">
+              <small>Live table</small>
+              <strong className="is-accent">#{liveRow.pos}</strong>
+            </div>
+            <div className="team-ledger-cell">
+              <small>Points ({liveRow.played} played)</small>
+              <strong>{liveRow.pts}</strong>
+            </div>
+            <div className="team-ledger-cell">
+              <small>W–D–L · GD</small>
+              <strong>
+                {liveRow.won}–{liveRow.draw}–{liveRow.lost}{" "}
+                <span style={{ fontSize: 16, color: "var(--muted)", fontWeight: 500 }}>
+                  ({liveRow.gd >= 0 ? `+${liveRow.gd}` : liveRow.gd})
+                </span>
+              </strong>
+            </div>
+            <div className="team-ledger-cell">
+              <small>Last {liveRow.form.length} matches</small>
+              <span className="form-pips" style={{ marginTop: 4 }}>
+                {liveRow.form.map((fm, idx) => (
+                  <span
+                    key={`${fm.date}-${idx}`}
+                    className={`form-pip ${fm.outcome === "W" ? "is-w" : fm.outcome === "L" ? "is-l" : "is-d"}`}
+                    title={`${fm.date}: ${fm.isHome ? "vs" : "@"} ${fm.opponent} (${fm.gf}–${fm.ga})`}
+                  >
+                    {fm.outcome}
+                  </span>
+                ))}
+              </span>
+            </div>
+          </div>
+        )}
         {schedDiff && schedDiff.fixtures.length > 0 && (
           <div className="panel" style={{ marginTop: 18 }}>
             <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "baseline", gap: 8 }}>
