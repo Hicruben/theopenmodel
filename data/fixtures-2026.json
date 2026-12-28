@@ -1981,15 +1981,26 @@
    "away": "Liverpool"
   },
   {
-   "id": 1557548,
-   "date": "2027-01-02T15:00:00+00:00",
+   "id": 1557552,
+   "date": "2027-01-01T20:00:00+00:00",
    "round": "Regular Season - 19",
-   "venue": "Vitality Stadium",
-   "city": "Bournemouth",
-   "homeId": 35,
-   "awayId": 66,
-   "home": "Bournemouth",
-   "away": "Aston Villa"
+   "venue": "Elland Road",
+   "city": "Leeds",
+   "homeId": 63,
+   "awayId": 45,
+   "home": "Leeds",
+   "away": "Everton"
+  },
+  {
+   "id": 1557550,
+   "date": "2027-01-02T12:30:00+00:00",
+   "round": "Regular Season - 19",
+   "venue": "Amex Stadium",
+   "city": "Brighton",
+   "homeId": 51,
+   "awayId": 33,
+   "home": "Brighton",
+   "away": "Manchester United"
   },
   {
    "id": 1557553,
@@ -2014,39 +2025,6 @@
    "away": "Ipswich"
   },
   {
-   "id": 1557551,
-   "date": "2027-01-02T15:00:00+00:00",
-   "round": "Regular Season - 19",
-   "venue": "Stamford Bridge",
-   "city": "London",
-   "homeId": 49,
-   "awayId": 34,
-   "home": "Chelsea",
-   "away": "Newcastle"
-  },
-  {
-   "id": 1557554,
-   "date": "2027-01-02T15:00:00+00:00",
-   "round": "Regular Season - 19",
-   "venue": "Etihad Stadium",
-   "city": "Manchester",
-   "homeId": 50,
-   "awayId": 47,
-   "home": "Manchester City",
-   "away": "Tottenham"
-  },
-  {
-   "id": 1557550,
-   "date": "2027-01-02T15:00:00+00:00",
-   "round": "Regular Season - 19",
-   "venue": "Amex Stadium",
-   "city": "Brighton",
-   "homeId": 51,
-   "awayId": 33,
-   "home": "Brighton",
-   "away": "Manchester United"
-  },
-  {
    "id": 1557549,
    "date": "2027-01-02T15:00:00+00:00",
    "round": "Regular Season - 19",
@@ -2056,17 +2034,6 @@
    "awayId": 52,
    "home": "Brentford",
    "away": "Crystal Palace"
-  },
-  {
-   "id": 1557552,
-   "date": "2027-01-02T15:00:00+00:00",
-   "round": "Regular Season - 19",
-   "venue": "Elland Road",
-   "city": "Leeds",
-   "homeId": 63,
-   "awayId": 45,
-   "home": "Leeds",
-   "away": "Everton"
   },
   {
    "id": 1557555,
@@ -2091,30 +2058,41 @@
    "away": "Hull City"
   },
   {
-   "id": 1557564,
-   "date": "2027-01-06T20:00:00+00:00",
-   "round": "Regular Season - 20",
-   "venue": "Old Trafford",
-   "city": "Manchester",
-   "homeId": 33,
+   "id": 1557548,
+   "date": "2027-01-02T17:30:00+00:00",
+   "round": "Regular Season - 19",
+   "venue": "Vitality Stadium",
+   "city": "Bournemouth",
+   "homeId": 35,
+   "awayId": 66,
+   "home": "Bournemouth",
+   "away": "Aston Villa"
+  },
+  {
+   "id": 1557551,
+   "date": "2027-01-03T14:00:00+00:00",
+   "round": "Regular Season - 19",
+   "venue": "Stamford Bridge",
+   "city": "London",
+   "homeId": 49,
    "awayId": 34,
-   "home": "Manchester United",
+   "home": "Chelsea",
    "away": "Newcastle"
   },
   {
-   "id": 1557561,
-   "date": "2027-01-06T20:00:00+00:00",
-   "round": "Regular Season - 20",
-   "venue": "Craven Cottage",
-   "city": "London",
-   "homeId": 36,
+   "id": 1557554,
+   "date": "2027-01-03T16:30:00+00:00",
+   "round": "Regular Season - 19",
+   "venue": "Etihad Stadium",
+   "city": "Manchester",
+   "homeId": 50,
    "awayId": 47,
-   "home": "Fulham",
+   "home": "Manchester City",
    "away": "Tottenham"
   },
   {
    "id": 1557557,
-   "date": "2027-01-06T20:00:00+00:00",
+   "date": "2027-01-05T19:30:00+00:00",
    "round": "Regular Season - 20",
    "venue": "Emirates Stadium",
    "city": "London",
@@ -2125,7 +2103,7 @@
   },
   {
    "id": 1557560,
-   "date": "2027-01-06T20:00:00+00:00",
+   "date": "2027-01-05T19:30:00+00:00",
    "round": "Regular Season - 20",
    "venue": "Hill Dickinson Stadium",
    "city": "Liverpool",
@@ -2136,7 +2114,7 @@
   },
   {
    "id": 1557558,
-   "date": "2027-01-06T20:00:00+00:00",
+   "date": "2027-01-05T19:30:00+00:00",
    "round": "Regular Season - 20",
    "venue": "Amex Stadium",
    "city": "Brighton",
@@ -2146,41 +2124,8 @@
    "away": "Bournemouth"
   },
   {
-   "id": 1557559,
-   "date": "2027-01-06T20:00:00+00:00",
-   "round": "Regular Season - 20",
-   "venue": "Selhurst Park",
-   "city": "London",
-   "homeId": 52,
-   "awayId": 49,
-   "home": "Crystal Palace",
-   "away": "Chelsea"
-  },
-  {
-   "id": 1557562,
-   "date": "2027-01-06T20:00:00+00:00",
-   "round": "Regular Season - 20",
-   "venue": "Portman Road",
-   "city": "Ipswich",
-   "homeId": 57,
-   "awayId": 1346,
-   "home": "Ipswich",
-   "away": "Coventry"
-  },
-  {
-   "id": 1557563,
-   "date": "2027-01-06T20:00:00+00:00",
-   "round": "Regular Season - 20",
-   "venue": "Elland Road",
-   "city": "Leeds",
-   "homeId": 63,
-   "awayId": 50,
-   "home": "Leeds",
-   "away": "Manchester City"
-  },
-  {
    "id": 1557565,
-   "date": "2027-01-06T20:00:00+00:00",
+   "date": "2027-01-05T19:30:00+00:00",
    "round": "Regular Season - 20",
    "venue": "City Ground",
    "city": "Nottingham",
@@ -2191,7 +2136,7 @@
   },
   {
    "id": 1557566,
-   "date": "2027-01-06T20:00:00+00:00",
+   "date": "2027-01-05T20:15:00+00:00",
    "round": "Regular Season - 20",
    "venue": "Stadium of Light",
    "city": "Sunderland",
@@ -2201,26 +2146,81 @@
    "away": "Liverpool"
   },
   {
+   "id": 1557561,
+   "date": "2027-01-06T19:30:00+00:00",
+   "round": "Regular Season - 20",
+   "venue": "Craven Cottage",
+   "city": "London",
+   "homeId": 36,
+   "awayId": 47,
+   "home": "Fulham",
+   "away": "Tottenham"
+  },
+  {
+   "id": 1557559,
+   "date": "2027-01-06T19:30:00+00:00",
+   "round": "Regular Season - 20",
+   "venue": "Selhurst Park",
+   "city": "London",
+   "homeId": 52,
+   "awayId": 49,
+   "home": "Crystal Palace",
+   "away": "Chelsea"
+  },
+  {
+   "id": 1557562,
+   "date": "2027-01-06T19:30:00+00:00",
+   "round": "Regular Season - 20",
+   "venue": "Portman Road",
+   "city": "Ipswich",
+   "homeId": 57,
+   "awayId": 1346,
+   "home": "Ipswich",
+   "away": "Coventry"
+  },
+  {
+   "id": 1557563,
+   "date": "2027-01-06T20:15:00+00:00",
+   "round": "Regular Season - 20",
+   "venue": "Elland Road",
+   "city": "Leeds",
+   "homeId": 63,
+   "awayId": 50,
+   "home": "Leeds",
+   "away": "Manchester City"
+  },
+  {
+   "id": 1557564,
+   "date": "2027-01-07T20:00:00+00:00",
+   "round": "Regular Season - 20",
+   "venue": "Old Trafford",
+   "city": "Manchester",
+   "homeId": 33,
+   "awayId": 34,
+   "home": "Manchester United",
+   "away": "Newcastle"
+  },
+  {
+   "id": 1557571,
+   "date": "2027-01-16T12:30:00+00:00",
+   "round": "Regular Season - 21",
+   "venue": "Coventry Building Society Arena",
+   "city": "Coventry",
+   "homeId": 1346,
+   "awayId": 45,
+   "home": "Coventry",
+   "away": "Everton"
+  },
+  {
    "id": 1557575,
    "date": "2027-01-16T15:00:00+00:00",
    "round": "Regular Season - 21",
-   "venue": "St James\u2019 Park",
+   "venue": "St James’ Park",
    "city": "Newcastle",
    "homeId": 34,
    "awayId": 36,
    "home": "Newcastle",
    "away": "Fulham"
-  },
-  {
-   "id": 1557568,
-   "date": "2027-01-16T15:00:00+00:00",
-   "round": "Regular Season - 21",
-   "venue": "Vitality Stadium",
-   "city": "Bournemouth",
-   "homeId": 35,
-   "awayId": 57,
-   "home": "Bournemouth",
-   "away": "Ipswich"
   },
   {
    "id": 1557573,
@@ -2232,17 +2232,6 @@
    "awayId": 52,
    "home": "Liverpool",
    "away": "Crystal Palace"
-  },
-  {
-   "id": 1557576,
-   "date": "2027-01-16T15:00:00+00:00",
-   "round": "Regular Season - 21",
-   "venue": "Tottenham Hotspur Stadium",
-   "city": "London",
-   "homeId": 47,
-   "awayId": 63,
-   "home": "Tottenham",
-   "away": "Leeds"
   },
   {
    "id": 1557570,
@@ -2267,17 +2256,6 @@
    "away": "Nottingham Forest"
   },
   {
-   "id": 1557569,
-   "date": "2027-01-16T15:00:00+00:00",
-   "round": "Regular Season - 21",
-   "venue": "Brentford Community Stadium",
-   "city": "London",
-   "homeId": 55,
-   "awayId": 51,
-   "home": "Brentford",
-   "away": "Brighton"
-  },
-  {
    "id": 1557572,
    "date": "2027-01-16T15:00:00+00:00",
    "round": "Regular Season - 21",
@@ -2290,7 +2268,7 @@
   },
   {
    "id": 1557567,
-   "date": "2027-01-16T15:00:00+00:00",
+   "date": "2027-01-16T17:30:00+00:00",
    "round": "Regular Season - 21",
    "venue": "Villa Park",
    "city": "Birmingham",
@@ -2300,26 +2278,37 @@
    "away": "Manchester United"
   },
   {
-   "id": 1557571,
-   "date": "2027-01-16T15:00:00+00:00",
+   "id": 1557568,
+   "date": "2027-01-17T14:00:00+00:00",
    "round": "Regular Season - 21",
-   "venue": "Coventry Building Society Arena",
-   "city": "Coventry",
-   "homeId": 1346,
-   "awayId": 45,
-   "home": "Coventry",
-   "away": "Everton"
+   "venue": "Vitality Stadium",
+   "city": "Bournemouth",
+   "homeId": 35,
+   "awayId": 57,
+   "home": "Bournemouth",
+   "away": "Ipswich"
   },
   {
-   "id": 1557584,
-   "date": "2027-01-23T15:00:00+00:00",
-   "round": "Regular Season - 22",
-   "venue": "Old Trafford",
-   "city": "Manchester",
-   "homeId": 33,
-   "awayId": 40,
-   "home": "Manchester United",
-   "away": "Liverpool"
+   "id": 1557576,
+   "date": "2027-01-17T16:30:00+00:00",
+   "round": "Regular Season - 21",
+   "venue": "Tottenham Hotspur Stadium",
+   "city": "London",
+   "homeId": 47,
+   "awayId": 63,
+   "home": "Tottenham",
+   "away": "Leeds"
+  },
+  {
+   "id": 1557569,
+   "date": "2027-01-18T20:00:00+00:00",
+   "round": "Regular Season - 21",
+   "venue": "Brentford Community Stadium",
+   "city": "London",
+   "homeId": 55,
+   "awayId": 51,
+   "home": "Brentford",
+   "away": "Brighton"
   },
   {
    "id": 1557581,
@@ -2333,50 +2322,6 @@
    "away": "Aston Villa"
   },
   {
-   "id": 1557577,
-   "date": "2027-01-23T15:00:00+00:00",
-   "round": "Regular Season - 22",
-   "venue": "Emirates Stadium",
-   "city": "London",
-   "homeId": 42,
-   "awayId": 34,
-   "home": "Arsenal",
-   "away": "Newcastle"
-  },
-  {
-   "id": 1557580,
-   "date": "2027-01-23T15:00:00+00:00",
-   "round": "Regular Season - 22",
-   "venue": "Hill Dickinson Stadium",
-   "city": "Liverpool",
-   "homeId": 45,
-   "awayId": 55,
-   "home": "Everton",
-   "away": "Brentford"
-  },
-  {
-   "id": 1557578,
-   "date": "2027-01-23T15:00:00+00:00",
-   "round": "Regular Season - 22",
-   "venue": "Amex Stadium",
-   "city": "Brighton",
-   "homeId": 51,
-   "awayId": 50,
-   "home": "Brighton",
-   "away": "Manchester City"
-  },
-  {
-   "id": 1557579,
-   "date": "2027-01-23T15:00:00+00:00",
-   "round": "Regular Season - 22",
-   "venue": "Selhurst Park",
-   "city": "London",
-   "homeId": 52,
-   "awayId": 47,
-   "home": "Crystal Palace",
-   "away": "Tottenham"
-  },
-  {
    "id": 1557582,
    "date": "2027-01-23T15:00:00+00:00",
    "round": "Regular Season - 22",
@@ -2388,19 +2333,52 @@
    "away": "Hull City"
   },
   {
-   "id": 1557583,
-   "date": "2027-01-23T15:00:00+00:00",
+   "id": 1557577,
+   "date": "2027-01-23T17:30:00+00:00",
    "round": "Regular Season - 22",
-   "venue": "Elland Road",
-   "city": "Leeds",
-   "homeId": 63,
-   "awayId": 49,
-   "home": "Leeds",
-   "away": "Chelsea"
+   "venue": "Emirates Stadium",
+   "city": "London",
+   "homeId": 42,
+   "awayId": 34,
+   "home": "Arsenal",
+   "away": "Newcastle"
+  },
+  {
+   "id": 1557578,
+   "date": "2027-01-23T20:00:00+00:00",
+   "round": "Regular Season - 22",
+   "venue": "Amex Stadium",
+   "city": "Brighton",
+   "homeId": 51,
+   "awayId": 50,
+   "home": "Brighton",
+   "away": "Manchester City"
+  },
+  {
+   "id": 1557580,
+   "date": "2027-01-24T14:00:00+00:00",
+   "round": "Regular Season - 22",
+   "venue": "Hill Dickinson Stadium",
+   "city": "Liverpool",
+   "homeId": 45,
+   "awayId": 55,
+   "home": "Everton",
+   "away": "Brentford"
+  },
+  {
+   "id": 1557579,
+   "date": "2027-01-24T14:00:00+00:00",
+   "round": "Regular Season - 22",
+   "venue": "Selhurst Park",
+   "city": "London",
+   "homeId": 52,
+   "awayId": 47,
+   "home": "Crystal Palace",
+   "away": "Tottenham"
   },
   {
    "id": 1557585,
-   "date": "2027-01-23T15:00:00+00:00",
+   "date": "2027-01-24T14:00:00+00:00",
    "round": "Regular Season - 22",
    "venue": "City Ground",
    "city": "Nottingham",
@@ -2411,7 +2389,7 @@
   },
   {
    "id": 1557586,
-   "date": "2027-01-23T15:00:00+00:00",
+   "date": "2027-01-24T14:00:00+00:00",
    "round": "Regular Season - 22",
    "venue": "Stadium of Light",
    "city": "Sunderland",
@@ -2421,30 +2399,30 @@
    "away": "Coventry"
   },
   {
-   "id": 1557595,
-   "date": "2027-01-30T15:00:00+00:00",
-   "round": "Regular Season - 23",
-   "venue": "St James\u2019 Park",
-   "city": "Newcastle",
-   "homeId": 34,
-   "awayId": 51,
-   "home": "Newcastle",
-   "away": "Brighton"
+   "id": 1557584,
+   "date": "2027-01-24T16:30:00+00:00",
+   "round": "Regular Season - 22",
+   "venue": "Old Trafford",
+   "city": "Manchester",
+   "homeId": 33,
+   "awayId": 40,
+   "home": "Manchester United",
+   "away": "Liverpool"
   },
   {
-   "id": 1557588,
-   "date": "2027-01-30T15:00:00+00:00",
-   "round": "Regular Season - 23",
-   "venue": "Vitality Stadium",
-   "city": "Bournemouth",
-   "homeId": 35,
-   "awayId": 36,
-   "home": "Bournemouth",
-   "away": "Fulham"
+   "id": 1557583,
+   "date": "2027-01-25T20:00:00+00:00",
+   "round": "Regular Season - 22",
+   "venue": "Elland Road",
+   "city": "Leeds",
+   "homeId": 63,
+   "awayId": 49,
+   "home": "Leeds",
+   "away": "Chelsea"
   },
   {
    "id": 1557593,
-   "date": "2027-01-30T15:00:00+00:00",
+   "date": "2027-01-30T12:30:00+00:00",
    "round": "Regular Season - 23",
    "venue": "Anfield",
    "city": "Liverpool",
@@ -2454,59 +2432,15 @@
    "away": "Everton"
   },
   {
-   "id": 1557596,
+   "id": 1557595,
    "date": "2027-01-30T15:00:00+00:00",
    "round": "Regular Season - 23",
-   "venue": "Tottenham Hotspur Stadium",
-   "city": "London",
-   "homeId": 47,
-   "awayId": 746,
-   "home": "Tottenham",
-   "away": "Sunderland"
-  },
-  {
-   "id": 1557590,
-   "date": "2027-01-30T15:00:00+00:00",
-   "round": "Regular Season - 23",
-   "venue": "Stamford Bridge",
-   "city": "London",
-   "homeId": 49,
-   "awayId": 65,
-   "home": "Chelsea",
-   "away": "Nottingham Forest"
-  },
-  {
-   "id": 1557594,
-   "date": "2027-01-30T15:00:00+00:00",
-   "round": "Regular Season - 23",
-   "venue": "Etihad Stadium",
-   "city": "Manchester",
-   "homeId": 50,
-   "awayId": 42,
-   "home": "Manchester City",
-   "away": "Arsenal"
-  },
-  {
-   "id": 1557589,
-   "date": "2027-01-30T15:00:00+00:00",
-   "round": "Regular Season - 23",
-   "venue": "Brentford Community Stadium",
-   "city": "London",
-   "homeId": 55,
-   "awayId": 33,
-   "home": "Brentford",
-   "away": "Manchester United"
-  },
-  {
-   "id": 1557592,
-   "date": "2027-01-30T15:00:00+00:00",
-   "round": "Regular Season - 23",
-   "venue": "MKM Stadium",
-   "city": "Hull",
-   "homeId": 64,
-   "awayId": 52,
-   "home": "Hull City",
-   "away": "Crystal Palace"
+   "venue": "St James’ Park",
+   "city": "Newcastle",
+   "homeId": 34,
+   "awayId": 51,
+   "home": "Newcastle",
+   "away": "Brighton"
   },
   {
    "id": 1557587,
@@ -2520,8 +2454,52 @@
    "away": "Ipswich"
   },
   {
+   "id": 1557590,
+   "date": "2027-01-30T17:30:00+00:00",
+   "round": "Regular Season - 23",
+   "venue": "Stamford Bridge",
+   "city": "London",
+   "homeId": 49,
+   "awayId": 65,
+   "home": "Chelsea",
+   "away": "Nottingham Forest"
+  },
+  {
+   "id": 1557588,
+   "date": "2027-01-31T14:00:00+00:00",
+   "round": "Regular Season - 23",
+   "venue": "Vitality Stadium",
+   "city": "Bournemouth",
+   "homeId": 35,
+   "awayId": 36,
+   "home": "Bournemouth",
+   "away": "Fulham"
+  },
+  {
+   "id": 1557596,
+   "date": "2027-01-31T14:00:00+00:00",
+   "round": "Regular Season - 23",
+   "venue": "Tottenham Hotspur Stadium",
+   "city": "London",
+   "homeId": 47,
+   "awayId": 746,
+   "home": "Tottenham",
+   "away": "Sunderland"
+  },
+  {
+   "id": 1557592,
+   "date": "2027-01-31T14:00:00+00:00",
+   "round": "Regular Season - 23",
+   "venue": "MKM Stadium",
+   "city": "Hull",
+   "homeId": 64,
+   "awayId": 52,
+   "home": "Hull City",
+   "away": "Crystal Palace"
+  },
+  {
    "id": 1557591,
-   "date": "2027-01-30T15:00:00+00:00",
+   "date": "2027-01-31T14:00:00+00:00",
    "round": "Regular Season - 23",
    "venue": "Coventry Building Society Arena",
    "city": "Coventry",
@@ -2531,48 +2509,48 @@
    "away": "Leeds"
   },
   {
-   "id": 1557604,
-   "date": "2027-02-06T15:00:00+00:00",
-   "round": "Regular Season - 24",
-   "venue": "Old Trafford",
+   "id": 1557594,
+   "date": "2027-01-31T16:30:00+00:00",
+   "round": "Regular Season - 23",
+   "venue": "Etihad Stadium",
    "city": "Manchester",
-   "homeId": 33,
-   "awayId": 49,
-   "home": "Manchester United",
-   "away": "Chelsea"
+   "homeId": 50,
+   "awayId": 42,
+   "home": "Manchester City",
+   "away": "Arsenal"
   },
   {
-   "id": 1557601,
-   "date": "2027-02-06T15:00:00+00:00",
-   "round": "Regular Season - 24",
-   "venue": "Craven Cottage",
+   "id": 1557589,
+   "date": "2027-02-01T20:00:00+00:00",
+   "round": "Regular Season - 23",
+   "venue": "Brentford Community Stadium",
    "city": "London",
-   "homeId": 36,
-   "awayId": 50,
-   "home": "Fulham",
-   "away": "Manchester City"
+   "homeId": 55,
+   "awayId": 33,
+   "home": "Brentford",
+   "away": "Manchester United"
   },
   {
-   "id": 1557597,
-   "date": "2027-02-06T15:00:00+00:00",
+   "id": 1557603,
+   "date": "2027-02-05T20:00:00+00:00",
    "round": "Regular Season - 24",
-   "venue": "Emirates Stadium",
-   "city": "London",
-   "homeId": 42,
-   "awayId": 40,
-   "home": "Arsenal",
-   "away": "Liverpool"
+   "venue": "Elland Road",
+   "city": "Leeds",
+   "homeId": 63,
+   "awayId": 35,
+   "home": "Leeds",
+   "away": "Bournemouth"
   },
   {
-   "id": 1557600,
-   "date": "2027-02-06T15:00:00+00:00",
+   "id": 1557602,
+   "date": "2027-02-06T12:30:00+00:00",
    "round": "Regular Season - 24",
-   "venue": "Hill Dickinson Stadium",
-   "city": "Liverpool",
-   "homeId": 45,
-   "awayId": 34,
-   "home": "Everton",
-   "away": "Newcastle"
+   "venue": "Portman Road",
+   "city": "Ipswich",
+   "homeId": 57,
+   "awayId": 47,
+   "home": "Ipswich",
+   "away": "Tottenham"
   },
   {
    "id": 1557598,
@@ -2597,28 +2575,6 @@
    "away": "Coventry"
   },
   {
-   "id": 1557602,
-   "date": "2027-02-06T15:00:00+00:00",
-   "round": "Regular Season - 24",
-   "venue": "Portman Road",
-   "city": "Ipswich",
-   "homeId": 57,
-   "awayId": 47,
-   "home": "Ipswich",
-   "away": "Tottenham"
-  },
-  {
-   "id": 1557603,
-   "date": "2027-02-06T15:00:00+00:00",
-   "round": "Regular Season - 24",
-   "venue": "Elland Road",
-   "city": "Leeds",
-   "homeId": 63,
-   "awayId": 35,
-   "home": "Leeds",
-   "away": "Bournemouth"
-  },
-  {
    "id": 1557605,
    "date": "2027-02-06T15:00:00+00:00",
    "round": "Regular Season - 24",
@@ -2641,63 +2597,52 @@
    "away": "Aston Villa"
   },
   {
-   "id": 1557614,
-   "date": "2027-02-10T20:00:00+00:00",
-   "round": "Regular Season - 25",
+   "id": 1557604,
+   "date": "2027-02-06T17:30:00+00:00",
+   "round": "Regular Season - 24",
    "venue": "Old Trafford",
    "city": "Manchester",
    "homeId": 33,
-   "awayId": 51,
-   "home": "Manchester United",
-   "away": "Brighton"
-  },
-  {
-   "id": 1557615,
-   "date": "2027-02-10T20:00:00+00:00",
-   "round": "Regular Season - 25",
-   "venue": "St James\u2019 Park",
-   "city": "Newcastle",
-   "homeId": 34,
    "awayId": 49,
-   "home": "Newcastle",
+   "home": "Manchester United",
    "away": "Chelsea"
   },
   {
-   "id": 1557611,
-   "date": "2027-02-10T20:00:00+00:00",
-   "round": "Regular Season - 25",
+   "id": 1557601,
+   "date": "2027-02-07T14:00:00+00:00",
+   "round": "Regular Season - 24",
    "venue": "Craven Cottage",
    "city": "London",
    "homeId": 36,
-   "awayId": 65,
-   "home": "Fulham",
-   "away": "Nottingham Forest"
-  },
-  {
-   "id": 1557610,
-   "date": "2027-02-10T20:00:00+00:00",
-   "round": "Regular Season - 25",
-   "venue": "Hill Dickinson Stadium",
-   "city": "Liverpool",
-   "homeId": 45,
-   "awayId": 63,
-   "home": "Everton",
-   "away": "Leeds"
-  },
-  {
-   "id": 1557616,
-   "date": "2027-02-10T20:00:00+00:00",
-   "round": "Regular Season - 25",
-   "venue": "Tottenham Hotspur Stadium",
-   "city": "London",
-   "homeId": 47,
    "awayId": 50,
-   "home": "Tottenham",
+   "home": "Fulham",
    "away": "Manchester City"
   },
   {
+   "id": 1557600,
+   "date": "2027-02-07T14:00:00+00:00",
+   "round": "Regular Season - 24",
+   "venue": "Hill Dickinson Stadium",
+   "city": "Liverpool",
+   "homeId": 45,
+   "awayId": 34,
+   "home": "Everton",
+   "away": "Newcastle"
+  },
+  {
+   "id": 1557597,
+   "date": "2027-02-07T16:30:00+00:00",
+   "round": "Regular Season - 24",
+   "venue": "Emirates Stadium",
+   "city": "London",
+   "homeId": 42,
+   "awayId": 40,
+   "home": "Arsenal",
+   "away": "Liverpool"
+  },
+  {
    "id": 1557609,
-   "date": "2027-02-10T20:00:00+00:00",
+   "date": "2027-02-09T19:30:00+00:00",
    "round": "Regular Season - 25",
    "venue": "Selhurst Park",
    "city": "London",
@@ -2707,19 +2652,8 @@
    "away": "Brentford"
   },
   {
-   "id": 1557613,
-   "date": "2027-02-10T20:00:00+00:00",
-   "round": "Regular Season - 25",
-   "venue": "Portman Road",
-   "city": "Ipswich",
-   "homeId": 57,
-   "awayId": 42,
-   "home": "Ipswich",
-   "away": "Arsenal"
-  },
-  {
    "id": 1557612,
-   "date": "2027-02-10T20:00:00+00:00",
+   "date": "2027-02-09T19:30:00+00:00",
    "round": "Regular Season - 25",
    "venue": "MKM Stadium",
    "city": "Hull",
@@ -2730,7 +2664,7 @@
   },
   {
    "id": 1557607,
-   "date": "2027-02-10T20:00:00+00:00",
+   "date": "2027-02-09T19:30:00+00:00",
    "round": "Regular Season - 25",
    "venue": "Villa Park",
    "city": "Birmingham",
@@ -2740,8 +2674,52 @@
    "away": "Bournemouth"
   },
   {
+   "id": 1557614,
+   "date": "2027-02-09T20:15:00+00:00",
+   "round": "Regular Season - 25",
+   "venue": "Old Trafford",
+   "city": "Manchester",
+   "homeId": 33,
+   "awayId": 51,
+   "home": "Manchester United",
+   "away": "Brighton"
+  },
+  {
+   "id": 1557615,
+   "date": "2027-02-10T19:30:00+00:00",
+   "round": "Regular Season - 25",
+   "venue": "St James’ Park",
+   "city": "Newcastle",
+   "homeId": 34,
+   "awayId": 49,
+   "home": "Newcastle",
+   "away": "Chelsea"
+  },
+  {
+   "id": 1557611,
+   "date": "2027-02-10T19:30:00+00:00",
+   "round": "Regular Season - 25",
+   "venue": "Craven Cottage",
+   "city": "London",
+   "homeId": 36,
+   "awayId": 65,
+   "home": "Fulham",
+   "away": "Nottingham Forest"
+  },
+  {
+   "id": 1557610,
+   "date": "2027-02-10T19:30:00+00:00",
+   "round": "Regular Season - 25",
+   "venue": "Hill Dickinson Stadium",
+   "city": "Liverpool",
+   "homeId": 45,
+   "awayId": 63,
+   "home": "Everton",
+   "away": "Leeds"
+  },
+  {
    "id": 1557608,
-   "date": "2027-02-10T20:00:00+00:00",
+   "date": "2027-02-10T19:30:00+00:00",
    "round": "Regular Season - 25",
    "venue": "Coventry Building Society Arena",
    "city": "Coventry",
@@ -2749,6 +2727,39 @@
    "awayId": 40,
    "home": "Coventry",
    "away": "Liverpool"
+  },
+  {
+   "id": 1557616,
+   "date": "2027-02-10T20:15:00+00:00",
+   "round": "Regular Season - 25",
+   "venue": "Tottenham Hotspur Stadium",
+   "city": "London",
+   "homeId": 47,
+   "awayId": 50,
+   "home": "Tottenham",
+   "away": "Manchester City"
+  },
+  {
+   "id": 1557613,
+   "date": "2027-02-11T20:00:00+00:00",
+   "round": "Regular Season - 25",
+   "venue": "Portman Road",
+   "city": "Ipswich",
+   "homeId": 57,
+   "awayId": 42,
+   "home": "Ipswich",
+   "away": "Arsenal"
+  },
+  {
+   "id": 1557617,
+   "date": "2027-02-20T12:30:00+00:00",
+   "round": "Regular Season - 26",
+   "venue": "Emirates Stadium",
+   "city": "London",
+   "homeId": 42,
+   "awayId": 36,
+   "home": "Arsenal",
+   "away": "Fulham"
   },
   {
    "id": 1557618,
@@ -2762,28 +2773,6 @@
    "away": "Crystal Palace"
   },
   {
-   "id": 1557623,
-   "date": "2027-02-20T15:00:00+00:00",
-   "round": "Regular Season - 26",
-   "venue": "Anfield",
-   "city": "Liverpool",
-   "homeId": 40,
-   "awayId": 64,
-   "home": "Liverpool",
-   "away": "Hull City"
-  },
-  {
-   "id": 1557617,
-   "date": "2027-02-20T15:00:00+00:00",
-   "round": "Regular Season - 26",
-   "venue": "Emirates Stadium",
-   "city": "London",
-   "homeId": 42,
-   "awayId": 36,
-   "home": "Arsenal",
-   "away": "Fulham"
-  },
-  {
    "id": 1557621,
    "date": "2027-02-20T15:00:00+00:00",
    "round": "Regular Season - 26",
@@ -2793,28 +2782,6 @@
    "awayId": 57,
    "home": "Chelsea",
    "away": "Ipswich"
-  },
-  {
-   "id": 1557624,
-   "date": "2027-02-20T15:00:00+00:00",
-   "round": "Regular Season - 26",
-   "venue": "Etihad Stadium",
-   "city": "Manchester",
-   "homeId": 50,
-   "awayId": 34,
-   "home": "Manchester City",
-   "away": "Newcastle"
-  },
-  {
-   "id": 1557620,
-   "date": "2027-02-20T15:00:00+00:00",
-   "round": "Regular Season - 26",
-   "venue": "Amex Stadium",
-   "city": "Brighton",
-   "homeId": 51,
-   "awayId": 47,
-   "home": "Brighton",
-   "away": "Tottenham"
   },
   {
    "id": 1557619,
@@ -2839,17 +2806,6 @@
    "away": "Aston Villa"
   },
   {
-   "id": 1557625,
-   "date": "2027-02-20T15:00:00+00:00",
-   "round": "Regular Season - 26",
-   "venue": "City Ground",
-   "city": "Nottingham",
-   "homeId": 65,
-   "awayId": 33,
-   "home": "Nottingham Forest",
-   "away": "Manchester United"
-  },
-  {
    "id": 1557626,
    "date": "2027-02-20T15:00:00+00:00",
    "round": "Regular Season - 26",
@@ -2861,30 +2817,52 @@
    "away": "Everton"
   },
   {
-   "id": 1557634,
-   "date": "2027-02-27T15:00:00+00:00",
-   "round": "Regular Season - 27",
-   "venue": "Old Trafford",
+   "id": 1557624,
+   "date": "2027-02-20T17:30:00+00:00",
+   "round": "Regular Season - 26",
+   "venue": "Etihad Stadium",
    "city": "Manchester",
-   "homeId": 33,
-   "awayId": 42,
-   "home": "Manchester United",
-   "away": "Arsenal"
+   "homeId": 50,
+   "awayId": 34,
+   "home": "Manchester City",
+   "away": "Newcastle"
   },
   {
-   "id": 1557635,
-   "date": "2027-02-27T15:00:00+00:00",
-   "round": "Regular Season - 27",
-   "venue": "St James\u2019 Park",
-   "city": "Newcastle",
-   "homeId": 34,
-   "awayId": 55,
-   "home": "Newcastle",
-   "away": "Brentford"
+   "id": 1557623,
+   "date": "2027-02-21T14:00:00+00:00",
+   "round": "Regular Season - 26",
+   "venue": "Anfield",
+   "city": "Liverpool",
+   "homeId": 40,
+   "awayId": 64,
+   "home": "Liverpool",
+   "away": "Hull City"
+  },
+  {
+   "id": 1557625,
+   "date": "2027-02-21T16:30:00+00:00",
+   "round": "Regular Season - 26",
+   "venue": "City Ground",
+   "city": "Nottingham",
+   "homeId": 65,
+   "awayId": 33,
+   "home": "Nottingham Forest",
+   "away": "Manchester United"
+  },
+  {
+   "id": 1557620,
+   "date": "2027-02-22T20:00:00+00:00",
+   "round": "Regular Season - 26",
+   "venue": "Amex Stadium",
+   "city": "Brighton",
+   "homeId": 51,
+   "awayId": 47,
+   "home": "Brighton",
+   "away": "Tottenham"
   },
   {
    "id": 1557631,
-   "date": "2027-02-27T15:00:00+00:00",
+   "date": "2027-02-26T20:00:00+00:00",
    "round": "Regular Season - 27",
    "venue": "Craven Cottage",
    "city": "London",
@@ -2892,6 +2870,28 @@
    "awayId": 63,
    "home": "Fulham",
    "away": "Leeds"
+  },
+  {
+   "id": 1557632,
+   "date": "2027-02-27T12:30:00+00:00",
+   "round": "Regular Season - 27",
+   "venue": "MKM Stadium",
+   "city": "Hull",
+   "homeId": 64,
+   "awayId": 50,
+   "home": "Hull City",
+   "away": "Manchester City"
+  },
+  {
+   "id": 1557635,
+   "date": "2027-02-27T15:00:00+00:00",
+   "round": "Regular Season - 27",
+   "venue": "St James’ Park",
+   "city": "Newcastle",
+   "homeId": 34,
+   "awayId": 55,
+   "home": "Newcastle",
+   "away": "Brentford"
   },
   {
    "id": 1557630,
@@ -2903,17 +2903,6 @@
    "awayId": 65,
    "home": "Everton",
    "away": "Nottingham Forest"
-  },
-  {
-   "id": 1557636,
-   "date": "2027-02-27T15:00:00+00:00",
-   "round": "Regular Season - 27",
-   "venue": "Tottenham Hotspur Stadium",
-   "city": "London",
-   "homeId": 47,
-   "awayId": 40,
-   "home": "Tottenham",
-   "away": "Liverpool"
   },
   {
    "id": 1557629,
@@ -2938,28 +2927,6 @@
    "away": "Brighton"
   },
   {
-   "id": 1557632,
-   "date": "2027-02-27T15:00:00+00:00",
-   "round": "Regular Season - 27",
-   "venue": "MKM Stadium",
-   "city": "Hull",
-   "homeId": 64,
-   "awayId": 50,
-   "home": "Hull City",
-   "away": "Manchester City"
-  },
-  {
-   "id": 1557627,
-   "date": "2027-02-27T15:00:00+00:00",
-   "round": "Regular Season - 27",
-   "venue": "Villa Park",
-   "city": "Birmingham",
-   "homeId": 66,
-   "awayId": 49,
-   "home": "Aston Villa",
-   "away": "Chelsea"
-  },
-  {
    "id": 1557628,
    "date": "2027-02-27T15:00:00+00:00",
    "round": "Regular Season - 27",
@@ -2969,6 +2936,39 @@
    "awayId": 35,
    "home": "Coventry",
    "away": "Bournemouth"
+  },
+  {
+   "id": 1557636,
+   "date": "2027-02-27T17:30:00+00:00",
+   "round": "Regular Season - 27",
+   "venue": "Tottenham Hotspur Stadium",
+   "city": "London",
+   "homeId": 47,
+   "awayId": 40,
+   "home": "Tottenham",
+   "away": "Liverpool"
+  },
+  {
+   "id": 1557627,
+   "date": "2027-02-28T14:00:00+00:00",
+   "round": "Regular Season - 27",
+   "venue": "Villa Park",
+   "city": "Birmingham",
+   "homeId": 66,
+   "awayId": 49,
+   "home": "Aston Villa",
+   "away": "Chelsea"
+  },
+  {
+   "id": 1557634,
+   "date": "2027-02-28T16:30:00+00:00",
+   "round": "Regular Season - 27",
+   "venue": "Old Trafford",
+   "city": "Manchester",
+   "homeId": 33,
+   "awayId": 42,
+   "home": "Manchester United",
+   "away": "Arsenal"
   },
   {
    "id": 1557638,
@@ -3194,7 +3194,7 @@
    "id": 1557665,
    "date": "2027-03-20T15:00:00+00:00",
    "round": "Regular Season - 30",
-   "venue": "St James\u2019 Park",
+   "venue": "St James’ Park",
    "city": "Newcastle",
    "homeId": 34,
    "awayId": 63,
@@ -3414,7 +3414,7 @@
    "id": 1557685,
    "date": "2027-04-17T14:00:00+00:00",
    "round": "Regular Season - 32",
-   "venue": "St James\u2019 Park",
+   "venue": "St James’ Park",
    "city": "Newcastle",
    "homeId": 34,
    "awayId": 47,
@@ -3535,7 +3535,7 @@
    "id": 1557694,
    "date": "2027-04-24T14:00:00+00:00",
    "round": "Regular Season - 33",
-   "venue": "St James\u2019 Park",
+   "venue": "St James’ Park",
    "city": "Newcastle",
    "homeId": 34,
    "awayId": 57,
@@ -3744,7 +3744,7 @@
    "id": 1557714,
    "date": "2027-05-08T14:00:00+00:00",
    "round": "Regular Season - 35",
-   "venue": "St James\u2019 Park",
+   "venue": "St James’ Park",
    "city": "Newcastle",
    "homeId": 34,
    "awayId": 1346,
@@ -3964,7 +3964,7 @@
    "id": 1557734,
    "date": "2027-05-23T14:00:00+00:00",
    "round": "Regular Season - 37",
-   "venue": "St James\u2019 Park",
+   "venue": "St James’ Park",
    "city": "Newcastle",
    "homeId": 34,
    "awayId": 52,
@@ -4197,7 +4197,7 @@
    "id": 1570341,
    "date": "2026-08-15T19:30:00+00:00",
    "round": "Regular Season - 1",
-   "venue": "Ram\u00f3n S\u00e1nchez Pizju\u00e1n",
+   "venue": "Ramón Sánchez Pizjuán",
    "city": "Seville",
    "homeId": 536,
    "awayId": 728,
@@ -4274,7 +4274,7 @@
    "id": 1570343,
    "date": "2026-08-22T15:00:00+00:00",
    "round": "Regular Season - 2",
-   "venue": "San Mam\u00e9s",
+   "venue": "San Mamés",
    "city": "Bilbao",
    "homeId": 531,
    "awayId": 536,
@@ -4318,7 +4318,7 @@
    "id": 1570348,
    "date": "2026-08-23T17:30:00+00:00",
    "round": "Regular Season - 2",
-   "venue": "Coliseum Alfonso P\u00e9rez",
+   "venue": "Coliseum Alfonso Pérez",
    "city": "Getafe",
    "homeId": 546,
    "awayId": 4665,
@@ -4329,7 +4329,7 @@
    "id": 1570346,
    "date": "2026-08-23T19:30:00+00:00",
    "round": "Regular Season - 2",
-   "venue": "Estadio Mart\u00ednez Valero",
+   "venue": "Estadio Martínez Valero",
    "city": "Elche",
    "homeId": 797,
    "awayId": 529,
@@ -4373,7 +4373,7 @@
    "id": 1570340,
    "date": "2026-08-26T19:00:00+00:00",
    "round": "Regular Season - 1",
-   "venue": "Bernab\u00e9u",
+   "venue": "Bernabéu",
    "city": "Madrid",
    "homeId": 541,
    "awayId": 548,
@@ -4384,7 +4384,7 @@
    "id": 1570336,
    "date": "2026-08-27T18:30:00+00:00",
    "round": "Regular Season - 1",
-   "venue": "Estadio Abanca Bala\u00eddos",
+   "venue": "Estadio Abanca Balaídos",
    "city": "Vigo",
    "homeId": 538,
    "awayId": 727,
@@ -4450,7 +4450,7 @@
    "id": 1570362,
    "date": "2026-08-29T19:30:00+00:00",
    "round": "Regular Season - 3",
-   "venue": "Ram\u00f3n S\u00e1nchez Pizju\u00e1n",
+   "venue": "Ramón Sánchez Pizjuán",
    "city": "Seville",
    "homeId": 536,
    "awayId": 530,
@@ -4461,7 +4461,7 @@
    "id": 1570360,
    "date": "2026-08-30T15:00:00+00:00",
    "round": "Regular Season - 3",
-   "venue": "Bernab\u00e9u",
+   "venue": "Bernabéu",
    "city": "Madrid",
    "homeId": 541,
    "awayId": 535,
@@ -4483,7 +4483,7 @@
    "id": 1570355,
    "date": "2026-08-30T19:30:00+00:00",
    "round": "Regular Season - 3",
-   "venue": "Estadio Abanca Bala\u00eddos",
+   "venue": "Estadio Abanca Balaídos",
    "city": "Vigo",
    "homeId": 538,
    "awayId": 531,
@@ -4538,7 +4538,7 @@
    "id": 1570364,
    "date": "2026-09-05T14:15:00+00:00",
    "round": "Regular Season - 4",
-   "venue": "San Mam\u00e9s",
+   "venue": "San Mamés",
    "city": "Bilbao",
    "homeId": 531,
    "awayId": 530,
@@ -4615,7 +4615,7 @@
    "id": 1570368,
    "date": "2026-09-07T17:00:00+00:00",
    "round": "Regular Season - 4",
-   "venue": "Coliseum Alfonso P\u00e9rez",
+   "venue": "Coliseum Alfonso Pérez",
    "city": "Getafe",
    "homeId": 546,
    "awayId": 538,
@@ -4626,7 +4626,7 @@
    "id": 1570366,
    "date": "2026-09-07T19:30:00+00:00",
    "round": "Regular Season - 4",
-   "venue": "Estadio Mart\u00ednez Valero",
+   "venue": "Estadio Martínez Valero",
    "city": "Elche",
    "homeId": 797,
    "awayId": 548,
@@ -5723,6 +5723,17 @@
    "away": "Atletico Madrid"
   },
   {
+   "id": 1570561,
+   "date": "2026-12-02T18:00:00+00:00",
+   "round": "Regular Season - 23",
+   "venue": "Anoeta",
+   "city": "San Sebastian",
+   "homeId": 548,
+   "awayId": 541,
+   "home": "Real Sociedad",
+   "away": "Real Madrid"
+  },
+  {
    "id": 1570476,
    "date": "2026-12-06T16:00:00+00:00",
    "round": "Regular Season - 15",
@@ -6053,96 +6064,8 @@
    "away": "Malaga"
   },
   {
-   "id": 1570512,
-   "date": "2027-01-03T16:00:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "Estadio de la Ceramica",
-   "city": "Villarreal",
-   "homeId": 533,
-   "awayId": 536,
-   "home": "Villarreal",
-   "away": "Sevilla"
-  },
-  {
-   "id": 1570507,
-   "date": "2027-01-03T16:00:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "Estadio La Rosaleda",
-   "city": null,
-   "homeId": 535,
-   "awayId": 797,
-   "home": "Malaga",
-   "away": "Elche"
-  },
-  {
-   "id": 1570504,
-   "date": "2027-01-03T16:00:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": null,
-   "city": "Vigo",
-   "homeId": 538,
-   "awayId": 544,
-   "home": "Celta Vigo",
-   "away": "Deportivo La Coruna"
-  },
-  {
-   "id": 1570506,
-   "date": "2027-01-03T16:00:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": null,
-   "city": "Valencia",
-   "homeId": 539,
-   "awayId": 532,
-   "home": "Levante",
-   "away": "Valencia"
-  },
-  {
-   "id": 1570505,
-   "date": "2027-01-03T16:00:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "RCDE Stadium",
-   "city": "Cornella de Llobregat",
-   "homeId": 540,
-   "awayId": 529,
-   "home": "Espanyol",
-   "away": "Barcelona"
-  },
-  {
-   "id": 1570510,
-   "date": "2027-01-03T16:00:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": null,
-   "city": "Madrid",
-   "homeId": 541,
-   "awayId": 546,
-   "home": "Real Madrid",
-   "away": "Getafe"
-  },
-  {
-   "id": 1570503,
-   "date": "2027-01-03T16:00:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "Estadio de La Cartuja",
-   "city": "Sevilla",
-   "homeId": 543,
-   "awayId": 542,
-   "home": "Real Betis",
-   "away": "Alaves"
-  },
-  {
-   "id": 1570511,
-   "date": "2027-01-03T16:00:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "Anoeta",
-   "city": "San Sebastian",
-   "homeId": 548,
-   "awayId": 727,
-   "home": "Real Sociedad",
-   "away": "Osasuna"
-  },
-  {
    "id": 1570509,
-   "date": "2027-01-03T16:00:00+00:00",
+   "date": "2027-01-02T13:00:00+00:00",
    "round": "Regular Season - 18",
    "venue": "Campo de Futbol de Vallecas",
    "city": "Madrid",
@@ -6152,8 +6075,74 @@
    "away": "Atletico Madrid"
   },
   {
+   "id": 1570506,
+   "date": "2027-01-02T15:15:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": null,
+   "city": "Valencia",
+   "homeId": 539,
+   "awayId": 532,
+   "home": "Levante",
+   "away": "Valencia"
+  },
+  {
+   "id": 1570511,
+   "date": "2027-01-02T17:30:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "Anoeta",
+   "city": "San Sebastian",
+   "homeId": 548,
+   "awayId": 727,
+   "home": "Real Sociedad",
+   "away": "Osasuna"
+  },
+  {
+   "id": 1570505,
+   "date": "2027-01-02T20:00:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "RCDE Stadium",
+   "city": "Cornella de Llobregat",
+   "homeId": 540,
+   "awayId": 529,
+   "home": "Espanyol",
+   "away": "Barcelona"
+  },
+  {
+   "id": 1570512,
+   "date": "2027-01-03T13:00:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "Estadio de la Ceramica",
+   "city": "Villarreal",
+   "homeId": 533,
+   "awayId": 536,
+   "home": "Villarreal",
+   "away": "Sevilla"
+  },
+  {
+   "id": 1570510,
+   "date": "2027-01-03T15:15:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": null,
+   "city": "Madrid",
+   "homeId": 541,
+   "awayId": 546,
+   "home": "Real Madrid",
+   "away": "Getafe"
+  },
+  {
+   "id": 1570507,
+   "date": "2027-01-03T17:30:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "Estadio La Rosaleda",
+   "city": null,
+   "homeId": 535,
+   "awayId": 797,
+   "home": "Malaga",
+   "away": "Elche"
+  },
+  {
    "id": 1570508,
-   "date": "2027-01-03T16:00:00+00:00",
+   "date": "2027-01-03T17:30:00+00:00",
    "round": "Regular Season - 18",
    "venue": "Estadio El Sardinero",
    "city": "Santander",
@@ -6163,8 +6152,41 @@
    "away": "Athletic Club"
   },
   {
+   "id": 1570504,
+   "date": "2027-01-03T20:00:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": null,
+   "city": "Vigo",
+   "homeId": 538,
+   "awayId": 544,
+   "home": "Celta Vigo",
+   "away": "Deportivo La Coruna"
+  },
+  {
+   "id": 1570503,
+   "date": "2027-01-04T20:00:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "Estadio de La Cartuja",
+   "city": "Sevilla",
+   "homeId": 543,
+   "awayId": 542,
+   "home": "Real Betis",
+   "away": "Alaves"
+  },
+  {
+   "id": 1570517,
+   "date": "2027-01-08T20:00:00+00:00",
+   "round": "Regular Season - 19",
+   "venue": null,
+   "city": "Elche",
+   "homeId": 797,
+   "awayId": 546,
+   "home": "Elche",
+   "away": "Getafe"
+  },
+  {
    "id": 1570515,
-   "date": "2027-01-10T16:00:00+00:00",
+   "date": "2027-01-09T13:00:00+00:00",
    "round": "Regular Season - 19",
    "venue": "Metropolitano Stadium",
    "city": "Madrid",
@@ -6174,52 +6196,19 @@
    "away": "Racing Santander"
   },
   {
-   "id": 1570514,
-   "date": "2027-01-10T16:00:00+00:00",
+   "id": 1570516,
+   "date": "2027-01-09T15:15:00+00:00",
    "round": "Regular Season - 19",
-   "venue": null,
-   "city": "Bilbao",
-   "homeId": 531,
-   "awayId": 533,
-   "home": "Athletic Club",
-   "away": "Villarreal"
-  },
-  {
-   "id": 1570522,
-   "date": "2027-01-10T16:00:00+00:00",
-   "round": "Regular Season - 19",
-   "venue": "Estadio de Mestalla",
-   "city": "Valencia",
-   "homeId": 532,
-   "awayId": 535,
-   "home": "Valencia",
-   "away": "Malaga"
-  },
-  {
-   "id": 1570521,
-   "date": "2027-01-10T16:00:00+00:00",
-   "round": "Regular Season - 19",
-   "venue": null,
-   "city": "Sevilla",
-   "homeId": 536,
-   "awayId": 538,
-   "home": "Sevilla",
-   "away": "Celta Vigo"
-  },
-  {
-   "id": 1570518,
-   "date": "2027-01-10T16:00:00+00:00",
-   "round": "Regular Season - 19",
-   "venue": "RCDE Stadium",
-   "city": "Cornella de Llobregat",
-   "homeId": 540,
-   "awayId": 543,
-   "home": "Espanyol",
-   "away": "Real Betis"
+   "venue": "Estadio Municipal de Riazor",
+   "city": null,
+   "homeId": 544,
+   "awayId": 728,
+   "home": "Deportivo La Coruna",
+   "away": "Rayo Vallecano"
   },
   {
    "id": 1570520,
-   "date": "2027-01-10T16:00:00+00:00",
+   "date": "2027-01-09T20:00:00+00:00",
    "round": "Regular Season - 19",
    "venue": null,
    "city": "Madrid",
@@ -6230,7 +6219,7 @@
   },
   {
    "id": 1570513,
-   "date": "2027-01-10T16:00:00+00:00",
+   "date": "2027-01-10T13:00:00+00:00",
    "round": "Regular Season - 19",
    "venue": "Estadio Mendizorrotza",
    "city": "Vitoria-Gasteiz",
@@ -6240,19 +6229,41 @@
    "away": "Real Sociedad"
   },
   {
-   "id": 1570516,
-   "date": "2027-01-10T16:00:00+00:00",
+   "id": 1570522,
+   "date": "2027-01-10T15:15:00+00:00",
    "round": "Regular Season - 19",
-   "venue": "Estadio Municipal de Riazor",
-   "city": null,
-   "homeId": 544,
-   "awayId": 728,
-   "home": "Deportivo La Coruna",
-   "away": "Rayo Vallecano"
+   "venue": "Estadio de Mestalla",
+   "city": "Valencia",
+   "homeId": 532,
+   "awayId": 535,
+   "home": "Valencia",
+   "away": "Malaga"
+  },
+  {
+   "id": 1570518,
+   "date": "2027-01-10T15:15:00+00:00",
+   "round": "Regular Season - 19",
+   "venue": "RCDE Stadium",
+   "city": "Cornella de Llobregat",
+   "homeId": 540,
+   "awayId": 543,
+   "home": "Espanyol",
+   "away": "Real Betis"
+  },
+  {
+   "id": 1570514,
+   "date": "2027-01-10T17:30:00+00:00",
+   "round": "Regular Season - 19",
+   "venue": null,
+   "city": "Bilbao",
+   "homeId": 531,
+   "awayId": 533,
+   "home": "Athletic Club",
+   "away": "Villarreal"
   },
   {
    "id": 1570519,
-   "date": "2027-01-10T16:00:00+00:00",
+   "date": "2027-01-10T20:00:00+00:00",
    "round": "Regular Season - 19",
    "venue": "Estadio El Sadar",
    "city": "Pamplona",
@@ -6262,15 +6273,15 @@
    "away": "Barcelona"
   },
   {
-   "id": 1570517,
-   "date": "2027-01-10T16:00:00+00:00",
+   "id": 1570521,
+   "date": "2027-01-11T20:00:00+00:00",
    "round": "Regular Season - 19",
    "venue": null,
-   "city": "Elche",
-   "homeId": 797,
-   "awayId": 546,
-   "home": "Elche",
-   "away": "Getafe"
+   "city": "Sevilla",
+   "homeId": 536,
+   "awayId": 538,
+   "home": "Sevilla",
+   "away": "Celta Vigo"
   },
   {
    "id": 1570524,
@@ -6689,17 +6700,6 @@
    "awayId": 533,
    "home": "Getafe",
    "away": "Villarreal"
-  },
-  {
-   "id": 1570561,
-   "date": "2027-02-07T16:00:00+00:00",
-   "round": "Regular Season - 23",
-   "venue": "Anoeta",
-   "city": "San Sebastian",
-   "homeId": 548,
-   "awayId": 541,
-   "home": "Real Sociedad",
-   "away": "Real Madrid"
   },
   {
    "id": 1570558,
@@ -10126,7 +10126,7 @@
   },
   {
    "id": 1550249,
-   "date": "2027-01-03T17:30:00+00:00",
+   "date": "2027-01-02T11:30:00+00:00",
    "round": "Regular Season - 17",
    "venue": "Unipol Domus",
    "city": "Cagliari",
@@ -10136,41 +10136,8 @@
    "away": "Genoa"
   },
   {
-   "id": 1550256,
-   "date": "2027-01-03T17:30:00+00:00",
-   "round": "Regular Season - 17",
-   "venue": "Bluenergy Stadium - Stadio Friuli",
-   "city": "Udine",
-   "homeId": 494,
-   "awayId": 499,
-   "home": "Udinese",
-   "away": "Atalanta"
-  },
-  {
-   "id": 1550247,
-   "date": "2027-01-03T17:30:00+00:00",
-   "round": "Regular Season - 17",
-   "venue": "Stadio Olimpico",
-   "city": "Rome",
-   "homeId": 497,
-   "awayId": 512,
-   "home": "AS Roma",
-   "away": "Frosinone"
-  },
-  {
-   "id": 1550248,
-   "date": "2027-01-03T17:30:00+00:00",
-   "round": "Regular Season - 17",
-   "venue": null,
-   "city": "Bologna",
-   "homeId": 500,
-   "awayId": 496,
-   "home": "Bologna",
-   "away": "Juventus"
-  },
-  {
    "id": 1550251,
-   "date": "2027-01-03T17:30:00+00:00",
+   "date": "2027-01-02T14:00:00+00:00",
    "round": "Regular Season - 17",
    "venue": "Stadio Artemio Franchi",
    "city": "Florence",
@@ -10181,7 +10148,7 @@
   },
   {
    "id": 1550255,
-   "date": "2027-01-03T17:30:00+00:00",
+   "date": "2027-01-02T14:00:00+00:00",
    "round": "Regular Season - 17",
    "venue": "Stadio Olimpico di Torino",
    "city": "Turin",
@@ -10191,41 +10158,19 @@
    "away": "Venezia"
   },
   {
-   "id": 1550252,
-   "date": "2027-01-03T17:30:00+00:00",
+   "id": 1550247,
+   "date": "2027-01-02T17:00:00+00:00",
    "round": "Regular Season - 17",
-   "venue": null,
-   "city": "Milan",
-   "homeId": 505,
-   "awayId": 488,
-   "home": "Inter",
-   "away": "Sassuolo"
-  },
-  {
-   "id": 1550254,
-   "date": "2027-01-03T17:30:00+00:00",
-   "round": "Regular Season - 17",
-   "venue": "Stadio Ennio Tardini",
-   "city": "Parma",
-   "homeId": 523,
-   "awayId": 492,
-   "home": "Parma",
-   "away": "Napoli"
-  },
-  {
-   "id": 1550250,
-   "date": "2027-01-03T17:30:00+00:00",
-   "round": "Regular Season - 17",
-   "venue": "Stadio Giuseppe Sinigaglia",
-   "city": "Como",
-   "homeId": 895,
-   "awayId": 867,
-   "home": "Como",
-   "away": "Lecce"
+   "venue": "Stadio Olimpico",
+   "city": "Rome",
+   "homeId": 497,
+   "awayId": 512,
+   "home": "AS Roma",
+   "away": "Frosinone"
   },
   {
    "id": 1550253,
-   "date": "2027-01-03T17:30:00+00:00",
+   "date": "2027-01-02T19:45:00+00:00",
    "round": "Regular Season - 17",
    "venue": null,
    "city": "Monza",
@@ -10235,8 +10180,140 @@
    "away": "AC Milan"
   },
   {
+   "id": 1550252,
+   "date": "2027-01-03T11:30:00+00:00",
+   "round": "Regular Season - 17",
+   "venue": null,
+   "city": "Milan",
+   "homeId": 505,
+   "awayId": 488,
+   "home": "Inter",
+   "away": "Sassuolo"
+  },
+  {
+   "id": 1550256,
+   "date": "2027-01-03T14:00:00+00:00",
+   "round": "Regular Season - 17",
+   "venue": "Bluenergy Stadium - Stadio Friuli",
+   "city": "Udine",
+   "homeId": 494,
+   "awayId": 499,
+   "home": "Udinese",
+   "away": "Atalanta"
+  },
+  {
+   "id": 1550250,
+   "date": "2027-01-03T14:00:00+00:00",
+   "round": "Regular Season - 17",
+   "venue": "Stadio Giuseppe Sinigaglia",
+   "city": "Como",
+   "homeId": 895,
+   "awayId": 867,
+   "home": "Como",
+   "away": "Lecce"
+  },
+  {
+   "id": 1550254,
+   "date": "2027-01-03T17:00:00+00:00",
+   "round": "Regular Season - 17",
+   "venue": "Stadio Ennio Tardini",
+   "city": "Parma",
+   "homeId": 523,
+   "awayId": 492,
+   "home": "Parma",
+   "away": "Napoli"
+  },
+  {
+   "id": 1550248,
+   "date": "2027-01-03T19:45:00+00:00",
+   "round": "Regular Season - 17",
+   "venue": null,
+   "city": "Bologna",
+   "homeId": 500,
+   "awayId": 496,
+   "home": "Bologna",
+   "away": "Juventus"
+  },
+  {
+   "id": 1550260,
+   "date": "2027-01-05T17:30:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "Stadio Luigi Ferraris",
+   "city": "Genoa",
+   "homeId": 495,
+   "awayId": 1579,
+   "home": "Genoa",
+   "away": "Monza"
+  },
+  {
+   "id": 1550266,
+   "date": "2027-01-05T17:30:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "Stadio Pierluigi Penzo",
+   "city": "Venice",
+   "homeId": 517,
+   "awayId": 497,
+   "home": "Venezia",
+   "away": "AS Roma"
+  },
+  {
+   "id": 1550257,
+   "date": "2027-01-05T19:45:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": null,
+   "city": "Milan",
+   "homeId": 489,
+   "awayId": 502,
+   "home": "AC Milan",
+   "away": "Fiorentina"
+  },
+  {
+   "id": 1550261,
+   "date": "2027-01-06T11:30:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "Allianz Stadium",
+   "city": "Turin",
+   "homeId": 496,
+   "awayId": 503,
+   "home": "Juventus",
+   "away": "Torino"
+  },
+  {
+   "id": 1550259,
+   "date": "2027-01-06T14:00:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "Stadio Benito Stirpe",
+   "city": "Frosinone",
+   "homeId": 512,
+   "awayId": 500,
+   "home": "Frosinone",
+   "away": "Bologna"
+  },
+  {
+   "id": 1550263,
+   "date": "2027-01-06T14:00:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "Stadio Via del Mare",
+   "city": "Lecce",
+   "homeId": 867,
+   "awayId": 523,
+   "home": "Lecce",
+   "away": "Parma"
+  },
+  {
+   "id": 1550258,
+   "date": "2027-01-06T17:00:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "New Balance Arena",
+   "city": "Bergamo",
+   "homeId": 499,
+   "awayId": 895,
+   "home": "Atalanta",
+   "away": "Como"
+  },
+  {
    "id": 1550262,
-   "date": "2027-01-06T17:30:00+00:00",
+   "date": "2027-01-06T19:45:00+00:00",
    "round": "Regular Season - 18",
    "venue": "Stadio Olimpico",
    "city": "Rome",
@@ -10247,7 +10324,7 @@
   },
   {
    "id": 1550265,
-   "date": "2027-01-06T17:30:00+00:00",
+   "date": "2027-01-07T17:30:00+00:00",
    "round": "Regular Season - 18",
    "venue": null,
    "city": "Reggio Emilia",
@@ -10257,19 +10334,8 @@
    "away": "Udinese"
   },
   {
-   "id": 1550257,
-   "date": "2027-01-06T17:30:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": null,
-   "city": "Milan",
-   "homeId": 489,
-   "awayId": 502,
-   "home": "AC Milan",
-   "away": "Fiorentina"
-  },
-  {
    "id": 1550264,
-   "date": "2027-01-06T17:30:00+00:00",
+   "date": "2027-01-07T19:45:00+00:00",
    "round": "Regular Season - 18",
    "venue": "Stadio Diego Armando Maradona",
    "city": "Naples",
@@ -10279,96 +10345,19 @@
    "away": "Cagliari"
   },
   {
-   "id": 1550260,
-   "date": "2027-01-06T17:30:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "Stadio Luigi Ferraris",
-   "city": "Genoa",
-   "homeId": 495,
-   "awayId": 1579,
-   "home": "Genoa",
-   "away": "Monza"
-  },
-  {
-   "id": 1550261,
-   "date": "2027-01-06T17:30:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "Allianz Stadium",
-   "city": "Turin",
-   "homeId": 496,
-   "awayId": 503,
-   "home": "Juventus",
-   "away": "Torino"
-  },
-  {
-   "id": 1550258,
-   "date": "2027-01-06T17:30:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "New Balance Arena",
-   "city": "Bergamo",
-   "homeId": 499,
-   "awayId": 895,
-   "home": "Atalanta",
-   "away": "Como"
-  },
-  {
-   "id": 1550259,
-   "date": "2027-01-06T17:30:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "Stadio Benito Stirpe",
-   "city": "Frosinone",
-   "homeId": 512,
-   "awayId": 500,
-   "home": "Frosinone",
-   "away": "Bologna"
-  },
-  {
-   "id": 1550266,
-   "date": "2027-01-06T17:30:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "Stadio Pierluigi Penzo",
-   "city": "Venice",
-   "homeId": 517,
-   "awayId": 497,
-   "home": "Venezia",
-   "away": "AS Roma"
-  },
-  {
-   "id": 1550263,
-   "date": "2027-01-06T17:30:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "Stadio Via del Mare",
-   "city": "Lecce",
-   "homeId": 867,
-   "awayId": 523,
-   "home": "Lecce",
-   "away": "Parma"
-  },
-  {
-   "id": 1550269,
-   "date": "2027-01-10T17:30:00+00:00",
+   "id": 1550273,
+   "date": "2027-01-09T14:00:00+00:00",
    "round": "Regular Season - 19",
-   "venue": "Unipol Domus",
-   "city": "Cagliari",
-   "homeId": 490,
-   "awayId": 488,
-   "home": "Cagliari",
-   "away": "Sassuolo"
-  },
-  {
-   "id": 1550276,
-   "date": "2027-01-10T17:30:00+00:00",
-   "round": "Regular Season - 19",
-   "venue": "Bluenergy Stadium - Stadio Friuli",
-   "city": "Udine",
-   "homeId": 494,
-   "awayId": 492,
-   "home": "Udinese",
-   "away": "Napoli"
+   "venue": null,
+   "city": "Monza",
+   "homeId": 1579,
+   "awayId": 512,
+   "home": "Monza",
+   "away": "Frosinone"
   },
   {
    "id": 1550267,
-   "date": "2027-01-10T17:30:00+00:00",
+   "date": "2027-01-09T17:00:00+00:00",
    "round": "Regular Season - 19",
    "venue": "Stadio Olimpico",
    "city": "Rome",
@@ -10379,7 +10368,7 @@
   },
   {
    "id": 1550268,
-   "date": "2027-01-10T17:30:00+00:00",
+   "date": "2027-01-09T19:45:00+00:00",
    "round": "Regular Season - 19",
    "venue": null,
    "city": "Bologna",
@@ -10389,8 +10378,19 @@
    "away": "Genoa"
   },
   {
+   "id": 1550270,
+   "date": "2027-01-10T11:30:00+00:00",
+   "round": "Regular Season - 19",
+   "venue": "Stadio Giuseppe Sinigaglia",
+   "city": "Como",
+   "homeId": 895,
+   "awayId": 487,
+   "home": "Como",
+   "away": "Lazio"
+  },
+  {
    "id": 1550271,
-   "date": "2027-01-10T17:30:00+00:00",
+   "date": "2027-01-10T14:00:00+00:00",
    "round": "Regular Season - 19",
    "venue": "Stadio Artemio Franchi",
    "city": "Florence",
@@ -10400,8 +10400,19 @@
    "away": "Lecce"
   },
   {
+   "id": 1550274,
+   "date": "2027-01-10T14:00:00+00:00",
+   "round": "Regular Season - 19",
+   "venue": "Stadio Ennio Tardini",
+   "city": "Parma",
+   "homeId": 523,
+   "awayId": 517,
+   "home": "Parma",
+   "away": "Venezia"
+  },
+  {
    "id": 1550275,
-   "date": "2027-01-10T17:30:00+00:00",
+   "date": "2027-01-10T17:00:00+00:00",
    "round": "Regular Season - 19",
    "venue": "Stadio Olimpico di Torino",
    "city": "Turin",
@@ -10412,7 +10423,7 @@
   },
   {
    "id": 1550272,
-   "date": "2027-01-10T17:30:00+00:00",
+   "date": "2027-01-10T19:45:00+00:00",
    "round": "Regular Season - 19",
    "venue": null,
    "city": "Milan",
@@ -10422,41 +10433,63 @@
    "away": "Juventus"
   },
   {
-   "id": 1550274,
-   "date": "2027-01-10T17:30:00+00:00",
+   "id": 1550269,
+   "date": "2027-01-11T17:30:00+00:00",
    "round": "Regular Season - 19",
+   "venue": "Unipol Domus",
+   "city": "Cagliari",
+   "homeId": 490,
+   "awayId": 488,
+   "home": "Cagliari",
+   "away": "Sassuolo"
+  },
+  {
+   "id": 1550276,
+   "date": "2027-01-11T19:45:00+00:00",
+   "round": "Regular Season - 19",
+   "venue": "Bluenergy Stadium - Stadio Friuli",
+   "city": "Udine",
+   "homeId": 494,
+   "awayId": 492,
+   "home": "Udinese",
+   "away": "Napoli"
+  },
+  {
+   "id": 1550284,
+   "date": "2027-01-15T17:30:00+00:00",
+   "round": "Regular Season - 20",
    "venue": "Stadio Ennio Tardini",
    "city": "Parma",
    "homeId": 523,
-   "awayId": 517,
+   "awayId": 505,
    "home": "Parma",
-   "away": "Venezia"
+   "away": "Inter"
   },
   {
-   "id": 1550270,
-   "date": "2027-01-10T17:30:00+00:00",
-   "round": "Regular Season - 19",
-   "venue": "Stadio Giuseppe Sinigaglia",
-   "city": "Como",
-   "homeId": 895,
-   "awayId": 487,
-   "home": "Como",
-   "away": "Lazio"
+   "id": 1550278,
+   "date": "2027-01-15T19:45:00+00:00",
+   "round": "Regular Season - 20",
+   "venue": "New Balance Arena",
+   "city": "Bergamo",
+   "homeId": 499,
+   "awayId": 497,
+   "home": "Atalanta",
+   "away": "AS Roma"
   },
   {
-   "id": 1550273,
-   "date": "2027-01-10T17:30:00+00:00",
-   "round": "Regular Season - 19",
-   "venue": null,
-   "city": "Monza",
-   "homeId": 1579,
-   "awayId": 512,
-   "home": "Monza",
-   "away": "Frosinone"
+   "id": 1550279,
+   "date": "2027-01-16T14:00:00+00:00",
+   "round": "Regular Season - 20",
+   "venue": "Unipol Domus",
+   "city": "Cagliari",
+   "homeId": 490,
+   "awayId": 895,
+   "home": "Cagliari",
+   "away": "Como"
   },
   {
    "id": 1550281,
-   "date": "2027-01-17T17:30:00+00:00",
+   "date": "2027-01-16T17:00:00+00:00",
    "round": "Regular Season - 20",
    "venue": "Stadio Olimpico",
    "city": "Rome",
@@ -10466,8 +10499,30 @@
    "away": "Bologna"
   },
   {
+   "id": 1550283,
+   "date": "2027-01-16T19:45:00+00:00",
+   "round": "Regular Season - 20",
+   "venue": "Stadio Diego Armando Maradona",
+   "city": "Naples",
+   "homeId": 492,
+   "awayId": 502,
+   "home": "Napoli",
+   "away": "Fiorentina"
+  },
+  {
+   "id": 1550282,
+   "date": "2027-01-17T11:30:00+00:00",
+   "round": "Regular Season - 20",
+   "venue": "Stadio Via del Mare",
+   "city": "Lecce",
+   "homeId": 867,
+   "awayId": 494,
+   "home": "Lecce",
+   "away": "Udinese"
+  },
+  {
    "id": 1550285,
-   "date": "2027-01-17T17:30:00+00:00",
+   "date": "2027-01-17T14:00:00+00:00",
    "round": "Regular Season - 20",
    "venue": null,
    "city": "Reggio Emilia",
@@ -10478,7 +10533,7 @@
   },
   {
    "id": 1550277,
-   "date": "2027-01-17T17:30:00+00:00",
+   "date": "2027-01-17T17:00:00+00:00",
    "round": "Regular Season - 20",
    "venue": null,
    "city": "Milan",
@@ -10488,30 +10543,8 @@
    "away": "Torino"
   },
   {
-   "id": 1550279,
-   "date": "2027-01-17T17:30:00+00:00",
-   "round": "Regular Season - 20",
-   "venue": "Unipol Domus",
-   "city": "Cagliari",
-   "homeId": 490,
-   "awayId": 895,
-   "home": "Cagliari",
-   "away": "Como"
-  },
-  {
-   "id": 1550283,
-   "date": "2027-01-17T17:30:00+00:00",
-   "round": "Regular Season - 20",
-   "venue": "Stadio Diego Armando Maradona",
-   "city": "Naples",
-   "homeId": 492,
-   "awayId": 502,
-   "home": "Napoli",
-   "away": "Fiorentina"
-  },
-  {
    "id": 1550280,
-   "date": "2027-01-17T17:30:00+00:00",
+   "date": "2027-01-17T19:45:00+00:00",
    "round": "Regular Season - 20",
    "venue": "Allianz Stadium",
    "city": "Turin",
@@ -10521,19 +10554,8 @@
    "away": "Genoa"
   },
   {
-   "id": 1550278,
-   "date": "2027-01-17T17:30:00+00:00",
-   "round": "Regular Season - 20",
-   "venue": "New Balance Arena",
-   "city": "Bergamo",
-   "homeId": 499,
-   "awayId": 497,
-   "home": "Atalanta",
-   "away": "AS Roma"
-  },
-  {
    "id": 1550286,
-   "date": "2027-01-17T17:30:00+00:00",
+   "date": "2027-01-18T19:45:00+00:00",
    "round": "Regular Season - 20",
    "venue": "Stadio Pierluigi Penzo",
    "city": "Venice",
@@ -10543,63 +10565,8 @@
    "away": "Frosinone"
   },
   {
-   "id": 1550284,
-   "date": "2027-01-17T17:30:00+00:00",
-   "round": "Regular Season - 20",
-   "venue": "Stadio Ennio Tardini",
-   "city": "Parma",
-   "homeId": 523,
-   "awayId": 505,
-   "home": "Parma",
-   "away": "Inter"
-  },
-  {
-   "id": 1550282,
-   "date": "2027-01-17T17:30:00+00:00",
-   "round": "Regular Season - 20",
-   "venue": "Stadio Via del Mare",
-   "city": "Lecce",
-   "homeId": 867,
-   "awayId": 494,
-   "home": "Lecce",
-   "away": "Udinese"
-  },
-  {
-   "id": 1550292,
-   "date": "2027-01-24T17:30:00+00:00",
-   "round": "Regular Season - 21",
-   "venue": "Stadio Luigi Ferraris",
-   "city": "Genoa",
-   "homeId": 495,
-   "awayId": 523,
-   "home": "Genoa",
-   "away": "Parma"
-  },
-  {
-   "id": 1550294,
-   "date": "2027-01-24T17:30:00+00:00",
-   "round": "Regular Season - 21",
-   "venue": "Allianz Stadium",
-   "city": "Turin",
-   "homeId": 496,
-   "awayId": 490,
-   "home": "Juventus",
-   "away": "Cagliari"
-  },
-  {
-   "id": 1550287,
-   "date": "2027-01-24T17:30:00+00:00",
-   "round": "Regular Season - 21",
-   "venue": "Stadio Olimpico",
-   "city": "Rome",
-   "homeId": 497,
-   "awayId": 494,
-   "home": "AS Roma",
-   "away": "Udinese"
-  },
-  {
    "id": 1550288,
-   "date": "2027-01-24T17:30:00+00:00",
+   "date": "2027-01-22T19:45:00+00:00",
    "round": "Regular Season - 21",
    "venue": null,
    "city": "Bologna",
@@ -10610,7 +10577,7 @@
   },
   {
    "id": 1550290,
-   "date": "2027-01-24T17:30:00+00:00",
+   "date": "2027-01-23T14:00:00+00:00",
    "round": "Regular Season - 21",
    "venue": "Stadio Artemio Franchi",
    "city": "Florence",
@@ -10620,30 +10587,8 @@
    "away": "Sassuolo"
   },
   {
-   "id": 1550293,
-   "date": "2027-01-24T17:30:00+00:00",
-   "round": "Regular Season - 21",
-   "venue": null,
-   "city": "Milan",
-   "homeId": 505,
-   "awayId": 517,
-   "home": "Inter",
-   "away": "Venezia"
-  },
-  {
-   "id": 1550291,
-   "date": "2027-01-24T17:30:00+00:00",
-   "round": "Regular Season - 21",
-   "venue": "Stadio Benito Stirpe",
-   "city": "Frosinone",
-   "homeId": 512,
-   "awayId": 489,
-   "home": "Frosinone",
-   "away": "AC Milan"
-  },
-  {
    "id": 1550295,
-   "date": "2027-01-24T17:30:00+00:00",
+   "date": "2027-01-23T14:00:00+00:00",
    "round": "Regular Season - 21",
    "venue": "Stadio Via del Mare",
    "city": "Lecce",
@@ -10653,8 +10598,41 @@
    "away": "Torino"
   },
   {
+   "id": 1550293,
+   "date": "2027-01-23T17:00:00+00:00",
+   "round": "Regular Season - 21",
+   "venue": null,
+   "city": "Milan",
+   "homeId": 505,
+   "awayId": 517,
+   "home": "Inter",
+   "away": "Venezia"
+  },
+  {
+   "id": 1550287,
+   "date": "2027-01-23T19:45:00+00:00",
+   "round": "Regular Season - 21",
+   "venue": "Stadio Olimpico",
+   "city": "Rome",
+   "homeId": 497,
+   "awayId": 494,
+   "home": "AS Roma",
+   "away": "Udinese"
+  },
+  {
+   "id": 1550292,
+   "date": "2027-01-24T11:30:00+00:00",
+   "round": "Regular Season - 21",
+   "venue": "Stadio Luigi Ferraris",
+   "city": "Genoa",
+   "homeId": 495,
+   "awayId": 523,
+   "home": "Genoa",
+   "away": "Parma"
+  },
+  {
    "id": 1550289,
-   "date": "2027-01-24T17:30:00+00:00",
+   "date": "2027-01-24T14:00:00+00:00",
    "round": "Regular Season - 21",
    "venue": "Stadio Giuseppe Sinigaglia",
    "city": "Como",
@@ -10664,8 +10642,30 @@
    "away": "Napoli"
   },
   {
+   "id": 1550291,
+   "date": "2027-01-24T17:00:00+00:00",
+   "round": "Regular Season - 21",
+   "venue": "Stadio Benito Stirpe",
+   "city": "Frosinone",
+   "homeId": 512,
+   "awayId": 489,
+   "home": "Frosinone",
+   "away": "AC Milan"
+  },
+  {
+   "id": 1550294,
+   "date": "2027-01-24T19:45:00+00:00",
+   "round": "Regular Season - 21",
+   "venue": "Allianz Stadium",
+   "city": "Turin",
+   "homeId": 496,
+   "awayId": 490,
+   "home": "Juventus",
+   "away": "Cagliari"
+  },
+  {
    "id": 1550296,
-   "date": "2027-01-24T17:30:00+00:00",
+   "date": "2027-01-25T19:45:00+00:00",
    "round": "Regular Season - 21",
    "venue": null,
    "city": "Monza",
@@ -12554,7 +12554,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 172,
-   "home": "Bayern M\u00fcnchen",
+   "home": "Bayern München",
    "away": "VfB Stuttgart"
   },
   {
@@ -12577,7 +12577,7 @@
    "homeId": 173,
    "awayId": 163,
    "home": "RB Leipzig",
-   "away": "Borussia M\u00f6nchengladbach"
+   "away": "Borussia Mönchengladbach"
   },
   {
    "id": 1575148,
@@ -12598,7 +12598,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 167,
-   "home": "1. FC K\u00f6ln",
+   "home": "1. FC Köln",
    "away": "1899 Hoffenheim"
   },
   {
@@ -12654,7 +12654,7 @@
    "homeId": 172,
    "awayId": 192,
    "home": "VfB Stuttgart",
-   "away": "1. FC K\u00f6ln"
+   "away": "1. FC Köln"
   },
   {
    "id": 1575155,
@@ -12675,7 +12675,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 1660,
-   "home": "Borussia M\u00f6nchengladbach",
+   "home": "Borussia Mönchengladbach",
    "away": "SV Elversberg"
   },
   {
@@ -12720,7 +12720,7 @@
    "homeId": 174,
    "awayId": 157,
    "home": "FC Schalke 04",
-   "away": "Bayern M\u00fcnchen"
+   "away": "Bayern München"
   },
   {
    "id": 1575154,
@@ -12764,7 +12764,7 @@
    "homeId": 160,
    "awayId": 163,
    "home": "SC Freiburg",
-   "away": "Borussia M\u00f6nchengladbach"
+   "away": "Borussia Mönchengladbach"
   },
   {
    "id": 1575163,
@@ -12818,7 +12818,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 162,
-   "home": "1. FC K\u00f6ln",
+   "home": "1. FC Köln",
    "away": "Werder Bremen"
   },
   {
@@ -12841,7 +12841,7 @@
    "homeId": 1660,
    "awayId": 157,
    "home": "SV Elversberg",
-   "away": "Bayern M\u00fcnchen"
+   "away": "Bayern München"
   },
   {
    "id": 1575167,
@@ -12851,7 +12851,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 182,
-   "home": "Bayern M\u00fcnchen",
+   "home": "Bayern München",
    "away": "Union Berlin"
   },
   {
@@ -12873,7 +12873,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 164,
-   "home": "Borussia M\u00f6nchengladbach",
+   "home": "Borussia Mönchengladbach",
    "away": "FSV Mainz 05"
   },
   {
@@ -12896,7 +12896,7 @@
    "homeId": 175,
    "awayId": 192,
    "home": "Hamburger SV",
-   "away": "1. FC K\u00f6ln"
+   "away": "1. FC Köln"
   },
   {
    "id": 1575168,
@@ -12995,7 +12995,7 @@
    "homeId": 170,
    "awayId": 157,
    "home": "FC Augsburg",
-   "away": "Bayern M\u00fcnchen"
+   "away": "Bayern München"
   },
   {
    "id": 1575177,
@@ -13038,8 +13038,8 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 163,
-   "home": "1. FC K\u00f6ln",
-   "away": "Borussia M\u00f6nchengladbach"
+   "home": "1. FC Köln",
+   "away": "Borussia Mönchengladbach"
   },
   {
    "id": 1575185,
@@ -13049,7 +13049,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 173,
-   "home": "Bayern M\u00fcnchen",
+   "home": "Bayern München",
    "away": "RB Leipzig"
   },
   {
@@ -13071,7 +13071,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 167,
-   "home": "Borussia M\u00f6nchengladbach",
+   "home": "Borussia Mönchengladbach",
    "away": "1899 Hoffenheim"
   },
   {
@@ -13094,7 +13094,7 @@
    "homeId": 169,
    "awayId": 192,
    "home": "Eintracht Frankfurt",
-   "away": "1. FC K\u00f6ln"
+   "away": "1. FC Köln"
   },
   {
    "id": 1575192,
@@ -13149,7 +13149,7 @@
    "homeId": 160,
    "awayId": 157,
    "home": "SC Freiburg",
-   "away": "Bayern M\u00fcnchen"
+   "away": "Bayern München"
   },
   {
    "id": 1575200,
@@ -13204,7 +13204,7 @@
    "homeId": 172,
    "awayId": 163,
    "home": "VfB Stuttgart",
-   "away": "Borussia M\u00f6nchengladbach"
+   "away": "Borussia Mönchengladbach"
   },
   {
    "id": 1575195,
@@ -13236,7 +13236,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 174,
-   "home": "1. FC K\u00f6ln",
+   "home": "1. FC Köln",
    "away": "FC Schalke 04"
   },
   {
@@ -13247,7 +13247,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 165,
-   "home": "Bayern M\u00fcnchen",
+   "home": "Bayern München",
    "away": "Borussia Dortmund"
   },
   {
@@ -13269,7 +13269,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 185,
-   "home": "Borussia M\u00f6nchengladbach",
+   "home": "Borussia Mönchengladbach",
    "away": "SC Paderborn 07"
   },
   {
@@ -13325,7 +13325,7 @@
    "homeId": 182,
    "awayId": 192,
    "home": "Union Berlin",
-   "away": "1. FC K\u00f6ln"
+   "away": "1. FC Köln"
   },
   {
    "id": 1575211,
@@ -13358,7 +13358,7 @@
    "homeId": 164,
    "awayId": 157,
    "home": "FSV Mainz 05",
-   "away": "Bayern M\u00fcnchen"
+   "away": "Bayern München"
   },
   {
    "id": 1575212,
@@ -13413,7 +13413,7 @@
    "homeId": 175,
    "awayId": 163,
    "home": "Hamburger SV",
-   "away": "Borussia M\u00f6nchengladbach"
+   "away": "Borussia Mönchengladbach"
   },
   {
    "id": 1575220,
@@ -13434,7 +13434,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 168,
-   "home": "1. FC K\u00f6ln",
+   "home": "1. FC Köln",
    "away": "Bayer Leverkusen"
   },
   {
@@ -13445,8 +13445,8 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 192,
-   "home": "Bayern M\u00fcnchen",
-   "away": "1. FC K\u00f6ln"
+   "home": "Bayern München",
+   "away": "1. FC Köln"
   },
   {
    "id": 1575227,
@@ -13467,7 +13467,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 165,
-   "home": "Borussia M\u00f6nchengladbach",
+   "home": "Borussia Mönchengladbach",
    "away": "Borussia Dortmund"
   },
   {
@@ -13556,7 +13556,7 @@
    "homeId": 162,
    "awayId": 163,
    "home": "Werder Bremen",
-   "away": "Borussia M\u00f6nchengladbach"
+   "away": "Borussia Mönchengladbach"
   },
   {
    "id": 1575234,
@@ -13611,7 +13611,7 @@
    "homeId": 175,
    "awayId": 157,
    "home": "Hamburger SV",
-   "away": "Bayern M\u00fcnchen"
+   "away": "Bayern München"
   },
   {
    "id": 1575238,
@@ -13632,7 +13632,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 1660,
-   "home": "1. FC K\u00f6ln",
+   "home": "1. FC Köln",
    "away": "SV Elversberg"
   },
   {
@@ -13643,7 +13643,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 185,
-   "home": "Bayern M\u00fcnchen",
+   "home": "Bayern München",
    "away": "SC Paderborn 07"
   },
   {
@@ -13666,7 +13666,7 @@
    "homeId": 168,
    "awayId": 163,
    "home": "Bayer Leverkusen",
-   "away": "Borussia M\u00f6nchengladbach"
+   "away": "Borussia Mönchengladbach"
   },
   {
    "id": 1575243,
@@ -13688,7 +13688,7 @@
    "homeId": 170,
    "awayId": 192,
    "home": "FC Augsburg",
-   "away": "1. FC K\u00f6ln"
+   "away": "1. FC Köln"
   },
   {
    "id": 1575240,
@@ -13753,7 +13753,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 169,
-   "home": "Borussia M\u00f6nchengladbach",
+   "home": "Borussia Mönchengladbach",
    "away": "Eintracht Frankfurt"
   },
   {
@@ -13787,7 +13787,7 @@
    "homeId": 167,
    "awayId": 157,
    "home": "1899 Hoffenheim",
-   "away": "Bayern M\u00fcnchen"
+   "away": "Bayern München"
   },
   {
    "id": 1575251,
@@ -13830,7 +13830,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 173,
-   "home": "1. FC K\u00f6ln",
+   "home": "1. FC Köln",
    "away": "RB Leipzig"
   },
   {
@@ -13841,7 +13841,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 162,
-   "home": "Bayern M\u00fcnchen",
+   "home": "Bayern München",
    "away": "Werder Bremen"
   },
   {
@@ -13864,7 +13864,7 @@
    "homeId": 164,
    "awayId": 192,
    "home": "FSV Mainz 05",
-   "away": "1. FC K\u00f6ln"
+   "away": "1. FC Köln"
   },
   {
    "id": 1575259,
@@ -13908,7 +13908,7 @@
    "homeId": 174,
    "awayId": 163,
    "home": "FC Schalke 04",
-   "away": "Borussia M\u00f6nchengladbach"
+   "away": "Borussia Mönchengladbach"
   },
   {
    "id": 1575262,
@@ -13933,30 +13933,8 @@
    "away": "Hamburger SV"
   },
   {
-   "id": 1575273,
-   "date": "2027-01-09T14:30:00+00:00",
-   "round": "Regular Season - 15",
-   "venue": "Weserstadion",
-   "city": "Bremen",
-   "homeId": 162,
-   "awayId": 182,
-   "home": "Werder Bremen",
-   "away": "Union Berlin"
-  },
-  {
-   "id": 1575270,
-   "date": "2027-01-09T14:30:00+00:00",
-   "round": "Regular Season - 15",
-   "venue": "Borussia-Park",
-   "city": null,
-   "homeId": 163,
-   "awayId": 157,
-   "home": "Borussia M\u00f6nchengladbach",
-   "away": "Bayern M\u00fcnchen"
-  },
-  {
    "id": 1575266,
-   "date": "2027-01-09T14:30:00+00:00",
+   "date": "2027-01-08T19:30:00+00:00",
    "round": "Regular Season - 15",
    "venue": "Signal Iduna Park",
    "city": "Dortmund",
@@ -13999,17 +13977,6 @@
    "away": "FC Augsburg"
   },
   {
-   "id": 1575271,
-   "date": "2027-01-09T14:30:00+00:00",
-   "round": "Regular Season - 15",
-   "venue": "Volksparkstadion",
-   "city": "Hamburg",
-   "homeId": 175,
-   "awayId": 168,
-   "home": "Hamburger SV",
-   "away": "Bayer Leverkusen"
-  },
-  {
    "id": 1575274,
    "date": "2027-01-09T14:30:00+00:00",
    "round": "Regular Season - 15",
@@ -14028,30 +13995,52 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 160,
-   "home": "1. FC K\u00f6ln",
+   "home": "1. FC Köln",
    "away": "SC Freiburg"
   },
   {
-   "id": 1575275,
-   "date": "2027-01-12T19:30:00+00:00",
-   "round": "Regular Season - 16",
-   "venue": "Allianz Arena",
-   "city": "Munich",
-   "homeId": 157,
+   "id": 1575270,
+   "date": "2027-01-09T17:30:00+00:00",
+   "round": "Regular Season - 15",
+   "venue": "Borussia-Park",
+   "city": null,
+   "homeId": 163,
+   "awayId": 157,
+   "home": "Borussia Mönchengladbach",
+   "away": "Bayern München"
+  },
+  {
+   "id": 1575273,
+   "date": "2027-01-10T14:30:00+00:00",
+   "round": "Regular Season - 15",
+   "venue": "Weserstadion",
+   "city": "Bremen",
+   "homeId": 162,
+   "awayId": 182,
+   "home": "Werder Bremen",
+   "away": "Union Berlin"
+  },
+  {
+   "id": 1575271,
+   "date": "2027-01-10T16:30:00+00:00",
+   "round": "Regular Season - 15",
+   "venue": "Volksparkstadion",
+   "city": "Hamburg",
+   "homeId": 175,
    "awayId": 168,
-   "home": "Bayern M\u00fcnchen",
+   "home": "Hamburger SV",
    "away": "Bayer Leverkusen"
   },
   {
-   "id": 1575277,
-   "date": "2027-01-12T19:30:00+00:00",
+   "id": 1575276,
+   "date": "2027-01-12T17:30:00+00:00",
    "round": "Regular Season - 16",
-   "venue": "Europa-Park Stadion",
-   "city": "Freiburg",
-   "homeId": 160,
-   "awayId": 175,
-   "home": "SC Freiburg",
-   "away": "Hamburger SV"
+   "venue": "Red Bull Arena",
+   "city": "Leipzig",
+   "homeId": 173,
+   "awayId": 172,
+   "home": "RB Leipzig",
+   "away": "VfB Stuttgart"
   },
   {
    "id": 1575279,
@@ -14073,40 +14062,7 @@
    "homeId": 170,
    "awayId": 163,
    "home": "FC Augsburg",
-   "away": "Borussia M\u00f6nchengladbach"
-  },
-  {
-   "id": 1575276,
-   "date": "2027-01-12T19:30:00+00:00",
-   "round": "Regular Season - 16",
-   "venue": "Red Bull Arena",
-   "city": "Leipzig",
-   "homeId": 173,
-   "awayId": 172,
-   "home": "RB Leipzig",
-   "away": "VfB Stuttgart"
-  },
-  {
-   "id": 1575282,
-   "date": "2027-01-12T19:30:00+00:00",
-   "round": "Regular Season - 16",
-   "venue": "Veltins Arena",
-   "city": "Gelsenkirchen",
-   "homeId": 174,
-   "awayId": 162,
-   "home": "FC Schalke 04",
-   "away": "Werder Bremen"
-  },
-  {
-   "id": 1575280,
-   "date": "2027-01-12T19:30:00+00:00",
-   "round": "Regular Season - 16",
-   "venue": null,
-   "city": "Berlin",
-   "homeId": 182,
-   "awayId": 185,
-   "home": "Union Berlin",
-   "away": "SC Paderborn 07"
+   "away": "Borussia Mönchengladbach"
   },
   {
    "id": 1575281,
@@ -14116,12 +14072,12 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 165,
-   "home": "1. FC K\u00f6ln",
+   "home": "1. FC Köln",
    "away": "Borussia Dortmund"
   },
   {
    "id": 1575283,
-   "date": "2027-01-12T19:30:00+00:00",
+   "date": "2027-01-13T17:30:00+00:00",
    "round": "Regular Season - 16",
    "venue": "Waldstadion Kaiserlinde",
    "city": "Spiesen-Elversberg",
@@ -14131,15 +14087,59 @@
    "away": "Eintracht Frankfurt"
   },
   {
-   "id": 1575291,
-   "date": "2027-01-16T14:30:00+00:00",
+   "id": 1575275,
+   "date": "2027-01-13T19:30:00+00:00",
+   "round": "Regular Season - 16",
+   "venue": "Allianz Arena",
+   "city": "Munich",
+   "homeId": 157,
+   "awayId": 168,
+   "home": "Bayern München",
+   "away": "Bayer Leverkusen"
+  },
+  {
+   "id": 1575277,
+   "date": "2027-01-13T19:30:00+00:00",
+   "round": "Regular Season - 16",
+   "venue": "Europa-Park Stadion",
+   "city": "Freiburg",
+   "homeId": 160,
+   "awayId": 175,
+   "home": "SC Freiburg",
+   "away": "Hamburger SV"
+  },
+  {
+   "id": 1575280,
+   "date": "2027-01-13T19:30:00+00:00",
+   "round": "Regular Season - 16",
+   "venue": null,
+   "city": "Berlin",
+   "homeId": 182,
+   "awayId": 185,
+   "home": "Union Berlin",
+   "away": "SC Paderborn 07"
+  },
+  {
+   "id": 1575282,
+   "date": "2027-01-14T19:30:00+00:00",
+   "round": "Regular Season - 16",
+   "venue": "Veltins Arena",
+   "city": "Gelsenkirchen",
+   "homeId": 174,
+   "awayId": 162,
+   "home": "FC Schalke 04",
+   "away": "Werder Bremen"
+  },
+  {
+   "id": 1575285,
+   "date": "2027-01-15T19:30:00+00:00",
    "round": "Regular Season - 17",
-   "venue": "Weserstadion",
-   "city": "Bremen",
-   "homeId": 162,
-   "awayId": 1660,
-   "home": "Werder Bremen",
-   "away": "SV Elversberg"
+   "venue": "MHPArena",
+   "city": "Stuttgart",
+   "homeId": 172,
+   "awayId": 164,
+   "home": "VfB Stuttgart",
+   "away": "FSV Mainz 05"
   },
   {
    "id": 1575289,
@@ -14149,7 +14149,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 182,
-   "home": "Borussia M\u00f6nchengladbach",
+   "home": "Borussia Mönchengladbach",
    "away": "Union Berlin"
   },
   {
@@ -14175,39 +14175,6 @@
    "away": "RB Leipzig"
   },
   {
-   "id": 1575287,
-   "date": "2027-01-16T14:30:00+00:00",
-   "round": "Regular Season - 17",
-   "venue": "BayArena",
-   "city": "Leverkusen",
-   "homeId": 168,
-   "awayId": 174,
-   "home": "Bayer Leverkusen",
-   "away": "FC Schalke 04"
-  },
-  {
-   "id": 1575288,
-   "date": "2027-01-16T14:30:00+00:00",
-   "round": "Regular Season - 17",
-   "venue": "Deutsche Bank Park",
-   "city": "Frankfurt",
-   "homeId": 169,
-   "awayId": 157,
-   "home": "Eintracht Frankfurt",
-   "away": "Bayern M\u00fcnchen"
-  },
-  {
-   "id": 1575285,
-   "date": "2027-01-16T14:30:00+00:00",
-   "round": "Regular Season - 17",
-   "venue": "MHPArena",
-   "city": "Stuttgart",
-   "homeId": 172,
-   "awayId": 164,
-   "home": "VfB Stuttgart",
-   "away": "FSV Mainz 05"
-  },
-  {
    "id": 1575290,
    "date": "2027-01-16T14:30:00+00:00",
    "round": "Regular Season - 17",
@@ -14227,11 +14194,44 @@
    "homeId": 185,
    "awayId": 192,
    "home": "SC Paderborn 07",
-   "away": "1. FC K\u00f6ln"
+   "away": "1. FC Köln"
+  },
+  {
+   "id": 1575288,
+   "date": "2027-01-16T17:30:00+00:00",
+   "round": "Regular Season - 17",
+   "venue": "Deutsche Bank Park",
+   "city": "Frankfurt",
+   "homeId": 169,
+   "awayId": 157,
+   "home": "Eintracht Frankfurt",
+   "away": "Bayern München"
+  },
+  {
+   "id": 1575291,
+   "date": "2027-01-17T14:30:00+00:00",
+   "round": "Regular Season - 17",
+   "venue": "Weserstadion",
+   "city": "Bremen",
+   "homeId": 162,
+   "awayId": 1660,
+   "home": "Werder Bremen",
+   "away": "SV Elversberg"
+  },
+  {
+   "id": 1575287,
+   "date": "2027-01-17T16:30:00+00:00",
+   "round": "Regular Season - 17",
+   "venue": "BayArena",
+   "city": "Leverkusen",
+   "homeId": 168,
+   "awayId": 174,
+   "home": "Bayer Leverkusen",
+   "away": "FC Schalke 04"
   },
   {
    "id": 1575299,
-   "date": "2027-01-23T14:30:00+00:00",
+   "date": "2027-01-22T19:30:00+00:00",
    "round": "Regular Season - 18",
    "venue": "Weserstadion",
    "city": "Bremen",
@@ -14248,41 +14248,8 @@
    "city": null,
    "homeId": 163,
    "awayId": 173,
-   "home": "Borussia M\u00f6nchengladbach",
+   "home": "Borussia Mönchengladbach",
    "away": "RB Leipzig"
-  },
-  {
-   "id": 1575294,
-   "date": "2027-01-23T14:30:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "PreZero Arena",
-   "city": "Sinsheim",
-   "homeId": 167,
-   "awayId": 192,
-   "home": "1899 Hoffenheim",
-   "away": "1. FC K\u00f6ln"
-  },
-  {
-   "id": 1575295,
-   "date": "2027-01-23T14:30:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "BayArena",
-   "city": "Leverkusen",
-   "homeId": 168,
-   "awayId": 1660,
-   "home": "Bayer Leverkusen",
-   "away": "SV Elversberg"
-  },
-  {
-   "id": 1575296,
-   "date": "2027-01-23T14:30:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "Deutsche Bank Park",
-   "city": "Frankfurt",
-   "homeId": 169,
-   "awayId": 182,
-   "home": "Eintracht Frankfurt",
-   "away": "Union Berlin"
   },
   {
    "id": 1575293,
@@ -14293,7 +14260,7 @@
    "homeId": 172,
    "awayId": 157,
    "home": "VfB Stuttgart",
-   "away": "Bayern M\u00fcnchen"
+   "away": "Bayern München"
   },
   {
    "id": 1575300,
@@ -14307,17 +14274,6 @@
    "away": "FC Augsburg"
   },
   {
-   "id": 1575298,
-   "date": "2027-01-23T14:30:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "Volksparkstadion",
-   "city": "Hamburg",
-   "homeId": 175,
-   "awayId": 165,
-   "home": "Hamburger SV",
-   "away": "Borussia Dortmund"
-  },
-  {
    "id": 1575301,
    "date": "2027-01-23T14:30:00+00:00",
    "round": "Regular Season - 18",
@@ -14329,15 +14285,59 @@
    "away": "FSV Mainz 05"
   },
   {
-   "id": 1575302,
-   "date": "2027-01-30T14:30:00+00:00",
+   "id": 1575298,
+   "date": "2027-01-23T17:30:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "Volksparkstadion",
+   "city": "Hamburg",
+   "homeId": 175,
+   "awayId": 165,
+   "home": "Hamburger SV",
+   "away": "Borussia Dortmund"
+  },
+  {
+   "id": 1575296,
+   "date": "2027-01-24T14:30:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "Deutsche Bank Park",
+   "city": "Frankfurt",
+   "homeId": 169,
+   "awayId": 182,
+   "home": "Eintracht Frankfurt",
+   "away": "Union Berlin"
+  },
+  {
+   "id": 1575295,
+   "date": "2027-01-24T16:30:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "BayArena",
+   "city": "Leverkusen",
+   "homeId": 168,
+   "awayId": 1660,
+   "home": "Bayer Leverkusen",
+   "away": "SV Elversberg"
+  },
+  {
+   "id": 1575294,
+   "date": "2027-01-24T18:30:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "PreZero Arena",
+   "city": "Sinsheim",
+   "homeId": 167,
+   "awayId": 192,
+   "home": "1899 Hoffenheim",
+   "away": "1. FC Köln"
+  },
+  {
+   "id": 1575306,
+   "date": "2027-01-29T19:30:00+00:00",
    "round": "Regular Season - 19",
-   "venue": "Allianz Arena",
-   "city": "Munich",
-   "homeId": 157,
-   "awayId": 174,
-   "home": "Bayern M\u00fcnchen",
-   "away": "FC Schalke 04"
+   "venue": "WWK Arena",
+   "city": "Augsburg",
+   "homeId": 170,
+   "awayId": 169,
+   "home": "FC Augsburg",
+   "away": "Eintracht Frankfurt"
   },
   {
    "id": 1575305,
@@ -14362,28 +14362,6 @@
    "away": "Hamburger SV"
   },
   {
-   "id": 1575303,
-   "date": "2027-01-30T14:30:00+00:00",
-   "round": "Regular Season - 19",
-   "venue": "Signal Iduna Park",
-   "city": "Dortmund",
-   "homeId": 165,
-   "awayId": 167,
-   "home": "Borussia Dortmund",
-   "away": "1899 Hoffenheim"
-  },
-  {
-   "id": 1575306,
-   "date": "2027-01-30T14:30:00+00:00",
-   "round": "Regular Season - 19",
-   "venue": "WWK Arena",
-   "city": "Augsburg",
-   "homeId": 170,
-   "awayId": 169,
-   "home": "FC Augsburg",
-   "away": "Eintracht Frankfurt"
-  },
-  {
    "id": 1575304,
    "date": "2027-01-30T14:30:00+00:00",
    "round": "Regular Season - 19",
@@ -14395,8 +14373,30 @@
    "away": "Werder Bremen"
   },
   {
-   "id": 1575308,
+   "id": 1575310,
    "date": "2027-01-30T14:30:00+00:00",
+   "round": "Regular Season - 19",
+   "venue": "Waldstadion Kaiserlinde",
+   "city": "Spiesen-Elversberg",
+   "homeId": 1660,
+   "awayId": 163,
+   "home": "SV Elversberg",
+   "away": "Borussia Mönchengladbach"
+  },
+  {
+   "id": 1575302,
+   "date": "2027-01-30T17:30:00+00:00",
+   "round": "Regular Season - 19",
+   "venue": "Allianz Arena",
+   "city": "Munich",
+   "homeId": 157,
+   "awayId": 174,
+   "home": "Bayern München",
+   "away": "FC Schalke 04"
+  },
+  {
+   "id": 1575308,
+   "date": "2027-01-31T14:30:00+00:00",
    "round": "Regular Season - 19",
    "venue": null,
    "city": "Berlin",
@@ -14406,48 +14406,37 @@
    "away": "Bayer Leverkusen"
   },
   {
+   "id": 1575303,
+   "date": "2027-01-31T16:30:00+00:00",
+   "round": "Regular Season - 19",
+   "venue": "Signal Iduna Park",
+   "city": "Dortmund",
+   "homeId": 165,
+   "awayId": 167,
+   "home": "Borussia Dortmund",
+   "away": "1899 Hoffenheim"
+  },
+  {
    "id": 1575309,
-   "date": "2027-01-30T14:30:00+00:00",
+   "date": "2027-01-31T18:30:00+00:00",
    "round": "Regular Season - 19",
    "venue": "RheinEnergieStadion",
    "city": "Cologne",
    "homeId": 192,
    "awayId": 172,
-   "home": "1. FC K\u00f6ln",
+   "home": "1. FC Köln",
    "away": "VfB Stuttgart"
   },
   {
-   "id": 1575310,
-   "date": "2027-01-30T14:30:00+00:00",
-   "round": "Regular Season - 19",
-   "venue": "Waldstadion Kaiserlinde",
-   "city": "Spiesen-Elversberg",
-   "homeId": 1660,
-   "awayId": 163,
-   "home": "SV Elversberg",
-   "away": "Borussia M\u00f6nchengladbach"
-  },
-  {
-   "id": 1575311,
-   "date": "2027-02-06T14:30:00+00:00",
-   "round": "Regular Season - 20",
-   "venue": "Allianz Arena",
-   "city": "Munich",
-   "homeId": 157,
-   "awayId": 1660,
-   "home": "Bayern M\u00fcnchen",
-   "away": "SV Elversberg"
-  },
-  {
    "id": 1575319,
-   "date": "2027-02-06T14:30:00+00:00",
+   "date": "2027-02-05T19:30:00+00:00",
    "round": "Regular Season - 20",
    "venue": "Weserstadion",
    "city": "Bremen",
    "homeId": 162,
    "awayId": 192,
    "home": "Werder Bremen",
-   "away": "1. FC K\u00f6ln"
+   "away": "1. FC Köln"
   },
   {
    "id": 1575315,
@@ -14457,7 +14446,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 160,
-   "home": "Borussia M\u00f6nchengladbach",
+   "home": "Borussia Mönchengladbach",
    "away": "SC Freiburg"
   },
   {
@@ -14506,7 +14495,7 @@
   },
   {
    "id": 1575316,
-   "date": "2027-02-06T14:30:00+00:00",
+   "date": "2027-02-06T17:30:00+00:00",
    "round": "Regular Season - 20",
    "venue": "Volksparkstadion",
    "city": "Hamburg",
@@ -14516,8 +14505,19 @@
    "away": "RB Leipzig"
   },
   {
+   "id": 1575311,
+   "date": "2027-02-07T14:30:00+00:00",
+   "round": "Regular Season - 20",
+   "venue": "Allianz Arena",
+   "city": "Munich",
+   "homeId": 157,
+   "awayId": 1660,
+   "home": "Bayern München",
+   "away": "SV Elversberg"
+  },
+  {
    "id": 1575318,
-   "date": "2027-02-06T14:30:00+00:00",
+   "date": "2027-02-07T16:30:00+00:00",
    "round": "Regular Season - 20",
    "venue": "Home Deluxe Arena",
    "city": "Paderborn",
@@ -14527,15 +14527,15 @@
    "away": "Borussia Dortmund"
   },
   {
-   "id": 1575323,
-   "date": "2027-02-13T14:30:00+00:00",
+   "id": 1575328,
+   "date": "2027-02-12T19:30:00+00:00",
    "round": "Regular Season - 21",
-   "venue": "Europa-Park Stadion",
-   "city": "Freiburg",
-   "homeId": 160,
-   "awayId": 169,
-   "home": "SC Freiburg",
-   "away": "Eintracht Frankfurt"
+   "venue": "Waldstadion Kaiserlinde",
+   "city": "Spiesen-Elversberg",
+   "homeId": 1660,
+   "awayId": 174,
+   "home": "SV Elversberg",
+   "away": "FC Schalke 04"
   },
   {
    "id": 1575325,
@@ -14546,7 +14546,7 @@
    "homeId": 164,
    "awayId": 163,
    "home": "FSV Mainz 05",
-   "away": "Borussia M\u00f6nchengladbach"
+   "away": "Borussia Mönchengladbach"
   },
   {
    "id": 1575320,
@@ -14571,17 +14571,6 @@
    "away": "SC Paderborn 07"
   },
   {
-   "id": 1575324,
-   "date": "2027-02-13T14:30:00+00:00",
-   "round": "Regular Season - 21",
-   "venue": "WWK Arena",
-   "city": "Augsburg",
-   "homeId": 170,
-   "awayId": 162,
-   "home": "FC Augsburg",
-   "away": "Werder Bremen"
-  },
-  {
    "id": 1575321,
    "date": "2027-02-13T14:30:00+00:00",
    "round": "Regular Season - 21",
@@ -14601,29 +14590,51 @@
    "homeId": 182,
    "awayId": 157,
    "home": "Union Berlin",
-   "away": "Bayern M\u00fcnchen"
+   "away": "Bayern München"
   },
   {
    "id": 1575327,
-   "date": "2027-02-13T14:30:00+00:00",
+   "date": "2027-02-13T17:30:00+00:00",
    "round": "Regular Season - 21",
    "venue": "RheinEnergieStadion",
    "city": "Cologne",
    "homeId": 192,
    "awayId": 175,
-   "home": "1. FC K\u00f6ln",
+   "home": "1. FC Köln",
    "away": "Hamburger SV"
   },
   {
-   "id": 1575328,
-   "date": "2027-02-13T14:30:00+00:00",
+   "id": 1575324,
+   "date": "2027-02-14T14:30:00+00:00",
    "round": "Regular Season - 21",
-   "venue": "Waldstadion Kaiserlinde",
-   "city": "Spiesen-Elversberg",
-   "homeId": 1660,
-   "awayId": 174,
-   "home": "SV Elversberg",
-   "away": "FC Schalke 04"
+   "venue": "WWK Arena",
+   "city": "Augsburg",
+   "homeId": 170,
+   "awayId": 162,
+   "home": "FC Augsburg",
+   "away": "Werder Bremen"
+  },
+  {
+   "id": 1575323,
+   "date": "2027-02-14T16:30:00+00:00",
+   "round": "Regular Season - 21",
+   "venue": "Europa-Park Stadion",
+   "city": "Freiburg",
+   "homeId": 160,
+   "awayId": 169,
+   "home": "SC Freiburg",
+   "away": "Eintracht Frankfurt"
+  },
+  {
+   "id": 1575336,
+   "date": "2027-02-19T19:30:00+00:00",
+   "round": "Regular Season - 22",
+   "venue": "Veltins Arena",
+   "city": "Gelsenkirchen",
+   "homeId": 174,
+   "awayId": 160,
+   "home": "FC Schalke 04",
+   "away": "SC Freiburg"
   },
   {
    "id": 1575329,
@@ -14633,7 +14644,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 170,
-   "home": "Bayern M\u00fcnchen",
+   "home": "Bayern München",
    "away": "FC Augsburg"
   },
   {
@@ -14648,39 +14659,6 @@
    "away": "Borussia Dortmund"
   },
   {
-   "id": 1575333,
-   "date": "2027-02-20T14:30:00+00:00",
-   "round": "Regular Season - 22",
-   "venue": "Borussia-Park",
-   "city": null,
-   "homeId": 163,
-   "awayId": 192,
-   "home": "Borussia M\u00f6nchengladbach",
-   "away": "1. FC K\u00f6ln"
-  },
-  {
-   "id": 1575331,
-   "date": "2027-02-20T14:30:00+00:00",
-   "round": "Regular Season - 22",
-   "venue": "BayArena",
-   "city": "Leverkusen",
-   "homeId": 168,
-   "awayId": 164,
-   "home": "Bayer Leverkusen",
-   "away": "FSV Mainz 05"
-  },
-  {
-   "id": 1575332,
-   "date": "2027-02-20T14:30:00+00:00",
-   "round": "Regular Season - 22",
-   "venue": "Deutsche Bank Park",
-   "city": "Frankfurt",
-   "homeId": 169,
-   "awayId": 173,
-   "home": "Eintracht Frankfurt",
-   "away": "RB Leipzig"
-  },
-  {
    "id": 1575330,
    "date": "2027-02-20T14:30:00+00:00",
    "round": "Regular Season - 22",
@@ -14692,28 +14670,6 @@
    "away": "SC Paderborn 07"
   },
   {
-   "id": 1575336,
-   "date": "2027-02-20T14:30:00+00:00",
-   "round": "Regular Season - 22",
-   "venue": "Veltins Arena",
-   "city": "Gelsenkirchen",
-   "homeId": 174,
-   "awayId": 160,
-   "home": "FC Schalke 04",
-   "away": "SC Freiburg"
-  },
-  {
-   "id": 1575334,
-   "date": "2027-02-20T14:30:00+00:00",
-   "round": "Regular Season - 22",
-   "venue": "Volksparkstadion",
-   "city": "Hamburg",
-   "homeId": 175,
-   "awayId": 167,
-   "home": "Hamburger SV",
-   "away": "1899 Hoffenheim"
-  },
-  {
    "id": 1575337,
    "date": "2027-02-20T14:30:00+00:00",
    "round": "Regular Season - 22",
@@ -14723,6 +14679,50 @@
    "awayId": 182,
    "home": "SV Elversberg",
    "away": "Union Berlin"
+  },
+  {
+   "id": 1575332,
+   "date": "2027-02-20T17:30:00+00:00",
+   "round": "Regular Season - 22",
+   "venue": "Deutsche Bank Park",
+   "city": "Frankfurt",
+   "homeId": 169,
+   "awayId": 173,
+   "home": "Eintracht Frankfurt",
+   "away": "RB Leipzig"
+  },
+  {
+   "id": 1575333,
+   "date": "2027-02-21T14:30:00+00:00",
+   "round": "Regular Season - 22",
+   "venue": "Borussia-Park",
+   "city": null,
+   "homeId": 163,
+   "awayId": 192,
+   "home": "Borussia Mönchengladbach",
+   "away": "1. FC Köln"
+  },
+  {
+   "id": 1575334,
+   "date": "2027-02-21T16:30:00+00:00",
+   "round": "Regular Season - 22",
+   "venue": "Volksparkstadion",
+   "city": "Hamburg",
+   "homeId": 175,
+   "awayId": 167,
+   "home": "Hamburger SV",
+   "away": "1899 Hoffenheim"
+  },
+  {
+   "id": 1575331,
+   "date": "2027-02-21T18:30:00+00:00",
+   "round": "Regular Season - 22",
+   "venue": "BayArena",
+   "city": "Leverkusen",
+   "homeId": 168,
+   "awayId": 164,
+   "home": "Bayer Leverkusen",
+   "away": "FSV Mainz 05"
   },
   {
    "id": 1575342,
@@ -14766,7 +14766,7 @@
    "homeId": 167,
    "awayId": 163,
    "home": "1899 Hoffenheim",
-   "away": "Borussia M\u00f6nchengladbach"
+   "away": "Borussia Mönchengladbach"
   },
   {
    "id": 1575343,
@@ -14799,7 +14799,7 @@
    "homeId": 173,
    "awayId": 157,
    "home": "RB Leipzig",
-   "away": "Bayern M\u00fcnchen"
+   "away": "Bayern München"
   },
   {
    "id": 1575346,
@@ -14820,7 +14820,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 169,
-   "home": "1. FC K\u00f6ln",
+   "home": "1. FC Köln",
    "away": "Eintracht Frankfurt"
   },
   {
@@ -14831,7 +14831,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 160,
-   "home": "Bayern M\u00fcnchen",
+   "home": "Bayern München",
    "away": "SC Freiburg"
   },
   {
@@ -14853,7 +14853,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 172,
-   "home": "Borussia M\u00f6nchengladbach",
+   "home": "Borussia Mönchengladbach",
    "away": "VfB Stuttgart"
   },
   {
@@ -14887,7 +14887,7 @@
    "homeId": 174,
    "awayId": 192,
    "home": "FC Schalke 04",
-   "away": "1. FC K\u00f6ln"
+   "away": "1. FC Köln"
   },
   {
    "id": 1575352,
@@ -14953,7 +14953,7 @@
    "homeId": 165,
    "awayId": 157,
    "home": "Borussia Dortmund",
-   "away": "Bayern M\u00fcnchen"
+   "away": "Bayern München"
   },
   {
    "id": 1575359,
@@ -15008,7 +15008,7 @@
    "homeId": 185,
    "awayId": 163,
    "home": "SC Paderborn 07",
-   "away": "Borussia M\u00f6nchengladbach"
+   "away": "Borussia Mönchengladbach"
   },
   {
    "id": 1575363,
@@ -15018,7 +15018,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 182,
-   "home": "1. FC K\u00f6ln",
+   "home": "1. FC Köln",
    "away": "Union Berlin"
   },
   {
@@ -15029,7 +15029,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 164,
-   "home": "Bayern M\u00fcnchen",
+   "home": "Bayern München",
    "away": "FSV Mainz 05"
   },
   {
@@ -15051,7 +15051,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 175,
-   "home": "Borussia M\u00f6nchengladbach",
+   "home": "Borussia Mönchengladbach",
    "away": "Hamburger SV"
   },
   {
@@ -15063,7 +15063,7 @@
    "homeId": 168,
    "awayId": 192,
    "home": "Bayer Leverkusen",
-   "away": "1. FC K\u00f6ln"
+   "away": "1. FC Köln"
   },
   {
    "id": 1575367,
@@ -15151,7 +15151,7 @@
    "homeId": 165,
    "awayId": 163,
    "home": "Borussia Dortmund",
-   "away": "Borussia M\u00f6nchengladbach"
+   "away": "Borussia Mönchengladbach"
   },
   {
    "id": 1575377,
@@ -15216,8 +15216,8 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 157,
-   "home": "1. FC K\u00f6ln",
-   "away": "Bayern M\u00fcnchen"
+   "home": "1. FC Köln",
+   "away": "Bayern München"
   },
   {
    "id": 1575383,
@@ -15227,7 +15227,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 175,
-   "home": "Bayern M\u00fcnchen",
+   "home": "Bayern München",
    "away": "Hamburger SV"
   },
   {
@@ -15238,7 +15238,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 162,
-   "home": "Borussia M\u00f6nchengladbach",
+   "home": "Borussia Mönchengladbach",
    "away": "Werder Bremen"
   },
   {
@@ -15316,7 +15316,7 @@
    "homeId": 1660,
    "awayId": 192,
    "home": "SV Elversberg",
-   "away": "1. FC K\u00f6ln"
+   "away": "1. FC Köln"
   },
   {
    "id": 1575399,
@@ -15337,7 +15337,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 168,
-   "home": "Borussia M\u00f6nchengladbach",
+   "home": "Borussia Mönchengladbach",
    "away": "Bayer Leverkusen"
   },
   {
@@ -15404,7 +15404,7 @@
    "homeId": 185,
    "awayId": 157,
    "home": "SC Paderborn 07",
-   "away": "Bayern M\u00fcnchen"
+   "away": "Bayern München"
   },
   {
    "id": 1575398,
@@ -15414,7 +15414,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 170,
-   "home": "1. FC K\u00f6ln",
+   "home": "1. FC Köln",
    "away": "FC Augsburg"
   },
   {
@@ -15425,7 +15425,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 167,
-   "home": "Bayern M\u00fcnchen",
+   "home": "Bayern München",
    "away": "1899 Hoffenheim"
   },
   {
@@ -15459,7 +15459,7 @@
    "homeId": 169,
    "awayId": 163,
    "home": "Eintracht Frankfurt",
-   "away": "Borussia M\u00f6nchengladbach"
+   "away": "Borussia Mönchengladbach"
   },
   {
    "id": 1575406,
@@ -15481,7 +15481,7 @@
    "homeId": 173,
    "awayId": 192,
    "home": "RB Leipzig",
-   "away": "1. FC K\u00f6ln"
+   "away": "1. FC Köln"
   },
   {
    "id": 1575408,
@@ -15525,7 +15525,7 @@
    "homeId": 162,
    "awayId": 157,
    "home": "Werder Bremen",
-   "away": "Bayern M\u00fcnchen"
+   "away": "Bayern München"
   },
   {
    "id": 1575414,
@@ -15535,7 +15535,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 174,
-   "home": "Borussia M\u00f6nchengladbach",
+   "home": "Borussia Mönchengladbach",
    "away": "FC Schalke 04"
   },
   {
@@ -15612,7 +15612,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 164,
-   "home": "1. FC K\u00f6ln",
+   "home": "1. FC Köln",
    "away": "FSV Mainz 05"
   },
   {
@@ -15623,8 +15623,8 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 163,
-   "home": "Bayern M\u00fcnchen",
-   "away": "Borussia M\u00f6nchengladbach"
+   "home": "Bayern München",
+   "away": "Borussia Mönchengladbach"
   },
   {
    "id": 1575422,
@@ -15635,7 +15635,7 @@
    "homeId": 160,
    "awayId": 192,
    "home": "SC Freiburg",
-   "away": "1. FC K\u00f6ln"
+   "away": "1. FC Köln"
   },
   {
    "id": 1575424,
@@ -15733,7 +15733,7 @@
    "city": null,
    "homeId": 163,
    "awayId": 170,
-   "home": "Borussia M\u00f6nchengladbach",
+   "home": "Borussia Mönchengladbach",
    "away": "FC Augsburg"
   },
   {
@@ -15745,7 +15745,7 @@
    "homeId": 165,
    "awayId": 192,
    "home": "Borussia Dortmund",
-   "away": "1. FC K\u00f6ln"
+   "away": "1. FC Köln"
   },
   {
    "id": 1575434,
@@ -15767,7 +15767,7 @@
    "homeId": 168,
    "awayId": 157,
    "home": "Bayer Leverkusen",
-   "away": "Bayern M\u00fcnchen"
+   "away": "Bayern München"
   },
   {
    "id": 1575436,
@@ -15821,7 +15821,7 @@
    "city": "Munich",
    "homeId": 157,
    "awayId": 169,
-   "home": "Bayern M\u00fcnchen",
+   "home": "Bayern München",
    "away": "Eintracht Frankfurt"
   },
   {
@@ -15888,7 +15888,7 @@
    "homeId": 182,
    "awayId": 163,
    "home": "Union Berlin",
-   "away": "Borussia M\u00f6nchengladbach"
+   "away": "Borussia Mönchengladbach"
   },
   {
    "id": 1575443,
@@ -15898,7 +15898,7 @@
    "city": "Cologne",
    "homeId": 192,
    "awayId": 185,
-   "home": "1. FC K\u00f6ln",
+   "home": "1. FC Köln",
    "away": "SC Paderborn 07"
   },
   {
@@ -15918,7 +15918,7 @@
    "id": 1552733,
    "date": "2026-08-21T18:45:00+00:00",
    "round": "Regular Season - 1",
-   "venue": "CEPAC V\u00e9lodrome",
+   "venue": "CEPAC Vélodrome",
    "city": "Marseille",
    "homeId": 81,
    "awayId": 95,
@@ -16072,7 +16072,7 @@
    "id": 1552738,
    "date": "2026-08-29T18:45:00+00:00",
    "round": "Regular Season - 2",
-   "venue": "Stade de l'Abb\u00e9-Deschamps",
+   "venue": "Stade de l'Abbé-Deschamps",
    "city": "Auxerre",
    "homeId": 108,
    "awayId": 77,
@@ -16204,7 +16204,7 @@
    "id": 1552751,
    "date": "2026-09-06T18:45:00+00:00",
    "round": "Regular Season - 3",
-   "venue": "CEPAC V\u00e9lodrome",
+   "venue": "CEPAC Vélodrome",
    "city": "Marseille",
    "homeId": 81,
    "awayId": 114,
@@ -17301,50 +17301,6 @@
    "away": "Marseille"
   },
   {
-   "id": 1552857,
-   "date": "2027-01-02T16:00:00+00:00",
-   "round": "Regular Season - 15",
-   "venue": "Stade Pierre-Mauroy",
-   "city": null,
-   "homeId": 79,
-   "awayId": 95,
-   "home": "Lille",
-   "away": "Strasbourg"
-  },
-  {
-   "id": 1552859,
-   "date": "2027-01-02T16:00:00+00:00",
-   "round": "Regular Season - 15",
-   "venue": "Stade Louis II",
-   "city": "Monaco",
-   "homeId": 91,
-   "awayId": 84,
-   "home": "Monaco",
-   "away": "Nice"
-  },
-  {
-   "id": 1552861,
-   "date": "2027-01-02T16:00:00+00:00",
-   "round": "Regular Season - 15",
-   "venue": "Stadium de Toulouse",
-   "city": "Toulouse",
-   "homeId": 96,
-   "awayId": 77,
-   "home": "Toulouse",
-   "away": "Angers"
-  },
-  {
-   "id": 1552858,
-   "date": "2027-01-02T16:00:00+00:00",
-   "round": "Regular Season - 15",
-   "venue": "Stade du Moustoir",
-   "city": "Lorient",
-   "homeId": 97,
-   "awayId": 108,
-   "home": "Lorient",
-   "away": "Auxerre"
-  },
-  {
    "id": 1552855,
    "date": "2027-01-02T16:00:00+00:00",
    "round": "Regular Season - 15",
@@ -17356,8 +17312,41 @@
    "away": "Marseille"
   },
   {
+   "id": 1552859,
+   "date": "2027-01-02T20:00:00+00:00",
+   "round": "Regular Season - 15",
+   "venue": "Stade Louis II",
+   "city": "Monaco",
+   "homeId": 91,
+   "awayId": 84,
+   "home": "Monaco",
+   "away": "Nice"
+  },
+  {
+   "id": 1552861,
+   "date": "2027-01-02T20:00:00+00:00",
+   "round": "Regular Season - 15",
+   "venue": "Stadium de Toulouse",
+   "city": "Toulouse",
+   "homeId": 96,
+   "awayId": 77,
+   "home": "Toulouse",
+   "away": "Angers"
+  },
+  {
+   "id": 1552858,
+   "date": "2027-01-02T20:00:00+00:00",
+   "round": "Regular Season - 15",
+   "venue": "Stade du Moustoir",
+   "city": "Lorient",
+   "homeId": 97,
+   "awayId": 108,
+   "home": "Lorient",
+   "away": "Auxerre"
+  },
+  {
    "id": 1552862,
-   "date": "2027-01-02T16:00:00+00:00",
+   "date": "2027-01-02T20:00:00+00:00",
    "round": "Regular Season - 15",
    "venue": null,
    "city": "Troyes",
@@ -17367,19 +17356,8 @@
    "away": "Rennes"
   },
   {
-   "id": 1552860,
-   "date": "2027-01-02T16:00:00+00:00",
-   "round": "Regular Season - 15",
-   "venue": "Stade Jean Bouin",
-   "city": "Paris",
-   "homeId": 114,
-   "awayId": 111,
-   "home": "Paris FC",
-   "away": "Le Havre"
-  },
-  {
    "id": 1552856,
-   "date": "2027-01-02T16:00:00+00:00",
+   "date": "2027-01-03T14:00:00+00:00",
    "round": "Regular Season - 15",
    "venue": "Stade Marie-Marvingt",
    "city": "Le Mans",
@@ -17387,6 +17365,28 @@
    "awayId": 80,
    "home": "Le Mans",
    "away": "Lyon"
+  },
+  {
+   "id": 1552857,
+   "date": "2027-01-03T16:15:00+00:00",
+   "round": "Regular Season - 15",
+   "venue": "Stade Pierre-Mauroy",
+   "city": null,
+   "homeId": 79,
+   "awayId": 95,
+   "home": "Lille",
+   "away": "Strasbourg"
+  },
+  {
+   "id": 1552860,
+   "date": "2027-01-03T16:15:00+00:00",
+   "round": "Regular Season - 15",
+   "venue": "Stade Jean Bouin",
+   "city": "Paris",
+   "homeId": 114,
+   "awayId": 111,
+   "home": "Paris FC",
+   "away": "Le Havre"
   },
   {
    "id": 1552863,
@@ -17400,30 +17400,8 @@
    "away": "Paris Saint Germain"
   },
   {
-   "id": 1552864,
-   "date": "2027-01-16T16:00:00+00:00",
-   "round": "Regular Season - 16",
-   "venue": "Stade Raymond-Kopa",
-   "city": "Angers",
-   "homeId": 77,
-   "awayId": 85,
-   "home": "Angers",
-   "away": "Paris Saint Germain"
-  },
-  {
-   "id": 1552866,
-   "date": "2027-01-16T16:00:00+00:00",
-   "round": "Regular Season - 16",
-   "venue": "Parc Olympique Lyonnais",
-   "city": "Lyon",
-   "homeId": 80,
-   "awayId": 97,
-   "home": "Lyon",
-   "away": "Lorient"
-  },
-  {
    "id": 1552867,
-   "date": "2027-01-16T16:00:00+00:00",
+   "date": "2027-01-15T19:45:00+00:00",
    "round": "Regular Season - 16",
    "venue": null,
    "city": "Marseille",
@@ -17433,8 +17411,19 @@
    "away": "Lille"
   },
   {
+   "id": 1552864,
+   "date": "2027-01-16T16:15:00+00:00",
+   "round": "Regular Season - 16",
+   "venue": "Stade Raymond-Kopa",
+   "city": "Angers",
+   "homeId": 77,
+   "awayId": 85,
+   "home": "Angers",
+   "away": "Paris Saint Germain"
+  },
+  {
    "id": 1552869,
-   "date": "2027-01-16T16:00:00+00:00",
+   "date": "2027-01-16T19:45:00+00:00",
    "round": "Regular Season - 16",
    "venue": "Allianz Riviera",
    "city": "Nice",
@@ -17444,19 +17433,8 @@
    "away": "Le Havre"
   },
   {
-   "id": 1552868,
-   "date": "2027-01-16T16:00:00+00:00",
-   "round": "Regular Season - 16",
-   "venue": "Stade Louis II",
-   "city": "Monaco",
-   "homeId": 91,
-   "awayId": 106,
-   "home": "Monaco",
-   "away": "Stade Brestois 29"
-  },
-  {
    "id": 1552871,
-   "date": "2027-01-16T16:00:00+00:00",
+   "date": "2027-01-16T19:45:00+00:00",
    "round": "Regular Season - 16",
    "venue": "Roazhon Park",
    "city": "Rennes",
@@ -17467,7 +17445,7 @@
   },
   {
    "id": 1552872,
-   "date": "2027-01-16T16:00:00+00:00",
+   "date": "2027-01-16T19:45:00+00:00",
    "round": "Regular Season - 16",
    "venue": "Stade de la Meinau",
    "city": "Strasbourg",
@@ -17478,7 +17456,7 @@
   },
   {
    "id": 1552865,
-   "date": "2027-01-16T16:00:00+00:00",
+   "date": "2027-01-16T19:45:00+00:00",
    "round": "Regular Season - 16",
    "venue": null,
    "city": "Auxerre",
@@ -17489,7 +17467,7 @@
   },
   {
    "id": 1552870,
-   "date": "2027-01-16T16:00:00+00:00",
+   "date": "2027-01-17T14:00:00+00:00",
    "round": "Regular Season - 16",
    "venue": "Stade Jean Bouin",
    "city": "Paris",
@@ -17499,8 +17477,41 @@
    "away": "Toulouse"
   },
   {
+   "id": 1552868,
+   "date": "2027-01-17T16:15:00+00:00",
+   "round": "Regular Season - 16",
+   "venue": "Stade Louis II",
+   "city": "Monaco",
+   "homeId": 91,
+   "awayId": 106,
+   "home": "Monaco",
+   "away": "Stade Brestois 29"
+  },
+  {
+   "id": 1552866,
+   "date": "2027-01-17T19:45:00+00:00",
+   "round": "Regular Season - 16",
+   "venue": "Parc Olympique Lyonnais",
+   "city": "Lyon",
+   "homeId": 80,
+   "awayId": 97,
+   "home": "Lyon",
+   "away": "Lorient"
+  },
+  {
+   "id": 1552881,
+   "date": "2027-01-22T19:45:00+00:00",
+   "round": "Regular Season - 17",
+   "venue": null,
+   "city": "Troyes",
+   "homeId": 110,
+   "awayId": 91,
+   "home": "Estac Troyes",
+   "away": "Monaco"
+  },
+  {
    "id": 1552876,
-   "date": "2027-01-23T16:00:00+00:00",
+   "date": "2027-01-23T16:15:00+00:00",
    "round": "Regular Season - 17",
    "venue": "Stade Pierre-Mauroy",
    "city": null,
@@ -17511,7 +17522,7 @@
   },
   {
    "id": 1552878,
-   "date": "2027-01-23T16:00:00+00:00",
+   "date": "2027-01-23T19:45:00+00:00",
    "round": "Regular Season - 17",
    "venue": "Parc des Princes",
    "city": "Paris",
@@ -17521,19 +17532,8 @@
    "away": "Auxerre"
   },
   {
-   "id": 1552879,
-   "date": "2027-01-23T16:00:00+00:00",
-   "round": "Regular Season - 17",
-   "venue": "Stade de la Meinau",
-   "city": "Strasbourg",
-   "homeId": 95,
-   "awayId": 80,
-   "home": "Strasbourg",
-   "away": "Lyon"
-  },
-  {
    "id": 1552880,
-   "date": "2027-01-23T16:00:00+00:00",
+   "date": "2027-01-23T19:45:00+00:00",
    "round": "Regular Season - 17",
    "venue": "Stadium de Toulouse",
    "city": "Toulouse",
@@ -17543,41 +17543,8 @@
    "away": "Nice"
   },
   {
-   "id": 1552877,
-   "date": "2027-01-23T16:00:00+00:00",
-   "round": "Regular Season - 17",
-   "venue": "Stade du Moustoir",
-   "city": "Lorient",
-   "homeId": 97,
-   "awayId": 81,
-   "home": "Lorient",
-   "away": "Marseille"
-  },
-  {
-   "id": 1552881,
-   "date": "2027-01-23T16:00:00+00:00",
-   "round": "Regular Season - 17",
-   "venue": null,
-   "city": "Troyes",
-   "homeId": 110,
-   "awayId": 91,
-   "home": "Estac Troyes",
-   "away": "Monaco"
-  },
-  {
-   "id": 1552873,
-   "date": "2027-01-23T16:00:00+00:00",
-   "round": "Regular Season - 17",
-   "venue": null,
-   "city": "Le Havre",
-   "homeId": 111,
-   "awayId": 94,
-   "home": "Le Havre",
-   "away": "Rennes"
-  },
-  {
    "id": 1552875,
-   "date": "2027-01-23T16:00:00+00:00",
+   "date": "2027-01-23T19:45:00+00:00",
    "round": "Regular Season - 17",
    "venue": "Stade Bollaert-Delelis",
    "city": "Lens",
@@ -17588,7 +17555,7 @@
   },
   {
    "id": 1552874,
-   "date": "2027-01-23T16:00:00+00:00",
+   "date": "2027-01-23T19:45:00+00:00",
    "round": "Regular Season - 17",
    "venue": "Stade Marie-Marvingt",
    "city": "Le Mans",
@@ -17598,74 +17565,41 @@
    "away": "Angers"
   },
   {
-   "id": 1552882,
-   "date": "2027-01-30T16:00:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "Stade Raymond-Kopa",
-   "city": "Angers",
-   "homeId": 77,
-   "awayId": 111,
-   "home": "Angers",
-   "away": "Le Havre"
-  },
-  {
-   "id": 1552885,
-   "date": "2027-01-30T16:00:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "Parc Olympique Lyonnais",
-   "city": "Lyon",
-   "homeId": 80,
-   "awayId": 79,
-   "home": "Lyon",
-   "away": "Lille"
-  },
-  {
-   "id": 1552886,
-   "date": "2027-01-30T16:00:00+00:00",
-   "round": "Regular Season - 18",
+   "id": 1552873,
+   "date": "2027-01-24T14:00:00+00:00",
+   "round": "Regular Season - 17",
    "venue": null,
-   "city": "Marseille",
-   "homeId": 81,
-   "awayId": 110,
-   "home": "Marseille",
-   "away": "Estac Troyes"
+   "city": "Le Havre",
+   "homeId": 111,
+   "awayId": 94,
+   "home": "Le Havre",
+   "away": "Rennes"
   },
   {
-   "id": 1552887,
-   "date": "2027-01-30T16:00:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "Stade Louis II",
-   "city": "Monaco",
-   "homeId": 91,
-   "awayId": 85,
-   "home": "Monaco",
-   "away": "Paris Saint Germain"
+   "id": 1552877,
+   "date": "2027-01-24T16:15:00+00:00",
+   "round": "Regular Season - 17",
+   "venue": "Stade du Moustoir",
+   "city": "Lorient",
+   "homeId": 97,
+   "awayId": 81,
+   "home": "Lorient",
+   "away": "Marseille"
   },
   {
-   "id": 1552889,
-   "date": "2027-01-30T16:00:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "Roazhon Park",
-   "city": "Rennes",
-   "homeId": 94,
-   "awayId": 97,
-   "home": "Rennes",
-   "away": "Lorient"
-  },
-  {
-   "id": 1552890,
-   "date": "2027-01-30T16:00:00+00:00",
-   "round": "Regular Season - 18",
-   "venue": "Stadium de Toulouse",
-   "city": "Toulouse",
-   "homeId": 96,
-   "awayId": 116,
-   "home": "Toulouse",
-   "away": "Lens"
+   "id": 1552879,
+   "date": "2027-01-24T19:45:00+00:00",
+   "round": "Regular Season - 17",
+   "venue": "Stade de la Meinau",
+   "city": "Strasbourg",
+   "homeId": 95,
+   "awayId": 80,
+   "home": "Strasbourg",
+   "away": "Lyon"
   },
   {
    "id": 1552883,
-   "date": "2027-01-30T16:00:00+00:00",
+   "date": "2027-01-29T19:45:00+00:00",
    "round": "Regular Season - 18",
    "venue": null,
    "city": "Brest",
@@ -17675,8 +17609,41 @@
    "away": "Strasbourg"
   },
   {
+   "id": 1552887,
+   "date": "2027-01-30T16:15:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "Stade Louis II",
+   "city": "Monaco",
+   "homeId": 91,
+   "awayId": 85,
+   "home": "Monaco",
+   "away": "Paris Saint Germain"
+  },
+  {
+   "id": 1552882,
+   "date": "2027-01-30T19:45:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "Stade Raymond-Kopa",
+   "city": "Angers",
+   "homeId": 77,
+   "awayId": 111,
+   "home": "Angers",
+   "away": "Le Havre"
+  },
+  {
+   "id": 1552890,
+   "date": "2027-01-30T19:45:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "Stadium de Toulouse",
+   "city": "Toulouse",
+   "homeId": 96,
+   "awayId": 116,
+   "home": "Toulouse",
+   "away": "Lens"
+  },
+  {
    "id": 1552888,
-   "date": "2027-01-30T16:00:00+00:00",
+   "date": "2027-01-30T19:45:00+00:00",
    "round": "Regular Season - 18",
    "venue": "Stade Jean Bouin",
    "city": "Paris",
@@ -17687,7 +17654,7 @@
   },
   {
    "id": 1552884,
-   "date": "2027-01-30T16:00:00+00:00",
+   "date": "2027-01-30T19:45:00+00:00",
    "round": "Regular Season - 18",
    "venue": "Stade Marie-Marvingt",
    "city": "Le Mans",
@@ -17695,6 +17662,39 @@
    "awayId": 84,
    "home": "Le Mans",
    "away": "Nice"
+  },
+  {
+   "id": 1552889,
+   "date": "2027-01-31T14:00:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "Roazhon Park",
+   "city": "Rennes",
+   "homeId": 94,
+   "awayId": 97,
+   "home": "Rennes",
+   "away": "Lorient"
+  },
+  {
+   "id": 1552886,
+   "date": "2027-01-31T16:15:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": null,
+   "city": "Marseille",
+   "homeId": 81,
+   "awayId": 110,
+   "home": "Marseille",
+   "away": "Estac Troyes"
+  },
+  {
+   "id": 1552885,
+   "date": "2027-01-31T19:45:00+00:00",
+   "round": "Regular Season - 18",
+   "venue": "Parc Olympique Lyonnais",
+   "city": "Lyon",
+   "homeId": 80,
+   "awayId": 79,
+   "home": "Lyon",
+   "away": "Lille"
   },
   {
    "id": 1552895,

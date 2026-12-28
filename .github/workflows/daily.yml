@@ -35,6 +35,14 @@ jobs:
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
         run: node scripts/fetch-fixtures.mjs
 
+      # Free official kickoff-time sync from football-data.org (PL, PD, SA, BL1, FL1)
+      # keeps upcoming TV broadcast times & reschedules accurate every morning.
+      - name: Refresh upcoming kickoff times (football-data.org)
+        continue-on-error: true
+        env:
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+        run: node scripts/fetch-fixtures-free.mjs
+
       - name: Build (fetch data, lock snapshot, static export)
         env:
           API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
