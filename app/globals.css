@@ -3672,3 +3672,229 @@ a.portal-live-row:hover { background: var(--accent-dim); }
   .form-compare, .ucl-kpi-strip, .ucl-match-grid { grid-template-columns: 1fr; }
   .team-ledger-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+
+/* ==========================================================================
+   VISUAL & UI EDITORIAL POLISH LAYER (Pure CSS — Zero Content Changes)
+   ========================================================================== */
+
+/* 1. Atmospheric depth & print-grade surface canvas */
+body {
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(ellipse 85% 45% at 50% -10%, rgba(76, 192, 109, 0.08), transparent 65%),
+    radial-gradient(ellipse 50% 35% at 88% 8%, rgba(255, 180, 58, 0.045), transparent 60%);
+  background-attachment: fixed;
+}
+
+/* 2. Refined glassmorphic sticky masthead */
+header.site {
+  background: rgba(10, 19, 13, 0.82);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  border-bottom: 1px solid rgba(242, 237, 224, 0.08);
+  box-shadow: 0 8px 24px -16px rgba(2, 8, 4, 0.75);
+}
+nav.main a {
+  transition: color 200ms cubic-bezier(.16, 1, .3, 1),
+              box-shadow 200ms cubic-bezier(.16, 1, .3, 1),
+              background-color 200ms cubic-bezier(.16, 1, .3, 1),
+              transform 160ms ease;
+}
+nav.main a.cta {
+  border-radius: 3px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+nav.main a.cta:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px -10px rgba(255, 180, 58, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+nav.main a.cta:active { transform: translateY(0) scale(0.985); }
+
+/* 3. Typographic optical balance & comfortable reading measure */
+h1, h2, h3, .pagetitle {
+  text-wrap: balance;
+}
+p, .pagedesc, .dek {
+  text-wrap: pretty;
+}
+.pagetitle {
+  letter-spacing: -0.01em;
+  line-height: 0.98;
+}
+.pagedesc {
+  font-size: 15px;
+  line-height: 1.65;
+  max-width: 64ch;
+}
+
+/* 4. Scenario / UCL / Tool hero polish */
+.scenario-page {
+  position: relative;
+}
+.scenario-page-intro {
+  padding: clamp(44px, 6vw, 76px) 0 clamp(44px, 5.5vw, 72px);
+  position: relative;
+}
+.scenario-page-intro h1 {
+  letter-spacing: -0.025em;
+  line-height: 0.92;
+  font-size: clamp(44px, 6.2vw, 84px);
+  margin: 14px 0 22px;
+}
+.scenario-page-intro > p:last-child {
+  font-family: var(--font-body);
+  font-size: 15.5px;
+  line-height: 1.68;
+  max-width: 62ch;
+  color: var(--ink-soft);
+}
+.scenario-stage {
+  background:
+    linear-gradient(180deg, rgba(18, 33, 26, 0.55) 0%, var(--paper-warm) 140px);
+  border-top: 1px solid rgba(242, 237, 224, 0.1);
+}
+
+/* 5. Unified architectural surface elevation & subtle top-edge refraction */
+.panel,
+.box,
+.matchcard,
+.ucl-matchcard,
+.lgrow,
+.parlay-slip,
+.livesim {
+  border-radius: 3px;
+  border-color: var(--rule-strong);
+  box-shadow:
+    inset 0 1px 0 rgba(242, 237, 224, 0.045),
+    0 10px 26px -18px rgba(2, 8, 4, 0.85);
+}
+.panel.tight {
+  padding: 0;
+  overflow: hidden;
+}
+.panel-link,
+.matchcard,
+.ucl-matchcard,
+.lgrow,
+.race-card {
+  transition:
+    border-color 220ms cubic-bezier(.16, 1, .3, 1),
+    background-color 220ms cubic-bezier(.16, 1, .3, 1),
+    transform 220ms cubic-bezier(.16, 1, .3, 1),
+    box-shadow 220ms cubic-bezier(.16, 1, .3, 1);
+}
+.panel-link:hover,
+.matchcard:hover,
+.ucl-matchcard:hover,
+.lgrow:hover {
+  border-color: rgba(255, 180, 58, 0.62);
+  background: var(--panel-2);
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 180, 58, 0.18),
+    0 16px 32px -16px rgba(2, 8, 4, 0.92);
+}
+.panel-link:active,
+.matchcard:active,
+.lgrow:active {
+  transform: translateY(0) scale(0.99);
+}
+
+/* 6. Editorial table craft (crisp header band, airy rows, tabular alignment) */
+table.data thead th {
+  background: rgba(242, 237, 224, 0.035);
+  padding: 12px 14px 11px;
+  border-bottom: 1px solid var(--rule-strong);
+  font-size: 10px;
+  letter-spacing: 0.11em;
+}
+table.data td {
+  padding: 11px 14px;
+  border-bottom: 1px solid rgba(55, 82, 67, 0.42);
+  vertical-align: middle;
+}
+table.data tbody tr:nth-child(even) {
+  background: rgba(242, 237, 224, 0.012);
+}
+table.data tbody tr:hover {
+  background: rgba(255, 180, 58, 0.065);
+}
+
+/* 7. Action buttons & segmented controls tactile polish */
+.btn,
+.signal-button {
+  border-radius: 3px;
+  transition:
+    background-color 200ms cubic-bezier(.16, 1, .3, 1),
+    border-color 200ms cubic-bezier(.16, 1, .3, 1),
+    color 200ms cubic-bezier(.16, 1, .3, 1),
+    transform 180ms cubic-bezier(.16, 1, .3, 1),
+    box-shadow 200ms cubic-bezier(.16, 1, .3, 1);
+}
+.btn:hover,
+.signal-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 22px -12px rgba(2, 8, 4, 0.85);
+}
+.btn:active,
+.signal-button:active,
+.parlay-pick-btn:active,
+.odds-market-btn:active,
+.odds-seg button:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* 8. KPI strip, form compare & UCL cards optical polish */
+.ucl-kpi-strip,
+.form-compare,
+.team-ledger-bar {
+  border-radius: 3px;
+  overflow: hidden;
+  box-shadow:
+    inset 0 1px 0 rgba(242, 237, 224, 0.05),
+    0 14px 30px -18px rgba(2, 8, 4, 0.9);
+}
+.ucl-kpi {
+  background: linear-gradient(180deg, rgba(26, 44, 33, 0.55) 0%, var(--panel) 100%);
+  padding: 24px 26px;
+}
+.ucl-section-head {
+  margin-top: 8px;
+  margin-bottom: 20px;
+}
+.ucl-match-grid {
+  gap: 16px;
+}
+.ucl-matchcard {
+  padding: 20px 22px;
+}
+.mc-odds {
+  border-radius: 2px;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+}
+.mc-odds > span {
+  padding: 9px 6px;
+  background: rgba(12, 23, 16, 0.65);
+}
+.form-pip {
+  transition: transform 160ms ease, border-color 160ms ease;
+}
+.form-pip:hover {
+  transform: translateY(-1px) scale(1.08);
+}
+
+/* 9. Refined probability bars */
+.probbar {
+  height: 9px;
+  border-radius: 2px;
+  background: rgba(242, 237, 224, 0.08);
+  gap: 1px;
+}
+.barcell,
+.barcell i,
+.xbar,
+.xbar i {
+  border-radius: 2px;
+}
