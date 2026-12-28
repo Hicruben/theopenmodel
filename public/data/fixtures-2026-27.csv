@@ -596,6 +596,7 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2026-11-29T17:30:00+00:00,serie-a,"Regular Season - 13","Venezia","Bologna",0.2109,0.2656,0.5235,1.04,1.74,https://theopenmodel.com/match/venezia-vs-bologna-2026-11-29/
 2026-11-29T17:30:00+00:00,serie-a,"Regular Season - 13","Lecce","Atalanta",0.2068,0.2644,0.5288,1.03,1.75,https://theopenmodel.com/match/lecce-vs-atalanta-2026-11-29/
 2026-11-29T17:30:00+00:00,serie-a,"Regular Season - 13","Como","Juventus",0.446,0.2792,0.2748,1.58,1.2,https://theopenmodel.com/match/como-vs-juventus-2026-11-29/
+2026-12-02T18:00:00+00:00,la-liga,"Regular Season - 23","Sociedad","Real Madrid",0.1226,0.2279,0.6494,0.77,2.01,https://theopenmodel.com/match/sociedad-vs-real-madrid-2026-12-02/
 2026-12-02T20:00:00+00:00,premier-league,"Regular Season - 13","Newcastle","Man United",0.4845,0.2734,0.2421,1.66,1.12,https://theopenmodel.com/match/newcastle-vs-man-united-2026-12-02/
 2026-12-02T20:00:00+00:00,premier-league,"Regular Season - 13","Bournemouth","Brighton",0.3708,0.2848,0.3443,1.42,1.36,https://theopenmodel.com/match/bournemouth-vs-brighton-2026-12-02/
 2026-12-02T20:00:00+00:00,premier-league,"Regular Season - 13","Liverpool","Sunderland",0.6604,0.2238,0.1158,2.03,0.75,https://theopenmodel.com/match/liverpool-vs-sunderland-2026-12-02/
@@ -761,131 +762,133 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2026-12-30T19:30:00+00:00,premier-league,"Regular Season - 18","Coventry","Brentford",0.1891,0.2587,0.5522,0.98,1.8,https://theopenmodel.com/match/coventry-vs-brentford-2026-12-30/
 2026-12-30T20:15:00+00:00,premier-league,"Regular Season - 18","Ipswich","Chelsea",0.1975,0.2615,0.5409,1,1.78,https://theopenmodel.com/match/ipswich-vs-chelsea-2026-12-30/
 2026-12-30T20:15:00+00:00,premier-league,"Regular Season - 18","Aston Villa","Liverpool",0.4061,0.2832,0.3107,1.5,1.29,https://theopenmodel.com/match/aston-villa-vs-liverpool-2026-12-30/
-2027-01-02T15:00:00+00:00,premier-league,"Regular Season - 19","Bournemouth","Aston Villa",0.3494,0.2849,0.3657,1.37,1.41,https://theopenmodel.com/match/bournemouth-vs-aston-villa-2027-01-02/
+2027-01-01T20:00:00+00:00,premier-league,"Regular Season - 19","Leeds","Everton",0.5026,0.27,0.2273,1.7,1.08,https://theopenmodel.com/match/leeds-vs-everton-2027-01-01/
+2027-01-02T11:30:00+00:00,serie-a,"Regular Season - 17","Cagliari","Genoa",0.3865,0.2843,0.3292,1.45,1.33,https://theopenmodel.com/match/cagliari-vs-genoa-2027-01-02/
+2027-01-02T12:30:00+00:00,premier-league,"Regular Season - 19","Brighton","Man United",0.5307,0.264,0.2053,1.76,1.03,https://theopenmodel.com/match/brighton-vs-man-united-2027-01-02/
+2027-01-02T13:00:00+00:00,la-liga,"Regular Season - 18","Rayo Vallecano","Atletico",0.1987,0.2619,0.5394,1.01,1.77,https://theopenmodel.com/match/rayo-vallecano-vs-atletico-2027-01-02/
+2027-01-02T14:00:00+00:00,serie-a,"Regular Season - 17","Fiorentina","Lazio",0.1776,0.2545,0.5678,0.95,1.83,https://theopenmodel.com/match/fiorentina-vs-lazio-2027-01-02/
+2027-01-02T14:00:00+00:00,serie-a,"Regular Season - 17","Torino","Venezia",0.5134,0.2678,0.2188,1.72,1.06,https://theopenmodel.com/match/torino-vs-venezia-2027-01-02/
 2027-01-02T15:00:00+00:00,premier-league,"Regular Season - 19","Liverpool","Coventry",0.7177,0.1996,0.0827,2.16,0.62,https://theopenmodel.com/match/liverpool-vs-coventry-2027-01-02/
 2027-01-02T15:00:00+00:00,premier-league,"Regular Season - 19","Arsenal","Ipswich",0.8631,0.1157,0.0212,2.63,0.3,https://theopenmodel.com/match/arsenal-vs-ipswich-2027-01-02/
-2027-01-02T15:00:00+00:00,premier-league,"Regular Season - 19","Chelsea","Newcastle",0.3762,0.2847,0.3391,1.43,1.35,https://theopenmodel.com/match/chelsea-vs-newcastle-2027-01-02/
-2027-01-02T15:00:00+00:00,premier-league,"Regular Season - 19","Man City","Tottenham",0.639,0.2318,0.1292,1.98,0.8,https://theopenmodel.com/match/man-city-vs-tottenham-2027-01-02/
-2027-01-02T15:00:00+00:00,premier-league,"Regular Season - 19","Brighton","Man United",0.5307,0.264,0.2053,1.76,1.03,https://theopenmodel.com/match/brighton-vs-man-united-2027-01-02/
 2027-01-02T15:00:00+00:00,premier-league,"Regular Season - 19","Brentford","Crystal Palace",0.588,0.2487,0.1633,1.88,0.91,https://theopenmodel.com/match/brentford-vs-crystal-palace-2027-01-02/
-2027-01-02T15:00:00+00:00,premier-league,"Regular Season - 19","Leeds","Everton",0.5026,0.27,0.2273,1.7,1.08,https://theopenmodel.com/match/leeds-vs-everton-2027-01-02/
 2027-01-02T15:00:00+00:00,premier-league,"Regular Season - 19","Forest","Fulham",0.4596,0.2774,0.263,1.61,1.17,https://theopenmodel.com/match/forest-vs-fulham-2027-01-02/
 2027-01-02T15:00:00+00:00,premier-league,"Regular Season - 19","Sunderland","Hull",0.4607,0.2772,0.2621,1.61,1.17,https://theopenmodel.com/match/sunderland-vs-hull-2027-01-02/
-2027-01-02T16:00:00+00:00,ligue-1,"Regular Season - 15","Lille","Strasbourg",0.5147,0.2675,0.2178,1.72,1.06,https://theopenmodel.com/match/lille-vs-strasbourg-2027-01-02/
-2027-01-02T16:00:00+00:00,ligue-1,"Regular Season - 15","Monaco","Nice",0.5417,0.2614,0.197,1.78,1,https://theopenmodel.com/match/monaco-vs-nice-2027-01-02/
-2027-01-02T16:00:00+00:00,ligue-1,"Regular Season - 15","Toulouse","Angers",0.596,0.2462,0.1578,1.89,0.89,https://theopenmodel.com/match/toulouse-vs-angers-2027-01-02/
-2027-01-02T16:00:00+00:00,ligue-1,"Regular Season - 15","Lorient","Auxerre",0.5186,0.2667,0.2147,1.73,1.05,https://theopenmodel.com/match/lorient-vs-auxerre-2027-01-02/
+2027-01-02T15:15:00+00:00,la-liga,"Regular Season - 18","Levante","Valencia",0.3394,0.2847,0.3759,1.35,1.43,https://theopenmodel.com/match/levante-vs-valencia-2027-01-02/
 2027-01-02T16:00:00+00:00,ligue-1,"Regular Season - 15","Brest","Marseille",0.3005,0.2823,0.4172,1.26,1.52,https://theopenmodel.com/match/brest-vs-marseille-2027-01-02/
-2027-01-02T16:00:00+00:00,ligue-1,"Regular Season - 15","Troyes","Rennes",0.2057,0.2641,0.5302,1.03,1.76,https://theopenmodel.com/match/troyes-vs-rennes-2027-01-02/
-2027-01-02T16:00:00+00:00,ligue-1,"Regular Season - 15","Paris FC","Le Havre",0.5956,0.2464,0.158,1.89,0.89,https://theopenmodel.com/match/paris-fc-vs-le-havre-2027-01-02/
-2027-01-02T16:00:00+00:00,ligue-1,"Regular Season - 15","Le Mans","Lyon",0.1929,0.26,0.5471,0.99,1.79,https://theopenmodel.com/match/le-mans-vs-lyon-2027-01-02/
-2027-01-03T16:00:00+00:00,la-liga,"Regular Season - 18","Villarreal","Sevilla",0.5113,0.2683,0.2204,1.72,1.07,https://theopenmodel.com/match/villarreal-vs-sevilla-2027-01-03/
-2027-01-03T16:00:00+00:00,la-liga,"Regular Season - 18","Malaga","Elche",0.3005,0.2823,0.4172,1.26,1.52,https://theopenmodel.com/match/malaga-vs-elche-2027-01-03/
-2027-01-03T16:00:00+00:00,la-liga,"Regular Season - 18","Celta","Depor",0.4924,0.272,0.2356,1.68,1.1,https://theopenmodel.com/match/celta-vs-depor-2027-01-03/
-2027-01-03T16:00:00+00:00,la-liga,"Regular Season - 18","Levante","Valencia",0.3394,0.2847,0.3759,1.35,1.43,https://theopenmodel.com/match/levante-vs-valencia-2027-01-03/
-2027-01-03T16:00:00+00:00,la-liga,"Regular Season - 18","Espanyol","Barcelona",0.0786,0.196,0.7254,0.61,2.18,https://theopenmodel.com/match/espanyol-vs-barcelona-2027-01-03/
-2027-01-03T16:00:00+00:00,la-liga,"Regular Season - 18","Real Madrid","Getafe",0.8113,0.1509,0.0378,2.39,0.39,https://theopenmodel.com/match/real-madrid-vs-getafe-2027-01-03/
-2027-01-03T16:00:00+00:00,la-liga,"Regular Season - 18","Betis","Alaves",0.5202,0.2663,0.2134,1.73,1.05,https://theopenmodel.com/match/betis-vs-alaves-2027-01-03/
-2027-01-03T16:00:00+00:00,la-liga,"Regular Season - 18","Sociedad","Osasuna",0.4636,0.2768,0.2596,1.62,1.16,https://theopenmodel.com/match/sociedad-vs-osasuna-2027-01-03/
-2027-01-03T16:00:00+00:00,la-liga,"Regular Season - 18","Rayo Vallecano","Atletico",0.1987,0.2619,0.5394,1.01,1.77,https://theopenmodel.com/match/rayo-vallecano-vs-atletico-2027-01-03/
-2027-01-03T16:00:00+00:00,la-liga,"Regular Season - 18","Santander","Bilbao",0.2703,0.2786,0.4511,1.19,1.59,https://theopenmodel.com/match/santander-vs-bilbao-2027-01-03/
-2027-01-03T17:30:00+00:00,serie-a,"Regular Season - 17","Cagliari","Genoa",0.3865,0.2843,0.3292,1.45,1.33,https://theopenmodel.com/match/cagliari-vs-genoa-2027-01-03/
-2027-01-03T17:30:00+00:00,serie-a,"Regular Season - 17","Udinese","Atalanta",0.2518,0.2754,0.4728,1.15,1.64,https://theopenmodel.com/match/udinese-vs-atalanta-2027-01-03/
-2027-01-03T17:30:00+00:00,serie-a,"Regular Season - 17","Roma","Frosinone",0.6225,0.2376,0.1399,1.95,0.83,https://theopenmodel.com/match/roma-vs-frosinone-2027-01-03/
-2027-01-03T17:30:00+00:00,serie-a,"Regular Season - 17","Bologna","Juventus",0.3701,0.2848,0.345,1.42,1.36,https://theopenmodel.com/match/bologna-vs-juventus-2027-01-03/
-2027-01-03T17:30:00+00:00,serie-a,"Regular Season - 17","Fiorentina","Lazio",0.1776,0.2545,0.5678,0.95,1.83,https://theopenmodel.com/match/fiorentina-vs-lazio-2027-01-03/
-2027-01-03T17:30:00+00:00,serie-a,"Regular Season - 17","Torino","Venezia",0.5134,0.2678,0.2188,1.72,1.06,https://theopenmodel.com/match/torino-vs-venezia-2027-01-03/
-2027-01-03T17:30:00+00:00,serie-a,"Regular Season - 17","Inter","Sassuolo",0.7867,0.1649,0.0484,2.32,0.46,https://theopenmodel.com/match/inter-vs-sassuolo-2027-01-03/
-2027-01-03T17:30:00+00:00,serie-a,"Regular Season - 17","Parma","Napoli",0.201,0.2626,0.5364,1.01,1.77,https://theopenmodel.com/match/parma-vs-napoli-2027-01-03/
-2027-01-03T17:30:00+00:00,serie-a,"Regular Season - 17","Como","Lecce",0.7148,0.2009,0.0843,2.15,0.63,https://theopenmodel.com/match/como-vs-lecce-2027-01-03/
-2027-01-03T17:30:00+00:00,serie-a,"Regular Season - 17","Monza","Milan",0.1875,0.2581,0.5544,0.98,1.81,https://theopenmodel.com/match/monza-vs-milan-2027-01-03/
+2027-01-02T17:00:00+00:00,serie-a,"Regular Season - 17","Roma","Frosinone",0.6225,0.2376,0.1399,1.95,0.83,https://theopenmodel.com/match/roma-vs-frosinone-2027-01-02/
+2027-01-02T17:30:00+00:00,premier-league,"Regular Season - 19","Bournemouth","Aston Villa",0.3494,0.2849,0.3657,1.37,1.41,https://theopenmodel.com/match/bournemouth-vs-aston-villa-2027-01-02/
+2027-01-02T17:30:00+00:00,la-liga,"Regular Season - 18","Sociedad","Osasuna",0.4636,0.2768,0.2596,1.62,1.16,https://theopenmodel.com/match/sociedad-vs-osasuna-2027-01-02/
+2027-01-02T19:45:00+00:00,serie-a,"Regular Season - 17","Monza","Milan",0.1875,0.2581,0.5544,0.98,1.81,https://theopenmodel.com/match/monza-vs-milan-2027-01-02/
+2027-01-02T20:00:00+00:00,la-liga,"Regular Season - 18","Espanyol","Barcelona",0.0786,0.196,0.7254,0.61,2.18,https://theopenmodel.com/match/espanyol-vs-barcelona-2027-01-02/
+2027-01-02T20:00:00+00:00,ligue-1,"Regular Season - 15","Monaco","Nice",0.5417,0.2614,0.197,1.78,1,https://theopenmodel.com/match/monaco-vs-nice-2027-01-02/
+2027-01-02T20:00:00+00:00,ligue-1,"Regular Season - 15","Toulouse","Angers",0.596,0.2462,0.1578,1.89,0.89,https://theopenmodel.com/match/toulouse-vs-angers-2027-01-02/
+2027-01-02T20:00:00+00:00,ligue-1,"Regular Season - 15","Lorient","Auxerre",0.5186,0.2667,0.2147,1.73,1.05,https://theopenmodel.com/match/lorient-vs-auxerre-2027-01-02/
+2027-01-02T20:00:00+00:00,ligue-1,"Regular Season - 15","Troyes","Rennes",0.2057,0.2641,0.5302,1.03,1.76,https://theopenmodel.com/match/troyes-vs-rennes-2027-01-02/
+2027-01-03T11:30:00+00:00,serie-a,"Regular Season - 17","Inter","Sassuolo",0.7867,0.1649,0.0484,2.32,0.46,https://theopenmodel.com/match/inter-vs-sassuolo-2027-01-03/
+2027-01-03T13:00:00+00:00,la-liga,"Regular Season - 18","Villarreal","Sevilla",0.5113,0.2683,0.2204,1.72,1.07,https://theopenmodel.com/match/villarreal-vs-sevilla-2027-01-03/
+2027-01-03T14:00:00+00:00,premier-league,"Regular Season - 19","Chelsea","Newcastle",0.3762,0.2847,0.3391,1.43,1.35,https://theopenmodel.com/match/chelsea-vs-newcastle-2027-01-03/
+2027-01-03T14:00:00+00:00,serie-a,"Regular Season - 17","Udinese","Atalanta",0.2518,0.2754,0.4728,1.15,1.64,https://theopenmodel.com/match/udinese-vs-atalanta-2027-01-03/
+2027-01-03T14:00:00+00:00,serie-a,"Regular Season - 17","Como","Lecce",0.7148,0.2009,0.0843,2.15,0.63,https://theopenmodel.com/match/como-vs-lecce-2027-01-03/
+2027-01-03T14:00:00+00:00,ligue-1,"Regular Season - 15","Le Mans","Lyon",0.1929,0.26,0.5471,0.99,1.79,https://theopenmodel.com/match/le-mans-vs-lyon-2027-01-03/
+2027-01-03T15:15:00+00:00,la-liga,"Regular Season - 18","Real Madrid","Getafe",0.8113,0.1509,0.0378,2.39,0.39,https://theopenmodel.com/match/real-madrid-vs-getafe-2027-01-03/
+2027-01-03T16:15:00+00:00,ligue-1,"Regular Season - 15","Lille","Strasbourg",0.5147,0.2675,0.2178,1.72,1.06,https://theopenmodel.com/match/lille-vs-strasbourg-2027-01-03/
+2027-01-03T16:15:00+00:00,ligue-1,"Regular Season - 15","Paris FC","Le Havre",0.5956,0.2464,0.158,1.89,0.89,https://theopenmodel.com/match/paris-fc-vs-le-havre-2027-01-03/
+2027-01-03T16:30:00+00:00,premier-league,"Regular Season - 19","Man City","Tottenham",0.639,0.2318,0.1292,1.98,0.8,https://theopenmodel.com/match/man-city-vs-tottenham-2027-01-03/
+2027-01-03T17:00:00+00:00,serie-a,"Regular Season - 17","Parma","Napoli",0.201,0.2626,0.5364,1.01,1.77,https://theopenmodel.com/match/parma-vs-napoli-2027-01-03/
+2027-01-03T17:30:00+00:00,la-liga,"Regular Season - 18","Malaga","Elche",0.3005,0.2823,0.4172,1.26,1.52,https://theopenmodel.com/match/malaga-vs-elche-2027-01-03/
+2027-01-03T17:30:00+00:00,la-liga,"Regular Season - 18","Santander","Bilbao",0.2703,0.2786,0.4511,1.19,1.59,https://theopenmodel.com/match/santander-vs-bilbao-2027-01-03/
+2027-01-03T19:45:00+00:00,serie-a,"Regular Season - 17","Bologna","Juventus",0.3701,0.2848,0.345,1.42,1.36,https://theopenmodel.com/match/bologna-vs-juventus-2027-01-03/
 2027-01-03T19:45:00+00:00,ligue-1,"Regular Season - 15","Lens","Paris SG",0.1578,0.2462,0.596,0.89,1.89,https://theopenmodel.com/match/lens-vs-paris-sg-2027-01-03/
-2027-01-06T17:30:00+00:00,serie-a,"Regular Season - 18","Lazio","Inter",0.3176,0.2837,0.3988,1.3,1.48,https://theopenmodel.com/match/lazio-vs-inter-2027-01-06/
-2027-01-06T17:30:00+00:00,serie-a,"Regular Season - 18","Sassuolo","Udinese",0.4082,0.283,0.3087,1.5,1.28,https://theopenmodel.com/match/sassuolo-vs-udinese-2027-01-06/
-2027-01-06T17:30:00+00:00,serie-a,"Regular Season - 18","Milan","Fiorentina",0.6667,0.2213,0.112,2.04,0.74,https://theopenmodel.com/match/milan-vs-fiorentina-2027-01-06/
-2027-01-06T17:30:00+00:00,serie-a,"Regular Season - 18","Napoli","Cagliari",0.6278,0.2358,0.1364,1.96,0.82,https://theopenmodel.com/match/napoli-vs-cagliari-2027-01-06/
-2027-01-06T17:30:00+00:00,serie-a,"Regular Season - 18","Genoa","Monza",0.4148,0.2825,0.3027,1.51,1.27,https://theopenmodel.com/match/genoa-vs-monza-2027-01-06/
-2027-01-06T17:30:00+00:00,serie-a,"Regular Season - 18","Juventus","Torino",0.586,0.2493,0.1647,1.87,0.91,https://theopenmodel.com/match/juventus-vs-torino-2027-01-06/
-2027-01-06T17:30:00+00:00,serie-a,"Regular Season - 18","Atalanta","Como",0.3423,0.2848,0.3729,1.36,1.42,https://theopenmodel.com/match/atalanta-vs-como-2027-01-06/
-2027-01-06T17:30:00+00:00,serie-a,"Regular Season - 18","Frosinone","Bologna",0.3141,0.2834,0.4025,1.29,1.49,https://theopenmodel.com/match/frosinone-vs-bologna-2027-01-06/
-2027-01-06T17:30:00+00:00,serie-a,"Regular Season - 18","Venezia","Roma",0.137,0.236,0.627,0.82,1.96,https://theopenmodel.com/match/venezia-vs-roma-2027-01-06/
-2027-01-06T17:30:00+00:00,serie-a,"Regular Season - 18","Lecce","Parma",0.4024,0.2834,0.3142,1.49,1.29,https://theopenmodel.com/match/lecce-vs-parma-2027-01-06/
-2027-01-06T20:00:00+00:00,premier-league,"Regular Season - 20","Man United","Newcastle",0.3458,0.2848,0.3693,1.36,1.42,https://theopenmodel.com/match/man-united-vs-newcastle-2027-01-06/
-2027-01-06T20:00:00+00:00,premier-league,"Regular Season - 20","Fulham","Tottenham",0.3899,0.2842,0.3259,1.46,1.32,https://theopenmodel.com/match/fulham-vs-tottenham-2027-01-06/
-2027-01-06T20:00:00+00:00,premier-league,"Regular Season - 20","Arsenal","Brentford",0.6439,0.23,0.1261,1.99,0.79,https://theopenmodel.com/match/arsenal-vs-brentford-2027-01-06/
-2027-01-06T20:00:00+00:00,premier-league,"Regular Season - 20","Everton","Aston Villa",0.2684,0.2783,0.4533,1.19,1.6,https://theopenmodel.com/match/everton-vs-aston-villa-2027-01-06/
-2027-01-06T20:00:00+00:00,premier-league,"Regular Season - 20","Brighton","Bournemouth",0.4581,0.2776,0.2643,1.61,1.18,https://theopenmodel.com/match/brighton-vs-bournemouth-2027-01-06/
-2027-01-06T20:00:00+00:00,premier-league,"Regular Season - 20","Crystal Palace","Chelsea",0.3068,0.2829,0.4104,1.28,1.5,https://theopenmodel.com/match/crystal-palace-vs-chelsea-2027-01-06/
-2027-01-06T20:00:00+00:00,premier-league,"Regular Season - 20","Ipswich","Coventry",0.3658,0.2849,0.3493,1.41,1.37,https://theopenmodel.com/match/ipswich-vs-coventry-2027-01-06/
-2027-01-06T20:00:00+00:00,premier-league,"Regular Season - 20","Leeds","Man City",0.2821,0.2802,0.4377,1.22,1.56,https://theopenmodel.com/match/leeds-vs-man-city-2027-01-06/
-2027-01-06T20:00:00+00:00,premier-league,"Regular Season - 20","Forest","Hull",0.5698,0.254,0.1763,1.84,0.94,https://theopenmodel.com/match/forest-vs-hull-2027-01-06/
-2027-01-06T20:00:00+00:00,premier-league,"Regular Season - 20","Sunderland","Liverpool",0.1943,0.2605,0.5453,0.99,1.79,https://theopenmodel.com/match/sunderland-vs-liverpool-2027-01-06/
-2027-01-09T14:30:00+00:00,bundesliga,"Regular Season - 15","Werder","Union Berlin",0.5259,0.2651,0.209,1.75,1.04,https://theopenmodel.com/match/werder-vs-union-berlin-2027-01-09/
-2027-01-09T14:30:00+00:00,bundesliga,"Regular Season - 15","Gladbach","Bayern",0.0566,0.1743,0.7691,0.5,2.28,https://theopenmodel.com/match/gladbach-vs-bayern-2027-01-09/
-2027-01-09T14:30:00+00:00,bundesliga,"Regular Season - 15","Dortmund","Mainz",0.6551,0.2258,0.1191,2.02,0.76,https://theopenmodel.com/match/dortmund-vs-mainz-2027-01-09/
+2027-01-03T20:00:00+00:00,la-liga,"Regular Season - 18","Celta","Depor",0.4924,0.272,0.2356,1.68,1.1,https://theopenmodel.com/match/celta-vs-depor-2027-01-03/
+2027-01-04T20:00:00+00:00,la-liga,"Regular Season - 18","Betis","Alaves",0.5202,0.2663,0.2134,1.73,1.05,https://theopenmodel.com/match/betis-vs-alaves-2027-01-04/
+2027-01-05T17:30:00+00:00,serie-a,"Regular Season - 18","Genoa","Monza",0.4148,0.2825,0.3027,1.51,1.27,https://theopenmodel.com/match/genoa-vs-monza-2027-01-05/
+2027-01-05T17:30:00+00:00,serie-a,"Regular Season - 18","Venezia","Roma",0.137,0.236,0.627,0.82,1.96,https://theopenmodel.com/match/venezia-vs-roma-2027-01-05/
+2027-01-05T19:30:00+00:00,premier-league,"Regular Season - 20","Arsenal","Brentford",0.6439,0.23,0.1261,1.99,0.79,https://theopenmodel.com/match/arsenal-vs-brentford-2027-01-05/
+2027-01-05T19:30:00+00:00,premier-league,"Regular Season - 20","Everton","Aston Villa",0.2684,0.2783,0.4533,1.19,1.6,https://theopenmodel.com/match/everton-vs-aston-villa-2027-01-05/
+2027-01-05T19:30:00+00:00,premier-league,"Regular Season - 20","Brighton","Bournemouth",0.4581,0.2776,0.2643,1.61,1.18,https://theopenmodel.com/match/brighton-vs-bournemouth-2027-01-05/
+2027-01-05T19:30:00+00:00,premier-league,"Regular Season - 20","Forest","Hull",0.5698,0.254,0.1763,1.84,0.94,https://theopenmodel.com/match/forest-vs-hull-2027-01-05/
+2027-01-05T19:45:00+00:00,serie-a,"Regular Season - 18","Milan","Fiorentina",0.6667,0.2213,0.112,2.04,0.74,https://theopenmodel.com/match/milan-vs-fiorentina-2027-01-05/
+2027-01-05T20:15:00+00:00,premier-league,"Regular Season - 20","Sunderland","Liverpool",0.1943,0.2605,0.5453,0.99,1.79,https://theopenmodel.com/match/sunderland-vs-liverpool-2027-01-05/
+2027-01-06T11:30:00+00:00,serie-a,"Regular Season - 18","Juventus","Torino",0.586,0.2493,0.1647,1.87,0.91,https://theopenmodel.com/match/juventus-vs-torino-2027-01-06/
+2027-01-06T14:00:00+00:00,serie-a,"Regular Season - 18","Frosinone","Bologna",0.3141,0.2834,0.4025,1.29,1.49,https://theopenmodel.com/match/frosinone-vs-bologna-2027-01-06/
+2027-01-06T14:00:00+00:00,serie-a,"Regular Season - 18","Lecce","Parma",0.4024,0.2834,0.3142,1.49,1.29,https://theopenmodel.com/match/lecce-vs-parma-2027-01-06/
+2027-01-06T17:00:00+00:00,serie-a,"Regular Season - 18","Atalanta","Como",0.3423,0.2848,0.3729,1.36,1.42,https://theopenmodel.com/match/atalanta-vs-como-2027-01-06/
+2027-01-06T19:30:00+00:00,premier-league,"Regular Season - 20","Fulham","Tottenham",0.3899,0.2842,0.3259,1.46,1.32,https://theopenmodel.com/match/fulham-vs-tottenham-2027-01-06/
+2027-01-06T19:30:00+00:00,premier-league,"Regular Season - 20","Crystal Palace","Chelsea",0.3068,0.2829,0.4104,1.28,1.5,https://theopenmodel.com/match/crystal-palace-vs-chelsea-2027-01-06/
+2027-01-06T19:30:00+00:00,premier-league,"Regular Season - 20","Ipswich","Coventry",0.3658,0.2849,0.3493,1.41,1.37,https://theopenmodel.com/match/ipswich-vs-coventry-2027-01-06/
+2027-01-06T19:45:00+00:00,serie-a,"Regular Season - 18","Lazio","Inter",0.3176,0.2837,0.3988,1.3,1.48,https://theopenmodel.com/match/lazio-vs-inter-2027-01-06/
+2027-01-06T20:15:00+00:00,premier-league,"Regular Season - 20","Leeds","Man City",0.2821,0.2802,0.4377,1.22,1.56,https://theopenmodel.com/match/leeds-vs-man-city-2027-01-06/
+2027-01-07T17:30:00+00:00,serie-a,"Regular Season - 18","Sassuolo","Udinese",0.4082,0.283,0.3087,1.5,1.28,https://theopenmodel.com/match/sassuolo-vs-udinese-2027-01-07/
+2027-01-07T19:45:00+00:00,serie-a,"Regular Season - 18","Napoli","Cagliari",0.6278,0.2358,0.1364,1.96,0.82,https://theopenmodel.com/match/napoli-vs-cagliari-2027-01-07/
+2027-01-07T20:00:00+00:00,premier-league,"Regular Season - 20","Man United","Newcastle",0.3458,0.2848,0.3693,1.36,1.42,https://theopenmodel.com/match/man-united-vs-newcastle-2027-01-07/
+2027-01-08T19:30:00+00:00,bundesliga,"Regular Season - 15","Dortmund","Mainz",0.6551,0.2258,0.1191,2.02,0.76,https://theopenmodel.com/match/dortmund-vs-mainz-2027-01-08/
+2027-01-08T20:00:00+00:00,la-liga,"Regular Season - 19","Elche","Getafe",0.4053,0.2832,0.3114,1.49,1.29,https://theopenmodel.com/match/elche-vs-getafe-2027-01-08/
+2027-01-09T13:00:00+00:00,la-liga,"Regular Season - 19","Atletico","Santander",0.7308,0.1935,0.0757,2.19,0.59,https://theopenmodel.com/match/atletico-vs-santander-2027-01-09/
+2027-01-09T14:00:00+00:00,serie-a,"Regular Season - 19","Monza","Frosinone",0.3563,0.2849,0.3587,1.39,1.39,https://theopenmodel.com/match/monza-vs-frosinone-2027-01-09/
 2027-01-09T14:30:00+00:00,bundesliga,"Regular Season - 15","Hoffenheim","Elversberg",0.5401,0.2617,0.1982,1.78,1.01,https://theopenmodel.com/match/hoffenheim-vs-elversberg-2027-01-09/
 2027-01-09T14:30:00+00:00,bundesliga,"Regular Season - 15","Frankfurt","Schalke",0.5806,0.2509,0.1685,1.86,0.92,https://theopenmodel.com/match/frankfurt-vs-schalke-2027-01-09/
 2027-01-09T14:30:00+00:00,bundesliga,"Regular Season - 15","Stuttgart","Augsburg",0.4624,0.277,0.2606,1.61,1.17,https://theopenmodel.com/match/stuttgart-vs-augsburg-2027-01-09/
-2027-01-09T14:30:00+00:00,bundesliga,"Regular Season - 15","Hamburg","Leverkusen",0.1616,0.2479,0.5905,0.9,1.88,https://theopenmodel.com/match/hamburg-vs-leverkusen-2027-01-09/
 2027-01-09T14:30:00+00:00,bundesliga,"Regular Season - 15","Paderborn","RB Leipzig",0.1768,0.2542,0.569,0.95,1.84,https://theopenmodel.com/match/paderborn-vs-rb-leipzig-2027-01-09/
 2027-01-09T14:30:00+00:00,bundesliga,"Regular Season - 15","Koeln","Freiburg",0.2241,0.2692,0.5067,1.07,1.71,https://theopenmodel.com/match/koeln-vs-freiburg-2027-01-09/
-2027-01-10T16:00:00+00:00,la-liga,"Regular Season - 19","Atletico","Santander",0.7308,0.1935,0.0757,2.19,0.59,https://theopenmodel.com/match/atletico-vs-santander-2027-01-10/
-2027-01-10T16:00:00+00:00,la-liga,"Regular Season - 19","Bilbao","Villarreal",0.3563,0.2849,0.3587,1.39,1.39,https://theopenmodel.com/match/bilbao-vs-villarreal-2027-01-10/
-2027-01-10T16:00:00+00:00,la-liga,"Regular Season - 19","Valencia","Malaga",0.6109,0.2415,0.1476,1.92,0.86,https://theopenmodel.com/match/valencia-vs-malaga-2027-01-10/
-2027-01-10T16:00:00+00:00,la-liga,"Regular Season - 19","Sevilla","Celta",0.4695,0.2759,0.2546,1.63,1.15,https://theopenmodel.com/match/sevilla-vs-celta-2027-01-10/
-2027-01-10T16:00:00+00:00,la-liga,"Regular Season - 19","Espanyol","Betis",0.2901,0.2812,0.4287,1.24,1.54,https://theopenmodel.com/match/espanyol-vs-betis-2027-01-10/
-2027-01-10T16:00:00+00:00,la-liga,"Regular Season - 19","Real Madrid","Levante",0.8187,0.1465,0.0348,2.41,0.38,https://theopenmodel.com/match/real-madrid-vs-levante-2027-01-10/
-2027-01-10T16:00:00+00:00,la-liga,"Regular Season - 19","Alaves","Sociedad",0.4329,0.2808,0.2863,1.55,1.23,https://theopenmodel.com/match/alaves-vs-sociedad-2027-01-10/
-2027-01-10T16:00:00+00:00,la-liga,"Regular Season - 19","Depor","Rayo Vallecano",0.3189,0.2838,0.3974,1.3,1.48,https://theopenmodel.com/match/depor-vs-rayo-vallecano-2027-01-10/
-2027-01-10T16:00:00+00:00,la-liga,"Regular Season - 19","Osasuna","Barcelona",0.059,0.177,0.7641,0.51,2.27,https://theopenmodel.com/match/osasuna-vs-barcelona-2027-01-10/
-2027-01-10T16:00:00+00:00,la-liga,"Regular Season - 19","Elche","Getafe",0.4053,0.2832,0.3114,1.49,1.29,https://theopenmodel.com/match/elche-vs-getafe-2027-01-10/
-2027-01-10T17:30:00+00:00,serie-a,"Regular Season - 19","Cagliari","Sassuolo",0.4011,0.2835,0.3154,1.49,1.3,https://theopenmodel.com/match/cagliari-vs-sassuolo-2027-01-10/
-2027-01-10T17:30:00+00:00,serie-a,"Regular Season - 19","Udinese","Napoli",0.2357,0.272,0.4923,1.1,1.68,https://theopenmodel.com/match/udinese-vs-napoli-2027-01-10/
-2027-01-10T17:30:00+00:00,serie-a,"Regular Season - 19","Roma","Milan",0.4253,0.2815,0.2931,1.54,1.24,https://theopenmodel.com/match/roma-vs-milan-2027-01-10/
-2027-01-10T17:30:00+00:00,serie-a,"Regular Season - 19","Bologna","Genoa",0.5779,0.2517,0.1704,1.85,0.93,https://theopenmodel.com/match/bologna-vs-genoa-2027-01-10/
-2027-01-10T17:30:00+00:00,serie-a,"Regular Season - 19","Fiorentina","Lecce",0.4801,0.2742,0.2457,1.65,1.13,https://theopenmodel.com/match/fiorentina-vs-lecce-2027-01-10/
-2027-01-10T17:30:00+00:00,serie-a,"Regular Season - 19","Torino","Atalanta",0.2917,0.2814,0.4269,1.24,1.54,https://theopenmodel.com/match/torino-vs-atalanta-2027-01-10/
-2027-01-10T17:30:00+00:00,serie-a,"Regular Season - 19","Inter","Juventus",0.5785,0.2515,0.17,1.86,0.93,https://theopenmodel.com/match/inter-vs-juventus-2027-01-10/
-2027-01-10T17:30:00+00:00,serie-a,"Regular Season - 19","Parma","Venezia",0.4235,0.2817,0.2948,1.53,1.25,https://theopenmodel.com/match/parma-vs-venezia-2027-01-10/
-2027-01-10T17:30:00+00:00,serie-a,"Regular Season - 19","Como","Lazio",0.3839,0.2844,0.3317,1.45,1.33,https://theopenmodel.com/match/como-vs-lazio-2027-01-10/
-2027-01-10T17:30:00+00:00,serie-a,"Regular Season - 19","Monza","Frosinone",0.3563,0.2849,0.3587,1.39,1.39,https://theopenmodel.com/match/monza-vs-frosinone-2027-01-10/
-2027-01-12T19:30:00+00:00,bundesliga,"Regular Season - 16","Bayern","Leverkusen",0.5823,0.2504,0.1673,1.86,0.92,https://theopenmodel.com/match/bayern-vs-leverkusen-2027-01-12/
-2027-01-12T19:30:00+00:00,bundesliga,"Regular Season - 16","Freiburg","Hamburg",0.646,0.2292,0.1248,2,0.78,https://theopenmodel.com/match/freiburg-vs-hamburg-2027-01-12/
+2027-01-09T15:15:00+00:00,la-liga,"Regular Season - 19","Depor","Rayo Vallecano",0.3189,0.2838,0.3974,1.3,1.48,https://theopenmodel.com/match/depor-vs-rayo-vallecano-2027-01-09/
+2027-01-09T17:00:00+00:00,serie-a,"Regular Season - 19","Roma","Milan",0.4253,0.2815,0.2931,1.54,1.24,https://theopenmodel.com/match/roma-vs-milan-2027-01-09/
+2027-01-09T17:30:00+00:00,bundesliga,"Regular Season - 15","Gladbach","Bayern",0.0566,0.1743,0.7691,0.5,2.28,https://theopenmodel.com/match/gladbach-vs-bayern-2027-01-09/
+2027-01-09T19:45:00+00:00,serie-a,"Regular Season - 19","Bologna","Genoa",0.5779,0.2517,0.1704,1.85,0.93,https://theopenmodel.com/match/bologna-vs-genoa-2027-01-09/
+2027-01-09T20:00:00+00:00,la-liga,"Regular Season - 19","Real Madrid","Levante",0.8187,0.1465,0.0348,2.41,0.38,https://theopenmodel.com/match/real-madrid-vs-levante-2027-01-09/
+2027-01-10T11:30:00+00:00,serie-a,"Regular Season - 19","Como","Lazio",0.3839,0.2844,0.3317,1.45,1.33,https://theopenmodel.com/match/como-vs-lazio-2027-01-10/
+2027-01-10T13:00:00+00:00,la-liga,"Regular Season - 19","Alaves","Sociedad",0.4329,0.2808,0.2863,1.55,1.23,https://theopenmodel.com/match/alaves-vs-sociedad-2027-01-10/
+2027-01-10T14:00:00+00:00,serie-a,"Regular Season - 19","Fiorentina","Lecce",0.4801,0.2742,0.2457,1.65,1.13,https://theopenmodel.com/match/fiorentina-vs-lecce-2027-01-10/
+2027-01-10T14:00:00+00:00,serie-a,"Regular Season - 19","Parma","Venezia",0.4235,0.2817,0.2948,1.53,1.25,https://theopenmodel.com/match/parma-vs-venezia-2027-01-10/
+2027-01-10T14:30:00+00:00,bundesliga,"Regular Season - 15","Werder","Union Berlin",0.5259,0.2651,0.209,1.75,1.04,https://theopenmodel.com/match/werder-vs-union-berlin-2027-01-10/
+2027-01-10T15:15:00+00:00,la-liga,"Regular Season - 19","Valencia","Malaga",0.6109,0.2415,0.1476,1.92,0.86,https://theopenmodel.com/match/valencia-vs-malaga-2027-01-10/
+2027-01-10T15:15:00+00:00,la-liga,"Regular Season - 19","Espanyol","Betis",0.2901,0.2812,0.4287,1.24,1.54,https://theopenmodel.com/match/espanyol-vs-betis-2027-01-10/
+2027-01-10T16:30:00+00:00,bundesliga,"Regular Season - 15","Hamburg","Leverkusen",0.1616,0.2479,0.5905,0.9,1.88,https://theopenmodel.com/match/hamburg-vs-leverkusen-2027-01-10/
+2027-01-10T17:00:00+00:00,serie-a,"Regular Season - 19","Torino","Atalanta",0.2917,0.2814,0.4269,1.24,1.54,https://theopenmodel.com/match/torino-vs-atalanta-2027-01-10/
+2027-01-10T17:30:00+00:00,la-liga,"Regular Season - 19","Bilbao","Villarreal",0.3563,0.2849,0.3587,1.39,1.39,https://theopenmodel.com/match/bilbao-vs-villarreal-2027-01-10/
+2027-01-10T19:45:00+00:00,serie-a,"Regular Season - 19","Inter","Juventus",0.5785,0.2515,0.17,1.86,0.93,https://theopenmodel.com/match/inter-vs-juventus-2027-01-10/
+2027-01-10T20:00:00+00:00,la-liga,"Regular Season - 19","Osasuna","Barcelona",0.059,0.177,0.7641,0.51,2.27,https://theopenmodel.com/match/osasuna-vs-barcelona-2027-01-10/
+2027-01-11T17:30:00+00:00,serie-a,"Regular Season - 19","Cagliari","Sassuolo",0.4011,0.2835,0.3154,1.49,1.3,https://theopenmodel.com/match/cagliari-vs-sassuolo-2027-01-11/
+2027-01-11T19:45:00+00:00,serie-a,"Regular Season - 19","Udinese","Napoli",0.2357,0.272,0.4923,1.1,1.68,https://theopenmodel.com/match/udinese-vs-napoli-2027-01-11/
+2027-01-11T20:00:00+00:00,la-liga,"Regular Season - 19","Sevilla","Celta",0.4695,0.2759,0.2546,1.63,1.15,https://theopenmodel.com/match/sevilla-vs-celta-2027-01-11/
+2027-01-12T17:30:00+00:00,bundesliga,"Regular Season - 16","RB Leipzig","Stuttgart",0.4671,0.2763,0.2567,1.62,1.16,https://theopenmodel.com/match/rb-leipzig-vs-stuttgart-2027-01-12/
 2027-01-12T19:30:00+00:00,bundesliga,"Regular Season - 16","Mainz","Hoffenheim",0.3524,0.2849,0.3627,1.38,1.4,https://theopenmodel.com/match/mainz-vs-hoffenheim-2027-01-12/
 2027-01-12T19:30:00+00:00,bundesliga,"Regular Season - 16","Augsburg","Gladbach",0.548,0.2598,0.1922,1.79,0.99,https://theopenmodel.com/match/augsburg-vs-gladbach-2027-01-12/
-2027-01-12T19:30:00+00:00,bundesliga,"Regular Season - 16","RB Leipzig","Stuttgart",0.4671,0.2763,0.2567,1.62,1.16,https://theopenmodel.com/match/rb-leipzig-vs-stuttgart-2027-01-12/
-2027-01-12T19:30:00+00:00,bundesliga,"Regular Season - 16","Schalke","Werder",0.298,0.2821,0.4199,1.26,1.53,https://theopenmodel.com/match/schalke-vs-werder-2027-01-12/
-2027-01-12T19:30:00+00:00,bundesliga,"Regular Season - 16","Union Berlin","Paderborn",0.4219,0.2819,0.2962,1.53,1.25,https://theopenmodel.com/match/union-berlin-vs-paderborn-2027-01-12/
 2027-01-12T19:30:00+00:00,bundesliga,"Regular Season - 16","Koeln","Dortmund",0.1669,0.2502,0.5829,0.92,1.87,https://theopenmodel.com/match/koeln-vs-dortmund-2027-01-12/
-2027-01-12T19:30:00+00:00,bundesliga,"Regular Season - 16","Elversberg","Frankfurt",0.3175,0.2837,0.3989,1.3,1.48,https://theopenmodel.com/match/elversberg-vs-frankfurt-2027-01-12/
-2027-01-16T14:30:00+00:00,bundesliga,"Regular Season - 17","Werder","Elversberg",0.4711,0.2757,0.2532,1.63,1.15,https://theopenmodel.com/match/werder-vs-elversberg-2027-01-16/
+2027-01-13T17:30:00+00:00,bundesliga,"Regular Season - 16","Elversberg","Frankfurt",0.3175,0.2837,0.3989,1.3,1.48,https://theopenmodel.com/match/elversberg-vs-frankfurt-2027-01-13/
+2027-01-13T19:30:00+00:00,bundesliga,"Regular Season - 16","Bayern","Leverkusen",0.5823,0.2504,0.1673,1.86,0.92,https://theopenmodel.com/match/bayern-vs-leverkusen-2027-01-13/
+2027-01-13T19:30:00+00:00,bundesliga,"Regular Season - 16","Freiburg","Hamburg",0.646,0.2292,0.1248,2,0.78,https://theopenmodel.com/match/freiburg-vs-hamburg-2027-01-13/
+2027-01-13T19:30:00+00:00,bundesliga,"Regular Season - 16","Union Berlin","Paderborn",0.4219,0.2819,0.2962,1.53,1.25,https://theopenmodel.com/match/union-berlin-vs-paderborn-2027-01-13/
+2027-01-14T19:30:00+00:00,bundesliga,"Regular Season - 16","Schalke","Werder",0.298,0.2821,0.4199,1.26,1.53,https://theopenmodel.com/match/schalke-vs-werder-2027-01-14/
+2027-01-15T17:30:00+00:00,serie-a,"Regular Season - 20","Parma","Inter",0.0826,0.1995,0.7179,0.62,2.16,https://theopenmodel.com/match/parma-vs-inter-2027-01-15/
+2027-01-15T19:30:00+00:00,bundesliga,"Regular Season - 17","Stuttgart","Mainz",0.5073,0.2691,0.2236,1.71,1.07,https://theopenmodel.com/match/stuttgart-vs-mainz-2027-01-15/
+2027-01-15T19:45:00+00:00,serie-a,"Regular Season - 20","Atalanta","Roma",0.3178,0.2837,0.3985,1.3,1.48,https://theopenmodel.com/match/atalanta-vs-roma-2027-01-15/
+2027-01-15T19:45:00+00:00,ligue-1,"Regular Season - 16","Marseille","Lille",0.448,0.279,0.273,1.58,1.2,https://theopenmodel.com/match/marseille-vs-lille-2027-01-15/
+2027-01-16T12:30:00+00:00,premier-league,"Regular Season - 21","Coventry","Everton",0.2784,0.2797,0.4418,1.21,1.57,https://theopenmodel.com/match/coventry-vs-everton-2027-01-16/
+2027-01-16T14:00:00+00:00,serie-a,"Regular Season - 20","Cagliari","Como",0.1784,0.2548,0.5668,0.95,1.83,https://theopenmodel.com/match/cagliari-vs-como-2027-01-16/
 2027-01-16T14:30:00+00:00,bundesliga,"Regular Season - 17","Gladbach","Union Berlin",0.4412,0.2798,0.2789,1.57,1.21,https://theopenmodel.com/match/gladbach-vs-union-berlin-2027-01-16/
 2027-01-16T14:30:00+00:00,bundesliga,"Regular Season - 17","Dortmund","Freiburg",0.4896,0.2725,0.2379,1.67,1.11,https://theopenmodel.com/match/dortmund-vs-freiburg-2027-01-16/
 2027-01-16T14:30:00+00:00,bundesliga,"Regular Season - 17","Hoffenheim","RB Leipzig",0.3343,0.2845,0.3812,1.34,1.44,https://theopenmodel.com/match/hoffenheim-vs-rb-leipzig-2027-01-16/
-2027-01-16T14:30:00+00:00,bundesliga,"Regular Season - 17","Leverkusen","Schalke",0.7578,0.1802,0.062,2.25,0.53,https://theopenmodel.com/match/leverkusen-vs-schalke-2027-01-16/
-2027-01-16T14:30:00+00:00,bundesliga,"Regular Season - 17","Frankfurt","Bayern",0.121,0.227,0.652,0.77,2.01,https://theopenmodel.com/match/frankfurt-vs-bayern-2027-01-16/
-2027-01-16T14:30:00+00:00,bundesliga,"Regular Season - 17","Stuttgart","Mainz",0.5073,0.2691,0.2236,1.71,1.07,https://theopenmodel.com/match/stuttgart-vs-mainz-2027-01-16/
 2027-01-16T14:30:00+00:00,bundesliga,"Regular Season - 17","Hamburg","Augsburg",0.3084,0.283,0.4086,1.28,1.5,https://theopenmodel.com/match/hamburg-vs-augsburg-2027-01-16/
 2027-01-16T14:30:00+00:00,bundesliga,"Regular Season - 17","Paderborn","Koeln",0.3356,0.2846,0.3798,1.34,1.44,https://theopenmodel.com/match/paderborn-vs-koeln-2027-01-16/
 2027-01-16T15:00:00+00:00,premier-league,"Regular Season - 21","Newcastle","Fulham",0.5228,0.2658,0.2114,1.74,1.04,https://theopenmodel.com/match/newcastle-vs-fulham-2027-01-16/
-2027-01-16T15:00:00+00:00,premier-league,"Regular Season - 21","Bournemouth","Ipswich",0.6944,0.2099,0.0957,2.11,0.68,https://theopenmodel.com/match/bournemouth-vs-ipswich-2027-01-16/
 2027-01-16T15:00:00+00:00,premier-league,"Regular Season - 21","Liverpool","Crystal Palace",0.6414,0.2309,0.1277,1.99,0.79,https://theopenmodel.com/match/liverpool-vs-crystal-palace-2027-01-16/
-2027-01-16T15:00:00+00:00,premier-league,"Regular Season - 21","Tottenham","Leeds",0.3324,0.2844,0.3832,1.33,1.45,https://theopenmodel.com/match/tottenham-vs-leeds-2027-01-16/
 2027-01-16T15:00:00+00:00,premier-league,"Regular Season - 21","Chelsea","Sunderland",0.5467,0.2601,0.1932,1.79,0.99,https://theopenmodel.com/match/chelsea-vs-sunderland-2027-01-16/
 2027-01-16T15:00:00+00:00,premier-league,"Regular Season - 21","Man City","Forest",0.6182,0.2391,0.1428,1.94,0.84,https://theopenmodel.com/match/man-city-vs-forest-2027-01-16/
-2027-01-16T15:00:00+00:00,premier-league,"Regular Season - 21","Brentford","Brighton",0.3907,0.2841,0.3252,1.46,1.32,https://theopenmodel.com/match/brentford-vs-brighton-2027-01-16/
 2027-01-16T15:00:00+00:00,premier-league,"Regular Season - 21","Hull","Arsenal",0.0618,0.18,0.7582,0.53,2.25,https://theopenmodel.com/match/hull-vs-arsenal-2027-01-16/
-2027-01-16T15:00:00+00:00,premier-league,"Regular Season - 21","Aston Villa","Man United",0.5533,0.2584,0.1883,1.8,0.98,https://theopenmodel.com/match/aston-villa-vs-man-united-2027-01-16/
-2027-01-16T15:00:00+00:00,premier-league,"Regular Season - 21","Coventry","Everton",0.2784,0.2797,0.4418,1.21,1.57,https://theopenmodel.com/match/coventry-vs-everton-2027-01-16/
-2027-01-16T16:00:00+00:00,ligue-1,"Regular Season - 16","Angers","Paris SG",0.028,0.1358,0.8362,0.33,2.45,https://theopenmodel.com/match/angers-vs-paris-sg-2027-01-16/
-2027-01-16T16:00:00+00:00,ligue-1,"Regular Season - 16","Lyon","Lorient",0.4786,0.2744,0.247,1.65,1.13,https://theopenmodel.com/match/lyon-vs-lorient-2027-01-16/
-2027-01-16T16:00:00+00:00,ligue-1,"Regular Season - 16","Marseille","Lille",0.448,0.279,0.273,1.58,1.2,https://theopenmodel.com/match/marseille-vs-lille-2027-01-16/
-2027-01-16T16:00:00+00:00,ligue-1,"Regular Season - 16","Nice","Le Havre",0.5301,0.2641,0.2058,1.76,1.03,https://theopenmodel.com/match/nice-vs-le-havre-2027-01-16/
-2027-01-16T16:00:00+00:00,ligue-1,"Regular Season - 16","Monaco","Brest",0.5019,0.2702,0.2279,1.7,1.08,https://theopenmodel.com/match/monaco-vs-brest-2027-01-16/
-2027-01-16T16:00:00+00:00,ligue-1,"Regular Season - 16","Rennes","Lens",0.3899,0.2842,0.3259,1.46,1.32,https://theopenmodel.com/match/rennes-vs-lens-2027-01-16/
-2027-01-16T16:00:00+00:00,ligue-1,"Regular Season - 16","Strasbourg","Le Mans",0.5615,0.2563,0.1823,1.82,0.96,https://theopenmodel.com/match/strasbourg-vs-le-mans-2027-01-16/
-2027-01-16T16:00:00+00:00,ligue-1,"Regular Season - 16","Auxerre","Troyes",0.4902,0.2724,0.2374,1.67,1.11,https://theopenmodel.com/match/auxerre-vs-troyes-2027-01-16/
-2027-01-16T16:00:00+00:00,ligue-1,"Regular Season - 16","Paris FC","Toulouse",0.4277,0.2813,0.291,1.54,1.24,https://theopenmodel.com/match/paris-fc-vs-toulouse-2027-01-16/
+2027-01-16T16:15:00+00:00,ligue-1,"Regular Season - 16","Angers","Paris SG",0.028,0.1358,0.8362,0.33,2.45,https://theopenmodel.com/match/angers-vs-paris-sg-2027-01-16/
+2027-01-16T17:00:00+00:00,serie-a,"Regular Season - 20","Lazio","Bologna",0.5223,0.2659,0.2118,1.74,1.04,https://theopenmodel.com/match/lazio-vs-bologna-2027-01-16/
+2027-01-16T17:30:00+00:00,premier-league,"Regular Season - 21","Aston Villa","Man United",0.5533,0.2584,0.1883,1.8,0.98,https://theopenmodel.com/match/aston-villa-vs-man-united-2027-01-16/
+2027-01-16T17:30:00+00:00,bundesliga,"Regular Season - 17","Frankfurt","Bayern",0.121,0.227,0.652,0.77,2.01,https://theopenmodel.com/match/frankfurt-vs-bayern-2027-01-16/
+2027-01-16T19:45:00+00:00,serie-a,"Regular Season - 20","Napoli","Fiorentina",0.5985,0.2455,0.1561,1.9,0.88,https://theopenmodel.com/match/napoli-vs-fiorentina-2027-01-16/
+2027-01-16T19:45:00+00:00,ligue-1,"Regular Season - 16","Nice","Le Havre",0.5301,0.2641,0.2058,1.76,1.03,https://theopenmodel.com/match/nice-vs-le-havre-2027-01-16/
+2027-01-16T19:45:00+00:00,ligue-1,"Regular Season - 16","Rennes","Lens",0.3899,0.2842,0.3259,1.46,1.32,https://theopenmodel.com/match/rennes-vs-lens-2027-01-16/
+2027-01-16T19:45:00+00:00,ligue-1,"Regular Season - 16","Strasbourg","Le Mans",0.5615,0.2563,0.1823,1.82,0.96,https://theopenmodel.com/match/strasbourg-vs-le-mans-2027-01-16/
+2027-01-16T19:45:00+00:00,ligue-1,"Regular Season - 16","Auxerre","Troyes",0.4902,0.2724,0.2374,1.67,1.11,https://theopenmodel.com/match/auxerre-vs-troyes-2027-01-16/
+2027-01-17T11:30:00+00:00,serie-a,"Regular Season - 20","Lecce","Udinese",0.3601,0.2849,0.355,1.4,1.39,https://theopenmodel.com/match/lecce-vs-udinese-2027-01-17/
+2027-01-17T14:00:00+00:00,premier-league,"Regular Season - 21","Bournemouth","Ipswich",0.6944,0.2099,0.0957,2.11,0.68,https://theopenmodel.com/match/bournemouth-vs-ipswich-2027-01-17/
+2027-01-17T14:00:00+00:00,serie-a,"Regular Season - 20","Sassuolo","Monza",0.4002,0.2836,0.3163,1.48,1.3,https://theopenmodel.com/match/sassuolo-vs-monza-2027-01-17/
+2027-01-17T14:00:00+00:00,ligue-1,"Regular Season - 16","Paris FC","Toulouse",0.4277,0.2813,0.291,1.54,1.24,https://theopenmodel.com/match/paris-fc-vs-toulouse-2027-01-17/
+2027-01-17T14:30:00+00:00,bundesliga,"Regular Season - 17","Werder","Elversberg",0.4711,0.2757,0.2532,1.63,1.15,https://theopenmodel.com/match/werder-vs-elversberg-2027-01-17/
 2027-01-17T16:00:00+00:00,la-liga,"Regular Season - 20","Barcelona","Elche",0.8555,0.1219,0.0226,2.56,0.3,https://theopenmodel.com/match/barcelona-vs-elche-2027-01-17/
 2027-01-17T16:00:00+00:00,la-liga,"Regular Season - 20","Atletico","Sociedad",0.6607,0.2237,0.1156,2.03,0.75,https://theopenmodel.com/match/atletico-vs-sociedad-2027-01-17/
 2027-01-17T16:00:00+00:00,la-liga,"Regular Season - 20","Villarreal","Alaves",0.5332,0.2634,0.2034,1.76,1.02,https://theopenmodel.com/match/villarreal-vs-alaves-2027-01-17/
@@ -896,44 +899,43 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2027-01-17T16:00:00+00:00,la-liga,"Regular Season - 20","Getafe","Bilbao",0.2791,0.2798,0.441,1.21,1.57,https://theopenmodel.com/match/getafe-vs-bilbao-2027-01-17/
 2027-01-17T16:00:00+00:00,la-liga,"Regular Season - 20","Rayo Vallecano","Sevilla",0.3802,0.2846,0.3353,1.44,1.34,https://theopenmodel.com/match/rayo-vallecano-vs-sevilla-2027-01-17/
 2027-01-17T16:00:00+00:00,la-liga,"Regular Season - 20","Santander","Osasuna",0.3891,0.2842,0.3267,1.46,1.32,https://theopenmodel.com/match/santander-vs-osasuna-2027-01-17/
-2027-01-17T17:30:00+00:00,serie-a,"Regular Season - 20","Lazio","Bologna",0.5223,0.2659,0.2118,1.74,1.04,https://theopenmodel.com/match/lazio-vs-bologna-2027-01-17/
-2027-01-17T17:30:00+00:00,serie-a,"Regular Season - 20","Sassuolo","Monza",0.4002,0.2836,0.3163,1.48,1.3,https://theopenmodel.com/match/sassuolo-vs-monza-2027-01-17/
-2027-01-17T17:30:00+00:00,serie-a,"Regular Season - 20","Milan","Torino",0.6326,0.2341,0.1333,1.97,0.81,https://theopenmodel.com/match/milan-vs-torino-2027-01-17/
-2027-01-17T17:30:00+00:00,serie-a,"Regular Season - 20","Cagliari","Como",0.1784,0.2548,0.5668,0.95,1.83,https://theopenmodel.com/match/cagliari-vs-como-2027-01-17/
-2027-01-17T17:30:00+00:00,serie-a,"Regular Season - 20","Napoli","Fiorentina",0.5985,0.2455,0.1561,1.9,0.88,https://theopenmodel.com/match/napoli-vs-fiorentina-2027-01-17/
-2027-01-17T17:30:00+00:00,serie-a,"Regular Season - 20","Juventus","Genoa",0.6225,0.2376,0.1399,1.95,0.83,https://theopenmodel.com/match/juventus-vs-genoa-2027-01-17/
-2027-01-17T17:30:00+00:00,serie-a,"Regular Season - 20","Atalanta","Roma",0.3178,0.2837,0.3985,1.3,1.48,https://theopenmodel.com/match/atalanta-vs-roma-2027-01-17/
-2027-01-17T17:30:00+00:00,serie-a,"Regular Season - 20","Venezia","Frosinone",0.2993,0.2822,0.4185,1.26,1.52,https://theopenmodel.com/match/venezia-vs-frosinone-2027-01-17/
-2027-01-17T17:30:00+00:00,serie-a,"Regular Season - 20","Parma","Inter",0.0826,0.1995,0.7179,0.62,2.16,https://theopenmodel.com/match/parma-vs-inter-2027-01-17/
-2027-01-17T17:30:00+00:00,serie-a,"Regular Season - 20","Lecce","Udinese",0.3601,0.2849,0.355,1.4,1.39,https://theopenmodel.com/match/lecce-vs-udinese-2027-01-17/
-2027-01-23T14:30:00+00:00,bundesliga,"Regular Season - 18","Werder","Freiburg",0.2556,0.2761,0.4683,1.15,1.63,https://theopenmodel.com/match/werder-vs-freiburg-2027-01-23/
+2027-01-17T16:15:00+00:00,ligue-1,"Regular Season - 16","Monaco","Brest",0.5019,0.2702,0.2279,1.7,1.08,https://theopenmodel.com/match/monaco-vs-brest-2027-01-17/
+2027-01-17T16:30:00+00:00,premier-league,"Regular Season - 21","Tottenham","Leeds",0.3324,0.2844,0.3832,1.33,1.45,https://theopenmodel.com/match/tottenham-vs-leeds-2027-01-17/
+2027-01-17T16:30:00+00:00,bundesliga,"Regular Season - 17","Leverkusen","Schalke",0.7578,0.1802,0.062,2.25,0.53,https://theopenmodel.com/match/leverkusen-vs-schalke-2027-01-17/
+2027-01-17T17:00:00+00:00,serie-a,"Regular Season - 20","Milan","Torino",0.6326,0.2341,0.1333,1.97,0.81,https://theopenmodel.com/match/milan-vs-torino-2027-01-17/
+2027-01-17T19:45:00+00:00,serie-a,"Regular Season - 20","Juventus","Genoa",0.6225,0.2376,0.1399,1.95,0.83,https://theopenmodel.com/match/juventus-vs-genoa-2027-01-17/
+2027-01-17T19:45:00+00:00,ligue-1,"Regular Season - 16","Lyon","Lorient",0.4786,0.2744,0.247,1.65,1.13,https://theopenmodel.com/match/lyon-vs-lorient-2027-01-17/
+2027-01-18T19:45:00+00:00,serie-a,"Regular Season - 20","Venezia","Frosinone",0.2993,0.2822,0.4185,1.26,1.52,https://theopenmodel.com/match/venezia-vs-frosinone-2027-01-18/
+2027-01-18T20:00:00+00:00,premier-league,"Regular Season - 21","Brentford","Brighton",0.3907,0.2841,0.3252,1.46,1.32,https://theopenmodel.com/match/brentford-vs-brighton-2027-01-18/
+2027-01-22T19:30:00+00:00,bundesliga,"Regular Season - 18","Werder","Freiburg",0.2556,0.2761,0.4683,1.15,1.63,https://theopenmodel.com/match/werder-vs-freiburg-2027-01-22/
+2027-01-22T19:45:00+00:00,serie-a,"Regular Season - 21","Bologna","Atalanta",0.4111,0.2828,0.3061,1.51,1.28,https://theopenmodel.com/match/bologna-vs-atalanta-2027-01-22/
+2027-01-22T19:45:00+00:00,ligue-1,"Regular Season - 17","Troyes","Monaco",0.195,0.2607,0.5443,1,1.78,https://theopenmodel.com/match/troyes-vs-monaco-2027-01-22/
+2027-01-23T14:00:00+00:00,serie-a,"Regular Season - 21","Fiorentina","Sassuolo",0.4304,0.281,0.2885,1.55,1.23,https://theopenmodel.com/match/fiorentina-vs-sassuolo-2027-01-23/
+2027-01-23T14:00:00+00:00,serie-a,"Regular Season - 21","Lecce","Torino",0.317,0.2836,0.3993,1.3,1.48,https://theopenmodel.com/match/lecce-vs-torino-2027-01-23/
 2027-01-23T14:30:00+00:00,bundesliga,"Regular Season - 18","Gladbach","RB Leipzig",0.2033,0.2634,0.5334,1.02,1.76,https://theopenmodel.com/match/gladbach-vs-rb-leipzig-2027-01-23/
-2027-01-23T14:30:00+00:00,bundesliga,"Regular Season - 18","Hoffenheim","Koeln",0.5208,0.2662,0.2129,1.74,1.05,https://theopenmodel.com/match/hoffenheim-vs-koeln-2027-01-23/
-2027-01-23T14:30:00+00:00,bundesliga,"Regular Season - 18","Leverkusen","Elversberg",0.6991,0.2079,0.093,2.12,0.67,https://theopenmodel.com/match/leverkusen-vs-elversberg-2027-01-23/
-2027-01-23T14:30:00+00:00,bundesliga,"Regular Season - 18","Frankfurt","Union Berlin",0.5699,0.2539,0.1762,1.84,0.94,https://theopenmodel.com/match/frankfurt-vs-union-berlin-2027-01-23/
 2027-01-23T14:30:00+00:00,bundesliga,"Regular Season - 18","Stuttgart","Bayern",0.1559,0.2454,0.5987,0.88,1.9,https://theopenmodel.com/match/stuttgart-vs-bayern-2027-01-23/
 2027-01-23T14:30:00+00:00,bundesliga,"Regular Season - 18","Schalke","Augsburg",0.2548,0.276,0.4692,1.15,1.63,https://theopenmodel.com/match/schalke-vs-augsburg-2027-01-23/
-2027-01-23T14:30:00+00:00,bundesliga,"Regular Season - 18","Hamburg","Dortmund",0.1509,0.2431,0.606,0.87,1.91,https://theopenmodel.com/match/hamburg-vs-dortmund-2027-01-23/
 2027-01-23T14:30:00+00:00,bundesliga,"Regular Season - 18","Paderborn","Mainz",0.2962,0.2819,0.4219,1.25,1.53,https://theopenmodel.com/match/paderborn-vs-mainz-2027-01-23/
-2027-01-23T15:00:00+00:00,premier-league,"Regular Season - 22","Man United","Liverpool",0.2763,0.2794,0.4442,1.21,1.58,https://theopenmodel.com/match/man-united-vs-liverpool-2027-01-23/
 2027-01-23T15:00:00+00:00,premier-league,"Regular Season - 22","Fulham","Aston Villa",0.2506,0.2751,0.4743,1.14,1.64,https://theopenmodel.com/match/fulham-vs-aston-villa-2027-01-23/
-2027-01-23T15:00:00+00:00,premier-league,"Regular Season - 22","Arsenal","Newcastle",0.6652,0.2219,0.1129,2.04,0.74,https://theopenmodel.com/match/arsenal-vs-newcastle-2027-01-23/
-2027-01-23T15:00:00+00:00,premier-league,"Regular Season - 22","Everton","Brentford",0.3095,0.2831,0.4074,1.28,1.5,https://theopenmodel.com/match/everton-vs-brentford-2027-01-23/
-2027-01-23T15:00:00+00:00,premier-league,"Regular Season - 22","Brighton","Man City",0.3226,0.284,0.3934,1.31,1.47,https://theopenmodel.com/match/brighton-vs-man-city-2027-01-23/
-2027-01-23T15:00:00+00:00,premier-league,"Regular Season - 22","Crystal Palace","Tottenham",0.3487,0.2849,0.3664,1.37,1.41,https://theopenmodel.com/match/crystal-palace-vs-tottenham-2027-01-23/
 2027-01-23T15:00:00+00:00,premier-league,"Regular Season - 22","Ipswich","Hull",0.3522,0.2849,0.3628,1.38,1.4,https://theopenmodel.com/match/ipswich-vs-hull-2027-01-23/
-2027-01-23T15:00:00+00:00,premier-league,"Regular Season - 22","Leeds","Chelsea",0.4534,0.2783,0.2683,1.6,1.19,https://theopenmodel.com/match/leeds-vs-chelsea-2027-01-23/
-2027-01-23T15:00:00+00:00,premier-league,"Regular Season - 22","Forest","Bournemouth",0.3518,0.2849,0.3633,1.38,1.4,https://theopenmodel.com/match/forest-vs-bournemouth-2027-01-23/
-2027-01-23T15:00:00+00:00,premier-league,"Regular Season - 22","Sunderland","Coventry",0.475,0.275,0.25,1.64,1.14,https://theopenmodel.com/match/sunderland-vs-coventry-2027-01-23/
-2027-01-23T16:00:00+00:00,ligue-1,"Regular Season - 17","Lille","Paris FC",0.4733,0.2753,0.2514,1.64,1.14,https://theopenmodel.com/match/lille-vs-paris-fc-2027-01-23/
-2027-01-23T16:00:00+00:00,ligue-1,"Regular Season - 17","Paris SG","Auxerre",0.8501,0.1263,0.0236,2.51,0.3,https://theopenmodel.com/match/paris-sg-vs-auxerre-2027-01-23/
-2027-01-23T16:00:00+00:00,ligue-1,"Regular Season - 17","Strasbourg","Lyon",0.3165,0.2836,0.3999,1.3,1.48,https://theopenmodel.com/match/strasbourg-vs-lyon-2027-01-23/
-2027-01-23T16:00:00+00:00,ligue-1,"Regular Season - 17","Toulouse","Nice",0.4653,0.2766,0.2582,1.62,1.16,https://theopenmodel.com/match/toulouse-vs-nice-2027-01-23/
-2027-01-23T16:00:00+00:00,ligue-1,"Regular Season - 17","Lorient","Marseille",0.3208,0.2839,0.3954,1.31,1.47,https://theopenmodel.com/match/lorient-vs-marseille-2027-01-23/
-2027-01-23T16:00:00+00:00,ligue-1,"Regular Season - 17","Troyes","Monaco",0.195,0.2607,0.5443,1,1.78,https://theopenmodel.com/match/troyes-vs-monaco-2027-01-23/
-2027-01-23T16:00:00+00:00,ligue-1,"Regular Season - 17","Le Havre","Rennes",0.2082,0.2648,0.527,1.03,1.75,https://theopenmodel.com/match/le-havre-vs-rennes-2027-01-23/
-2027-01-23T16:00:00+00:00,ligue-1,"Regular Season - 17","Lens","Brest",0.5126,0.268,0.2194,1.72,1.06,https://theopenmodel.com/match/lens-vs-brest-2027-01-23/
-2027-01-23T16:00:00+00:00,ligue-1,"Regular Season - 17","Le Mans","Angers",0.4212,0.2819,0.2969,1.53,1.25,https://theopenmodel.com/match/le-mans-vs-angers-2027-01-23/
+2027-01-23T16:15:00+00:00,ligue-1,"Regular Season - 17","Lille","Paris FC",0.4733,0.2753,0.2514,1.64,1.14,https://theopenmodel.com/match/lille-vs-paris-fc-2027-01-23/
+2027-01-23T17:00:00+00:00,serie-a,"Regular Season - 21","Inter","Venezia",0.8248,0.1428,0.0323,2.42,0.36,https://theopenmodel.com/match/inter-vs-venezia-2027-01-23/
+2027-01-23T17:30:00+00:00,premier-league,"Regular Season - 22","Arsenal","Newcastle",0.6652,0.2219,0.1129,2.04,0.74,https://theopenmodel.com/match/arsenal-vs-newcastle-2027-01-23/
+2027-01-23T17:30:00+00:00,bundesliga,"Regular Season - 18","Hamburg","Dortmund",0.1509,0.2431,0.606,0.87,1.91,https://theopenmodel.com/match/hamburg-vs-dortmund-2027-01-23/
+2027-01-23T19:45:00+00:00,serie-a,"Regular Season - 21","Roma","Udinese",0.6877,0.2127,0.0995,2.09,0.69,https://theopenmodel.com/match/roma-vs-udinese-2027-01-23/
+2027-01-23T19:45:00+00:00,ligue-1,"Regular Season - 17","Paris SG","Auxerre",0.8501,0.1263,0.0236,2.51,0.3,https://theopenmodel.com/match/paris-sg-vs-auxerre-2027-01-23/
+2027-01-23T19:45:00+00:00,ligue-1,"Regular Season - 17","Toulouse","Nice",0.4653,0.2766,0.2582,1.62,1.16,https://theopenmodel.com/match/toulouse-vs-nice-2027-01-23/
+2027-01-23T19:45:00+00:00,ligue-1,"Regular Season - 17","Lens","Brest",0.5126,0.268,0.2194,1.72,1.06,https://theopenmodel.com/match/lens-vs-brest-2027-01-23/
+2027-01-23T19:45:00+00:00,ligue-1,"Regular Season - 17","Le Mans","Angers",0.4212,0.2819,0.2969,1.53,1.25,https://theopenmodel.com/match/le-mans-vs-angers-2027-01-23/
+2027-01-23T20:00:00+00:00,premier-league,"Regular Season - 22","Brighton","Man City",0.3226,0.284,0.3934,1.31,1.47,https://theopenmodel.com/match/brighton-vs-man-city-2027-01-23/
+2027-01-24T11:30:00+00:00,serie-a,"Regular Season - 21","Genoa","Parma",0.4666,0.2764,0.2571,1.62,1.16,https://theopenmodel.com/match/genoa-vs-parma-2027-01-24/
+2027-01-24T14:00:00+00:00,premier-league,"Regular Season - 22","Everton","Brentford",0.3095,0.2831,0.4074,1.28,1.5,https://theopenmodel.com/match/everton-vs-brentford-2027-01-24/
+2027-01-24T14:00:00+00:00,premier-league,"Regular Season - 22","Crystal Palace","Tottenham",0.3487,0.2849,0.3664,1.37,1.41,https://theopenmodel.com/match/crystal-palace-vs-tottenham-2027-01-24/
+2027-01-24T14:00:00+00:00,premier-league,"Regular Season - 22","Forest","Bournemouth",0.3518,0.2849,0.3633,1.38,1.4,https://theopenmodel.com/match/forest-vs-bournemouth-2027-01-24/
+2027-01-24T14:00:00+00:00,premier-league,"Regular Season - 22","Sunderland","Coventry",0.475,0.275,0.25,1.64,1.14,https://theopenmodel.com/match/sunderland-vs-coventry-2027-01-24/
+2027-01-24T14:00:00+00:00,serie-a,"Regular Season - 21","Como","Napoli",0.4687,0.276,0.2552,1.63,1.15,https://theopenmodel.com/match/como-vs-napoli-2027-01-24/
+2027-01-24T14:00:00+00:00,ligue-1,"Regular Season - 17","Le Havre","Rennes",0.2082,0.2648,0.527,1.03,1.75,https://theopenmodel.com/match/le-havre-vs-rennes-2027-01-24/
+2027-01-24T14:30:00+00:00,bundesliga,"Regular Season - 18","Frankfurt","Union Berlin",0.5699,0.2539,0.1762,1.84,0.94,https://theopenmodel.com/match/frankfurt-vs-union-berlin-2027-01-24/
 2027-01-24T16:00:00+00:00,la-liga,"Regular Season - 21","Bilbao","Levante",0.5675,0.2546,0.1779,1.83,0.95,https://theopenmodel.com/match/bilbao-vs-levante-2027-01-24/
 2027-01-24T16:00:00+00:00,la-liga,"Regular Season - 21","Valencia","Sevilla",0.3771,0.2847,0.3383,1.43,1.35,https://theopenmodel.com/match/valencia-vs-sevilla-2027-01-24/
 2027-01-24T16:00:00+00:00,la-liga,"Regular Season - 21","Espanyol","Villarreal",0.2787,0.2798,0.4415,1.21,1.57,https://theopenmodel.com/match/espanyol-vs-villarreal-2027-01-24/
@@ -944,44 +946,37 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2027-01-24T16:00:00+00:00,la-liga,"Regular Season - 21","Sociedad","Malaga",0.6079,0.2424,0.1496,1.92,0.86,https://theopenmodel.com/match/sociedad-vs-malaga-2027-01-24/
 2027-01-24T16:00:00+00:00,la-liga,"Regular Season - 21","Elche","Rayo Vallecano",0.3368,0.2846,0.3786,1.34,1.44,https://theopenmodel.com/match/elche-vs-rayo-vallecano-2027-01-24/
 2027-01-24T16:00:00+00:00,la-liga,"Regular Season - 21","Santander","Celta",0.3554,0.2849,0.3596,1.39,1.4,https://theopenmodel.com/match/santander-vs-celta-2027-01-24/
-2027-01-24T17:30:00+00:00,serie-a,"Regular Season - 21","Genoa","Parma",0.4666,0.2764,0.2571,1.62,1.16,https://theopenmodel.com/match/genoa-vs-parma-2027-01-24/
-2027-01-24T17:30:00+00:00,serie-a,"Regular Season - 21","Juventus","Cagliari",0.6499,0.2278,0.1223,2.01,0.77,https://theopenmodel.com/match/juventus-vs-cagliari-2027-01-24/
-2027-01-24T17:30:00+00:00,serie-a,"Regular Season - 21","Roma","Udinese",0.6877,0.2127,0.0995,2.09,0.69,https://theopenmodel.com/match/roma-vs-udinese-2027-01-24/
-2027-01-24T17:30:00+00:00,serie-a,"Regular Season - 21","Bologna","Atalanta",0.4111,0.2828,0.3061,1.51,1.28,https://theopenmodel.com/match/bologna-vs-atalanta-2027-01-24/
-2027-01-24T17:30:00+00:00,serie-a,"Regular Season - 21","Fiorentina","Sassuolo",0.4304,0.281,0.2885,1.55,1.23,https://theopenmodel.com/match/fiorentina-vs-sassuolo-2027-01-24/
-2027-01-24T17:30:00+00:00,serie-a,"Regular Season - 21","Inter","Venezia",0.8248,0.1428,0.0323,2.42,0.36,https://theopenmodel.com/match/inter-vs-venezia-2027-01-24/
-2027-01-24T17:30:00+00:00,serie-a,"Regular Season - 21","Frosinone","Milan",0.2339,0.2716,0.4945,1.1,1.68,https://theopenmodel.com/match/frosinone-vs-milan-2027-01-24/
-2027-01-24T17:30:00+00:00,serie-a,"Regular Season - 21","Lecce","Torino",0.317,0.2836,0.3993,1.3,1.48,https://theopenmodel.com/match/lecce-vs-torino-2027-01-24/
-2027-01-24T17:30:00+00:00,serie-a,"Regular Season - 21","Como","Napoli",0.4687,0.276,0.2552,1.63,1.15,https://theopenmodel.com/match/como-vs-napoli-2027-01-24/
-2027-01-24T17:30:00+00:00,serie-a,"Regular Season - 21","Monza","Lazio",0.1758,0.2538,0.5704,0.94,1.84,https://theopenmodel.com/match/monza-vs-lazio-2027-01-24/
-2027-01-30T14:30:00+00:00,bundesliga,"Regular Season - 19","Bayern","Schalke",0.8602,0.1181,0.0217,2.6,0.3,https://theopenmodel.com/match/bayern-vs-schalke-2027-01-30/
+2027-01-24T16:15:00+00:00,ligue-1,"Regular Season - 17","Lorient","Marseille",0.3208,0.2839,0.3954,1.31,1.47,https://theopenmodel.com/match/lorient-vs-marseille-2027-01-24/
+2027-01-24T16:30:00+00:00,premier-league,"Regular Season - 22","Man United","Liverpool",0.2763,0.2794,0.4442,1.21,1.58,https://theopenmodel.com/match/man-united-vs-liverpool-2027-01-24/
+2027-01-24T16:30:00+00:00,bundesliga,"Regular Season - 18","Leverkusen","Elversberg",0.6991,0.2079,0.093,2.12,0.67,https://theopenmodel.com/match/leverkusen-vs-elversberg-2027-01-24/
+2027-01-24T17:00:00+00:00,serie-a,"Regular Season - 21","Frosinone","Milan",0.2339,0.2716,0.4945,1.1,1.68,https://theopenmodel.com/match/frosinone-vs-milan-2027-01-24/
+2027-01-24T18:30:00+00:00,bundesliga,"Regular Season - 18","Hoffenheim","Koeln",0.5208,0.2662,0.2129,1.74,1.05,https://theopenmodel.com/match/hoffenheim-vs-koeln-2027-01-24/
+2027-01-24T19:45:00+00:00,serie-a,"Regular Season - 21","Juventus","Cagliari",0.6499,0.2278,0.1223,2.01,0.77,https://theopenmodel.com/match/juventus-vs-cagliari-2027-01-24/
+2027-01-24T19:45:00+00:00,ligue-1,"Regular Season - 17","Strasbourg","Lyon",0.3165,0.2836,0.3999,1.3,1.48,https://theopenmodel.com/match/strasbourg-vs-lyon-2027-01-24/
+2027-01-25T19:45:00+00:00,serie-a,"Regular Season - 21","Monza","Lazio",0.1758,0.2538,0.5704,0.94,1.84,https://theopenmodel.com/match/monza-vs-lazio-2027-01-25/
+2027-01-25T20:00:00+00:00,premier-league,"Regular Season - 22","Leeds","Chelsea",0.4534,0.2783,0.2683,1.6,1.19,https://theopenmodel.com/match/leeds-vs-chelsea-2027-01-25/
+2027-01-29T19:30:00+00:00,bundesliga,"Regular Season - 19","Augsburg","Frankfurt",0.4197,0.2821,0.2982,1.52,1.26,https://theopenmodel.com/match/augsburg-vs-frankfurt-2027-01-29/
+2027-01-29T19:45:00+00:00,ligue-1,"Regular Season - 18","Brest","Strasbourg",0.429,0.2812,0.2898,1.54,1.24,https://theopenmodel.com/match/brest-vs-strasbourg-2027-01-29/
+2027-01-30T12:30:00+00:00,premier-league,"Regular Season - 23","Liverpool","Everton",0.5785,0.2515,0.17,1.86,0.93,https://theopenmodel.com/match/liverpool-vs-everton-2027-01-30/
 2027-01-30T14:30:00+00:00,bundesliga,"Regular Season - 19","Freiburg","Paderborn",0.7012,0.207,0.0918,2.12,0.66,https://theopenmodel.com/match/freiburg-vs-paderborn-2027-01-30/
 2027-01-30T14:30:00+00:00,bundesliga,"Regular Season - 19","Mainz","Hamburg",0.4801,0.2742,0.2457,1.65,1.13,https://theopenmodel.com/match/mainz-vs-hamburg-2027-01-30/
-2027-01-30T14:30:00+00:00,bundesliga,"Regular Season - 19","Dortmund","Hoffenheim",0.5927,0.2473,0.1601,1.89,0.9,https://theopenmodel.com/match/dortmund-vs-hoffenheim-2027-01-30/
-2027-01-30T14:30:00+00:00,bundesliga,"Regular Season - 19","Augsburg","Frankfurt",0.4197,0.2821,0.2982,1.52,1.26,https://theopenmodel.com/match/augsburg-vs-frankfurt-2027-01-30/
 2027-01-30T14:30:00+00:00,bundesliga,"Regular Season - 19","RB Leipzig","Werder",0.5658,0.2551,0.1791,1.83,0.95,https://theopenmodel.com/match/rb-leipzig-vs-werder-2027-01-30/
-2027-01-30T14:30:00+00:00,bundesliga,"Regular Season - 19","Union Berlin","Leverkusen",0.1286,0.2314,0.6399,0.8,1.99,https://theopenmodel.com/match/union-berlin-vs-leverkusen-2027-01-30/
-2027-01-30T14:30:00+00:00,bundesliga,"Regular Season - 19","Koeln","Stuttgart",0.2857,0.2807,0.4336,1.23,1.55,https://theopenmodel.com/match/koeln-vs-stuttgart-2027-01-30/
 2027-01-30T14:30:00+00:00,bundesliga,"Regular Season - 19","Elversberg","Gladbach",0.4407,0.2799,0.2795,1.57,1.21,https://theopenmodel.com/match/elversberg-vs-gladbach-2027-01-30/
 2027-01-30T15:00:00+00:00,premier-league,"Regular Season - 23","Newcastle","Brighton",0.3693,0.2848,0.3458,1.42,1.36,https://theopenmodel.com/match/newcastle-vs-brighton-2027-01-30/
-2027-01-30T15:00:00+00:00,premier-league,"Regular Season - 23","Bournemouth","Fulham",0.5243,0.2654,0.2102,1.74,1.04,https://theopenmodel.com/match/bournemouth-vs-fulham-2027-01-30/
-2027-01-30T15:00:00+00:00,premier-league,"Regular Season - 23","Liverpool","Everton",0.5785,0.2515,0.17,1.86,0.93,https://theopenmodel.com/match/liverpool-vs-everton-2027-01-30/
-2027-01-30T15:00:00+00:00,premier-league,"Regular Season - 23","Tottenham","Sunderland",0.5011,0.2703,0.2286,1.69,1.09,https://theopenmodel.com/match/tottenham-vs-sunderland-2027-01-30/
-2027-01-30T15:00:00+00:00,premier-league,"Regular Season - 23","Chelsea","Forest",0.4378,0.2802,0.282,1.56,1.22,https://theopenmodel.com/match/chelsea-vs-forest-2027-01-30/
-2027-01-30T15:00:00+00:00,premier-league,"Regular Season - 23","Man City","Arsenal",0.3083,0.283,0.4087,1.28,1.5,https://theopenmodel.com/match/man-city-vs-arsenal-2027-01-30/
-2027-01-30T15:00:00+00:00,premier-league,"Regular Season - 23","Brentford","Man United",0.5067,0.2692,0.2241,1.71,1.07,https://theopenmodel.com/match/brentford-vs-man-united-2027-01-30/
-2027-01-30T15:00:00+00:00,premier-league,"Regular Season - 23","Hull","Crystal Palace",0.3496,0.2849,0.3655,1.37,1.41,https://theopenmodel.com/match/hull-vs-crystal-palace-2027-01-30/
 2027-01-30T15:00:00+00:00,premier-league,"Regular Season - 23","Aston Villa","Ipswich",0.7549,0.1817,0.0635,2.25,0.54,https://theopenmodel.com/match/aston-villa-vs-ipswich-2027-01-30/
-2027-01-30T15:00:00+00:00,premier-league,"Regular Season - 23","Coventry","Leeds",0.2051,0.2639,0.531,1.02,1.76,https://theopenmodel.com/match/coventry-vs-leeds-2027-01-30/
-2027-01-30T16:00:00+00:00,ligue-1,"Regular Season - 18","Angers","Le Havre",0.4,0.2836,0.3164,1.48,1.3,https://theopenmodel.com/match/angers-vs-le-havre-2027-01-30/
-2027-01-30T16:00:00+00:00,ligue-1,"Regular Season - 18","Lyon","Lille",0.4155,0.2824,0.302,1.52,1.27,https://theopenmodel.com/match/lyon-vs-lille-2027-01-30/
-2027-01-30T16:00:00+00:00,ligue-1,"Regular Season - 18","Marseille","Troyes",0.6896,0.2119,0.0984,2.09,0.69,https://theopenmodel.com/match/marseille-vs-troyes-2027-01-30/
-2027-01-30T16:00:00+00:00,ligue-1,"Regular Season - 18","Monaco","Paris SG",0.1506,0.2429,0.6065,0.87,1.91,https://theopenmodel.com/match/monaco-vs-paris-sg-2027-01-30/
-2027-01-30T16:00:00+00:00,ligue-1,"Regular Season - 18","Rennes","Lorient",0.4655,0.2765,0.258,1.62,1.16,https://theopenmodel.com/match/rennes-vs-lorient-2027-01-30/
-2027-01-30T16:00:00+00:00,ligue-1,"Regular Season - 18","Toulouse","Lens",0.3309,0.2844,0.3847,1.33,1.45,https://theopenmodel.com/match/toulouse-vs-lens-2027-01-30/
-2027-01-30T16:00:00+00:00,ligue-1,"Regular Season - 18","Brest","Strasbourg",0.429,0.2812,0.2898,1.54,1.24,https://theopenmodel.com/match/brest-vs-strasbourg-2027-01-30/
-2027-01-30T16:00:00+00:00,ligue-1,"Regular Season - 18","Paris FC","Auxerre",0.5223,0.2659,0.2118,1.74,1.04,https://theopenmodel.com/match/paris-fc-vs-auxerre-2027-01-30/
-2027-01-30T16:00:00+00:00,ligue-1,"Regular Season - 18","Le Mans","Nice",0.2977,0.282,0.4203,1.26,1.53,https://theopenmodel.com/match/le-mans-vs-nice-2027-01-30/
+2027-01-30T16:15:00+00:00,ligue-1,"Regular Season - 18","Monaco","Paris SG",0.1506,0.2429,0.6065,0.87,1.91,https://theopenmodel.com/match/monaco-vs-paris-sg-2027-01-30/
+2027-01-30T17:30:00+00:00,premier-league,"Regular Season - 23","Chelsea","Forest",0.4378,0.2802,0.282,1.56,1.22,https://theopenmodel.com/match/chelsea-vs-forest-2027-01-30/
+2027-01-30T17:30:00+00:00,bundesliga,"Regular Season - 19","Bayern","Schalke",0.8602,0.1181,0.0217,2.6,0.3,https://theopenmodel.com/match/bayern-vs-schalke-2027-01-30/
+2027-01-30T19:45:00+00:00,ligue-1,"Regular Season - 18","Angers","Le Havre",0.4,0.2836,0.3164,1.48,1.3,https://theopenmodel.com/match/angers-vs-le-havre-2027-01-30/
+2027-01-30T19:45:00+00:00,ligue-1,"Regular Season - 18","Toulouse","Lens",0.3309,0.2844,0.3847,1.33,1.45,https://theopenmodel.com/match/toulouse-vs-lens-2027-01-30/
+2027-01-30T19:45:00+00:00,ligue-1,"Regular Season - 18","Paris FC","Auxerre",0.5223,0.2659,0.2118,1.74,1.04,https://theopenmodel.com/match/paris-fc-vs-auxerre-2027-01-30/
+2027-01-30T19:45:00+00:00,ligue-1,"Regular Season - 18","Le Mans","Nice",0.2977,0.282,0.4203,1.26,1.53,https://theopenmodel.com/match/le-mans-vs-nice-2027-01-30/
+2027-01-31T14:00:00+00:00,premier-league,"Regular Season - 23","Bournemouth","Fulham",0.5243,0.2654,0.2102,1.74,1.04,https://theopenmodel.com/match/bournemouth-vs-fulham-2027-01-31/
+2027-01-31T14:00:00+00:00,premier-league,"Regular Season - 23","Tottenham","Sunderland",0.5011,0.2703,0.2286,1.69,1.09,https://theopenmodel.com/match/tottenham-vs-sunderland-2027-01-31/
+2027-01-31T14:00:00+00:00,premier-league,"Regular Season - 23","Hull","Crystal Palace",0.3496,0.2849,0.3655,1.37,1.41,https://theopenmodel.com/match/hull-vs-crystal-palace-2027-01-31/
+2027-01-31T14:00:00+00:00,premier-league,"Regular Season - 23","Coventry","Leeds",0.2051,0.2639,0.531,1.02,1.76,https://theopenmodel.com/match/coventry-vs-leeds-2027-01-31/
+2027-01-31T14:00:00+00:00,ligue-1,"Regular Season - 18","Rennes","Lorient",0.4655,0.2765,0.258,1.62,1.16,https://theopenmodel.com/match/rennes-vs-lorient-2027-01-31/
+2027-01-31T14:30:00+00:00,bundesliga,"Regular Season - 19","Union Berlin","Leverkusen",0.1286,0.2314,0.6399,0.8,1.99,https://theopenmodel.com/match/union-berlin-vs-leverkusen-2027-01-31/
 2027-01-31T16:00:00+00:00,la-liga,"Regular Season - 22","Barcelona","Valencia",0.8167,0.1477,0.0356,2.4,0.38,https://theopenmodel.com/match/barcelona-vs-valencia-2027-01-31/
 2027-01-31T16:00:00+00:00,la-liga,"Regular Season - 22","Atletico","Espanyol",0.6665,0.2214,0.1121,2.04,0.74,https://theopenmodel.com/match/atletico-vs-espanyol-2027-01-31/
 2027-01-31T16:00:00+00:00,la-liga,"Regular Season - 22","Villarreal","Santander",0.6273,0.2359,0.1367,1.96,0.82,https://theopenmodel.com/match/villarreal-vs-santander-2027-01-31/
@@ -992,6 +987,9 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2027-01-31T16:00:00+00:00,la-liga,"Regular Season - 22","Betis","Elche",0.6134,0.2407,0.146,1.93,0.85,https://theopenmodel.com/match/betis-vs-elche-2027-01-31/
 2027-01-31T16:00:00+00:00,la-liga,"Regular Season - 22","Osasuna","Depor",0.4572,0.2777,0.265,1.6,1.18,https://theopenmodel.com/match/osasuna-vs-depor-2027-01-31/
 2027-01-31T16:00:00+00:00,la-liga,"Regular Season - 22","Rayo Vallecano","Real Madrid",0.1264,0.2302,0.6434,0.79,1.99,https://theopenmodel.com/match/rayo-vallecano-vs-real-madrid-2027-01-31/
+2027-01-31T16:15:00+00:00,ligue-1,"Regular Season - 18","Marseille","Troyes",0.6896,0.2119,0.0984,2.09,0.69,https://theopenmodel.com/match/marseille-vs-troyes-2027-01-31/
+2027-01-31T16:30:00+00:00,premier-league,"Regular Season - 23","Man City","Arsenal",0.3083,0.283,0.4087,1.28,1.5,https://theopenmodel.com/match/man-city-vs-arsenal-2027-01-31/
+2027-01-31T16:30:00+00:00,bundesliga,"Regular Season - 19","Dortmund","Hoffenheim",0.5927,0.2473,0.1601,1.89,0.9,https://theopenmodel.com/match/dortmund-vs-hoffenheim-2027-01-31/
 2027-01-31T17:30:00+00:00,serie-a,"Regular Season - 22","Lazio","Venezia",0.7405,0.1888,0.0707,2.21,0.57,https://theopenmodel.com/match/lazio-vs-venezia-2027-01-31/
 2027-01-31T17:30:00+00:00,serie-a,"Regular Season - 22","Sassuolo","Como",0.1881,0.2583,0.5536,0.98,1.8,https://theopenmodel.com/match/sassuolo-vs-como-2027-01-31/
 2027-01-31T17:30:00+00:00,serie-a,"Regular Season - 22","Milan","Juventus",0.4609,0.2772,0.2619,1.61,1.17,https://theopenmodel.com/match/milan-vs-juventus-2027-01-31/
@@ -1002,23 +1000,19 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2027-01-31T17:30:00+00:00,serie-a,"Regular Season - 22","Atalanta","Fiorentina",0.5792,0.2513,0.1695,1.86,0.92,https://theopenmodel.com/match/atalanta-vs-fiorentina-2027-01-31/
 2027-01-31T17:30:00+00:00,serie-a,"Regular Season - 22","Torino","Frosinone",0.3927,0.284,0.3233,1.47,1.31,https://theopenmodel.com/match/torino-vs-frosinone-2027-01-31/
 2027-01-31T17:30:00+00:00,serie-a,"Regular Season - 22","Monza","Roma",0.179,0.255,0.5659,0.95,1.83,https://theopenmodel.com/match/monza-vs-roma-2027-01-31/
-2027-02-06T14:30:00+00:00,bundesliga,"Regular Season - 20","Bayern","Elversberg",0.8411,0.1327,0.0262,2.47,0.31,https://theopenmodel.com/match/bayern-vs-elversberg-2027-02-06/
-2027-02-06T14:30:00+00:00,bundesliga,"Regular Season - 20","Werder","Koeln",0.452,0.2785,0.2696,1.59,1.19,https://theopenmodel.com/match/werder-vs-koeln-2027-02-06/
+2027-01-31T18:30:00+00:00,bundesliga,"Regular Season - 19","Koeln","Stuttgart",0.2857,0.2807,0.4336,1.23,1.55,https://theopenmodel.com/match/koeln-vs-stuttgart-2027-01-31/
+2027-01-31T19:45:00+00:00,ligue-1,"Regular Season - 18","Lyon","Lille",0.4155,0.2824,0.302,1.52,1.27,https://theopenmodel.com/match/lyon-vs-lille-2027-01-31/
+2027-02-01T20:00:00+00:00,premier-league,"Regular Season - 23","Brentford","Man United",0.5067,0.2692,0.2241,1.71,1.07,https://theopenmodel.com/match/brentford-vs-man-united-2027-02-01/
+2027-02-05T19:30:00+00:00,bundesliga,"Regular Season - 20","Werder","Koeln",0.452,0.2785,0.2696,1.59,1.19,https://theopenmodel.com/match/werder-vs-koeln-2027-02-05/
+2027-02-05T20:00:00+00:00,premier-league,"Regular Season - 24","Leeds","Bournemouth",0.4134,0.2826,0.304,1.51,1.27,https://theopenmodel.com/match/leeds-vs-bournemouth-2027-02-05/
+2027-02-06T12:30:00+00:00,premier-league,"Regular Season - 24","Ipswich","Tottenham",0.2333,0.2714,0.4953,1.1,1.68,https://theopenmodel.com/match/ipswich-vs-tottenham-2027-02-06/
 2027-02-06T14:30:00+00:00,bundesliga,"Regular Season - 20","Gladbach","Freiburg",0.1884,0.2585,0.5531,0.98,1.8,https://theopenmodel.com/match/gladbach-vs-freiburg-2027-02-06/
 2027-02-06T14:30:00+00:00,bundesliga,"Regular Season - 20","Leverkusen","Augsburg",0.596,0.2462,0.1578,1.89,0.89,https://theopenmodel.com/match/leverkusen-vs-augsburg-2027-02-06/
 2027-02-06T14:30:00+00:00,bundesliga,"Regular Season - 20","Frankfurt","Mainz",0.4527,0.2784,0.2689,1.59,1.19,https://theopenmodel.com/match/frankfurt-vs-mainz-2027-02-06/
 2027-02-06T14:30:00+00:00,bundesliga,"Regular Season - 20","Stuttgart","Hoffenheim",0.4434,0.2796,0.2771,1.57,1.21,https://theopenmodel.com/match/stuttgart-vs-hoffenheim-2027-02-06/
 2027-02-06T14:30:00+00:00,bundesliga,"Regular Season - 20","Schalke","Union Berlin",0.4034,0.2834,0.3132,1.49,1.29,https://theopenmodel.com/match/schalke-vs-union-berlin-2027-02-06/
-2027-02-06T14:30:00+00:00,bundesliga,"Regular Season - 20","Hamburg","RB Leipzig",0.2211,0.2684,0.5105,1.07,1.71,https://theopenmodel.com/match/hamburg-vs-rb-leipzig-2027-02-06/
-2027-02-06T14:30:00+00:00,bundesliga,"Regular Season - 20","Paderborn","Dortmund",0.1144,0.2229,0.6628,0.75,2.04,https://theopenmodel.com/match/paderborn-vs-dortmund-2027-02-06/
-2027-02-06T15:00:00+00:00,premier-league,"Regular Season - 24","Man United","Chelsea",0.3828,0.2845,0.3327,1.45,1.34,https://theopenmodel.com/match/man-united-vs-chelsea-2027-02-06/
-2027-02-06T15:00:00+00:00,premier-league,"Regular Season - 24","Fulham","Man City",0.1924,0.2598,0.5478,0.99,1.79,https://theopenmodel.com/match/fulham-vs-man-city-2027-02-06/
-2027-02-06T15:00:00+00:00,premier-league,"Regular Season - 24","Arsenal","Liverpool",0.5905,0.2479,0.1616,1.88,0.9,https://theopenmodel.com/match/arsenal-vs-liverpool-2027-02-06/
-2027-02-06T15:00:00+00:00,premier-league,"Regular Season - 24","Everton","Newcastle",0.3298,0.2843,0.3858,1.33,1.45,https://theopenmodel.com/match/everton-vs-newcastle-2027-02-06/
 2027-02-06T15:00:00+00:00,premier-league,"Regular Season - 24","Brighton","Hull",0.6761,0.2175,0.1063,2.06,0.72,https://theopenmodel.com/match/brighton-vs-hull-2027-02-06/
 2027-02-06T15:00:00+00:00,premier-league,"Regular Season - 24","Crystal Palace","Coventry",0.4947,0.2716,0.2337,1.68,1.1,https://theopenmodel.com/match/crystal-palace-vs-coventry-2027-02-06/
-2027-02-06T15:00:00+00:00,premier-league,"Regular Season - 24","Ipswich","Tottenham",0.2333,0.2714,0.4953,1.1,1.68,https://theopenmodel.com/match/ipswich-vs-tottenham-2027-02-06/
-2027-02-06T15:00:00+00:00,premier-league,"Regular Season - 24","Leeds","Bournemouth",0.4134,0.2826,0.304,1.51,1.27,https://theopenmodel.com/match/leeds-vs-bournemouth-2027-02-06/
 2027-02-06T15:00:00+00:00,premier-league,"Regular Season - 24","Forest","Brentford",0.3325,0.2845,0.3831,1.34,1.45,https://theopenmodel.com/match/forest-vs-brentford-2027-02-06/
 2027-02-06T15:00:00+00:00,premier-league,"Regular Season - 24","Sunderland","Aston Villa",0.2003,0.2624,0.5372,1.01,1.77,https://theopenmodel.com/match/sunderland-vs-aston-villa-2027-02-06/
 2027-02-06T16:00:00+00:00,ligue-1,"Regular Season - 19","Nice","Brest",0.3756,0.2847,0.3397,1.43,1.35,https://theopenmodel.com/match/nice-vs-brest-2027-02-06/
@@ -1029,6 +1023,11 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2027-02-06T16:00:00+00:00,ligue-1,"Regular Season - 19","Troyes","Lille",0.1969,0.2613,0.5418,1,1.78,https://theopenmodel.com/match/troyes-vs-lille-2027-02-06/
 2027-02-06T16:00:00+00:00,ligue-1,"Regular Season - 19","Le Havre","Toulouse",0.2587,0.2766,0.4647,1.16,1.62,https://theopenmodel.com/match/le-havre-vs-toulouse-2027-02-06/
 2027-02-06T16:00:00+00:00,ligue-1,"Regular Season - 19","Lens","Angers",0.6801,0.2159,0.104,2.07,0.71,https://theopenmodel.com/match/lens-vs-angers-2027-02-06/
+2027-02-06T17:30:00+00:00,premier-league,"Regular Season - 24","Man United","Chelsea",0.3828,0.2845,0.3327,1.45,1.34,https://theopenmodel.com/match/man-united-vs-chelsea-2027-02-06/
+2027-02-06T17:30:00+00:00,bundesliga,"Regular Season - 20","Hamburg","RB Leipzig",0.2211,0.2684,0.5105,1.07,1.71,https://theopenmodel.com/match/hamburg-vs-rb-leipzig-2027-02-06/
+2027-02-07T14:00:00+00:00,premier-league,"Regular Season - 24","Fulham","Man City",0.1924,0.2598,0.5478,0.99,1.79,https://theopenmodel.com/match/fulham-vs-man-city-2027-02-07/
+2027-02-07T14:00:00+00:00,premier-league,"Regular Season - 24","Everton","Newcastle",0.3298,0.2843,0.3858,1.33,1.45,https://theopenmodel.com/match/everton-vs-newcastle-2027-02-07/
+2027-02-07T14:30:00+00:00,bundesliga,"Regular Season - 20","Bayern","Elversberg",0.8411,0.1327,0.0262,2.47,0.31,https://theopenmodel.com/match/bayern-vs-elversberg-2027-02-07/
 2027-02-07T16:00:00+00:00,la-liga,"Regular Season - 23","Barcelona","Atletico",0.5941,0.2468,0.1591,1.89,0.89,https://theopenmodel.com/match/barcelona-vs-atletico-2027-02-07/
 2027-02-07T16:00:00+00:00,la-liga,"Regular Season - 23","Bilbao","Osasuna",0.5428,0.2611,0.1962,1.78,1,https://theopenmodel.com/match/bilbao-vs-osasuna-2027-02-07/
 2027-02-07T16:00:00+00:00,la-liga,"Regular Season - 23","Valencia","Santander",0.4922,0.272,0.2358,1.68,1.1,https://theopenmodel.com/match/valencia-vs-santander-2027-02-07/
@@ -1037,8 +1036,9 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2027-02-07T16:00:00+00:00,la-liga,"Regular Season - 23","Betis","Sevilla",0.4983,0.2709,0.2308,1.69,1.09,https://theopenmodel.com/match/betis-vs-sevilla-2027-02-07/
 2027-02-07T16:00:00+00:00,la-liga,"Regular Season - 23","Depor","Malaga",0.5145,0.2676,0.2179,1.72,1.06,https://theopenmodel.com/match/depor-vs-malaga-2027-02-07/
 2027-02-07T16:00:00+00:00,la-liga,"Regular Season - 23","Getafe","Villarreal",0.2289,0.2704,0.5007,1.09,1.69,https://theopenmodel.com/match/getafe-vs-villarreal-2027-02-07/
-2027-02-07T16:00:00+00:00,la-liga,"Regular Season - 23","Sociedad","Real Madrid",0.1226,0.2279,0.6494,0.77,2.01,https://theopenmodel.com/match/sociedad-vs-real-madrid-2027-02-07/
 2027-02-07T16:00:00+00:00,la-liga,"Regular Season - 23","Elche","Levante",0.4145,0.2825,0.303,1.51,1.27,https://theopenmodel.com/match/elche-vs-levante-2027-02-07/
+2027-02-07T16:30:00+00:00,premier-league,"Regular Season - 24","Arsenal","Liverpool",0.5905,0.2479,0.1616,1.88,0.9,https://theopenmodel.com/match/arsenal-vs-liverpool-2027-02-07/
+2027-02-07T16:30:00+00:00,bundesliga,"Regular Season - 20","Paderborn","Dortmund",0.1144,0.2229,0.6628,0.75,2.04,https://theopenmodel.com/match/paderborn-vs-dortmund-2027-02-07/
 2027-02-07T17:30:00+00:00,serie-a,"Regular Season - 23","Juventus","Sassuolo",0.6371,0.2325,0.1304,1.98,0.8,https://theopenmodel.com/match/juventus-vs-sassuolo-2027-02-07/
 2027-02-07T17:30:00+00:00,serie-a,"Regular Season - 23","Roma","Torino",0.6438,0.2301,0.1262,1.99,0.79,https://theopenmodel.com/match/roma-vs-torino-2027-02-07/
 2027-02-07T17:30:00+00:00,serie-a,"Regular Season - 23","Atalanta","Lazio",0.3137,0.2834,0.4029,1.29,1.49,https://theopenmodel.com/match/atalanta-vs-lazio-2027-02-07/
@@ -1050,25 +1050,22 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2027-02-07T17:30:00+00:00,serie-a,"Regular Season - 23","Lecce","Napoli",0.192,0.2597,0.5483,0.99,1.79,https://theopenmodel.com/match/lecce-vs-napoli-2027-02-07/
 2027-02-07T17:30:00+00:00,serie-a,"Regular Season - 23","Como","Monza",0.6547,0.2259,0.1193,2.02,0.76,https://theopenmodel.com/match/como-vs-monza-2027-02-07/
 2027-02-07T19:45:00+00:00,ligue-1,"Regular Season - 19","Paris SG","Marseille",0.6884,0.2125,0.0991,2.09,0.69,https://theopenmodel.com/match/paris-sg-vs-marseille-2027-02-07/
-2027-02-10T20:00:00+00:00,premier-league,"Regular Season - 25","Man United","Brighton",0.3034,0.2826,0.414,1.27,1.51,https://theopenmodel.com/match/man-united-vs-brighton-2027-02-10/
-2027-02-10T20:00:00+00:00,premier-league,"Regular Season - 25","Newcastle","Chelsea",0.4525,0.2784,0.2692,1.59,1.19,https://theopenmodel.com/match/newcastle-vs-chelsea-2027-02-10/
-2027-02-10T20:00:00+00:00,premier-league,"Regular Season - 25","Fulham","Forest",0.3693,0.2848,0.3458,1.42,1.36,https://theopenmodel.com/match/fulham-vs-forest-2027-02-10/
-2027-02-10T20:00:00+00:00,premier-league,"Regular Season - 25","Everton","Leeds",0.3289,0.2843,0.3868,1.33,1.45,https://theopenmodel.com/match/everton-vs-leeds-2027-02-10/
-2027-02-10T20:00:00+00:00,premier-league,"Regular Season - 25","Tottenham","Man City",0.2113,0.2657,0.523,1.04,1.74,https://theopenmodel.com/match/tottenham-vs-man-city-2027-02-10/
-2027-02-10T20:00:00+00:00,premier-league,"Regular Season - 25","Crystal Palace","Brentford",0.2534,0.2757,0.4709,1.15,1.63,https://theopenmodel.com/match/crystal-palace-vs-brentford-2027-02-10/
-2027-02-10T20:00:00+00:00,premier-league,"Regular Season - 25","Ipswich","Arsenal",0.0378,0.1509,0.8114,0.39,2.39,https://theopenmodel.com/match/ipswich-vs-arsenal-2027-02-10/
-2027-02-10T20:00:00+00:00,premier-league,"Regular Season - 25","Hull","Sunderland",0.3683,0.2849,0.3468,1.41,1.37,https://theopenmodel.com/match/hull-vs-sunderland-2027-02-10/
-2027-02-10T20:00:00+00:00,premier-league,"Regular Season - 25","Aston Villa","Bournemouth",0.4806,0.2741,0.2453,1.65,1.13,https://theopenmodel.com/match/aston-villa-vs-bournemouth-2027-02-10/
-2027-02-10T20:00:00+00:00,premier-league,"Regular Season - 25","Coventry","Liverpool",0.1507,0.2429,0.6064,0.87,1.91,https://theopenmodel.com/match/coventry-vs-liverpool-2027-02-10/
-2027-02-13T14:30:00+00:00,bundesliga,"Regular Season - 21","Freiburg","Frankfurt",0.5416,0.2614,0.1971,1.78,1,https://theopenmodel.com/match/freiburg-vs-frankfurt-2027-02-13/
+2027-02-09T19:30:00+00:00,premier-league,"Regular Season - 25","Crystal Palace","Brentford",0.2534,0.2757,0.4709,1.15,1.63,https://theopenmodel.com/match/crystal-palace-vs-brentford-2027-02-09/
+2027-02-09T19:30:00+00:00,premier-league,"Regular Season - 25","Hull","Sunderland",0.3683,0.2849,0.3468,1.41,1.37,https://theopenmodel.com/match/hull-vs-sunderland-2027-02-09/
+2027-02-09T19:30:00+00:00,premier-league,"Regular Season - 25","Aston Villa","Bournemouth",0.4806,0.2741,0.2453,1.65,1.13,https://theopenmodel.com/match/aston-villa-vs-bournemouth-2027-02-09/
+2027-02-09T20:15:00+00:00,premier-league,"Regular Season - 25","Man United","Brighton",0.3034,0.2826,0.414,1.27,1.51,https://theopenmodel.com/match/man-united-vs-brighton-2027-02-09/
+2027-02-10T19:30:00+00:00,premier-league,"Regular Season - 25","Newcastle","Chelsea",0.4525,0.2784,0.2692,1.59,1.19,https://theopenmodel.com/match/newcastle-vs-chelsea-2027-02-10/
+2027-02-10T19:30:00+00:00,premier-league,"Regular Season - 25","Fulham","Forest",0.3693,0.2848,0.3458,1.42,1.36,https://theopenmodel.com/match/fulham-vs-forest-2027-02-10/
+2027-02-10T19:30:00+00:00,premier-league,"Regular Season - 25","Everton","Leeds",0.3289,0.2843,0.3868,1.33,1.45,https://theopenmodel.com/match/everton-vs-leeds-2027-02-10/
+2027-02-10T19:30:00+00:00,premier-league,"Regular Season - 25","Coventry","Liverpool",0.1507,0.2429,0.6064,0.87,1.91,https://theopenmodel.com/match/coventry-vs-liverpool-2027-02-10/
+2027-02-10T20:15:00+00:00,premier-league,"Regular Season - 25","Tottenham","Man City",0.2113,0.2657,0.523,1.04,1.74,https://theopenmodel.com/match/tottenham-vs-man-city-2027-02-10/
+2027-02-11T20:00:00+00:00,premier-league,"Regular Season - 25","Ipswich","Arsenal",0.0378,0.1509,0.8114,0.39,2.39,https://theopenmodel.com/match/ipswich-vs-arsenal-2027-02-11/
+2027-02-12T19:30:00+00:00,bundesliga,"Regular Season - 21","Elversberg","Schalke",0.4789,0.2744,0.2467,1.65,1.13,https://theopenmodel.com/match/elversberg-vs-schalke-2027-02-12/
 2027-02-13T14:30:00+00:00,bundesliga,"Regular Season - 21","Mainz","Gladbach",0.503,0.27,0.227,1.7,1.08,https://theopenmodel.com/match/mainz-vs-gladbach-2027-02-13/
 2027-02-13T14:30:00+00:00,bundesliga,"Regular Season - 21","Dortmund","Stuttgart",0.563,0.2558,0.1811,1.82,0.96,https://theopenmodel.com/match/dortmund-vs-stuttgart-2027-02-13/
 2027-02-13T14:30:00+00:00,bundesliga,"Regular Season - 21","Hoffenheim","Paderborn",0.6025,0.2442,0.1533,1.91,0.88,https://theopenmodel.com/match/hoffenheim-vs-paderborn-2027-02-13/
-2027-02-13T14:30:00+00:00,bundesliga,"Regular Season - 21","Augsburg","Werder",0.4632,0.2769,0.2599,1.62,1.17,https://theopenmodel.com/match/augsburg-vs-werder-2027-02-13/
 2027-02-13T14:30:00+00:00,bundesliga,"Regular Season - 21","RB Leipzig","Leverkusen",0.3373,0.2846,0.3781,1.35,1.44,https://theopenmodel.com/match/rb-leipzig-vs-leverkusen-2027-02-13/
 2027-02-13T14:30:00+00:00,bundesliga,"Regular Season - 21","Union Berlin","Bayern",0.046,0.1618,0.7922,0.44,2.34,https://theopenmodel.com/match/union-berlin-vs-bayern-2027-02-13/
-2027-02-13T14:30:00+00:00,bundesliga,"Regular Season - 21","Koeln","Hamburg",0.4371,0.2803,0.2826,1.56,1.22,https://theopenmodel.com/match/koeln-vs-hamburg-2027-02-13/
-2027-02-13T14:30:00+00:00,bundesliga,"Regular Season - 21","Elversberg","Schalke",0.4789,0.2744,0.2467,1.65,1.13,https://theopenmodel.com/match/elversberg-vs-schalke-2027-02-13/
 2027-02-13T16:00:00+00:00,ligue-1,"Regular Season - 20","Lille","Nice",0.5391,0.262,0.1989,1.77,1.01,https://theopenmodel.com/match/lille-vs-nice-2027-02-13/
 2027-02-13T16:00:00+00:00,ligue-1,"Regular Season - 20","Lyon","Lens",0.4026,0.2834,0.314,1.49,1.29,https://theopenmodel.com/match/lyon-vs-lens-2027-02-13/
 2027-02-13T16:00:00+00:00,ligue-1,"Regular Season - 20","Marseille","Angers",0.6999,0.2075,0.0926,2.12,0.66,https://theopenmodel.com/match/marseille-vs-angers-2027-02-13/
@@ -1078,6 +1075,8 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2027-02-13T16:00:00+00:00,ligue-1,"Regular Season - 20","Auxerre","Strasbourg",0.3492,0.2849,0.3659,1.37,1.41,https://theopenmodel.com/match/auxerre-vs-strasbourg-2027-02-13/
 2027-02-13T16:00:00+00:00,ligue-1,"Regular Season - 20","Paris FC","Troyes",0.5988,0.2454,0.1558,1.9,0.88,https://theopenmodel.com/match/paris-fc-vs-troyes-2027-02-13/
 2027-02-13T16:00:00+00:00,ligue-1,"Regular Season - 20","Le Mans","Paris SG",0.0301,0.1393,0.8306,0.34,2.44,https://theopenmodel.com/match/le-mans-vs-paris-sg-2027-02-13/
+2027-02-13T17:30:00+00:00,bundesliga,"Regular Season - 21","Koeln","Hamburg",0.4371,0.2803,0.2826,1.56,1.22,https://theopenmodel.com/match/koeln-vs-hamburg-2027-02-13/
+2027-02-14T14:30:00+00:00,bundesliga,"Regular Season - 21","Augsburg","Werder",0.4632,0.2769,0.2599,1.62,1.17,https://theopenmodel.com/match/augsburg-vs-werder-2027-02-14/
 2027-02-14T16:00:00+00:00,la-liga,"Regular Season - 24","Valencia","Alaves",0.3982,0.2837,0.3181,1.48,1.3,https://theopenmodel.com/match/valencia-vs-alaves-2027-02-14/
 2027-02-14T16:00:00+00:00,la-liga,"Regular Season - 24","Villarreal","Barcelona",0.1638,0.2489,0.5873,0.91,1.87,https://theopenmodel.com/match/villarreal-vs-barcelona-2027-02-14/
 2027-02-14T16:00:00+00:00,la-liga,"Regular Season - 24","Sevilla","Espanyol",0.4607,0.2772,0.2621,1.61,1.17,https://theopenmodel.com/match/sevilla-vs-espanyol-2027-02-14/
@@ -1088,6 +1087,7 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2027-02-14T16:00:00+00:00,la-liga,"Regular Season - 24","Osasuna","Atletico",0.1581,0.2464,0.5955,0.89,1.89,https://theopenmodel.com/match/osasuna-vs-atletico-2027-02-14/
 2027-02-14T16:00:00+00:00,la-liga,"Regular Season - 24","Elche","Depor",0.4332,0.2807,0.2861,1.55,1.23,https://theopenmodel.com/match/elche-vs-depor-2027-02-14/
 2027-02-14T16:00:00+00:00,la-liga,"Regular Season - 24","Santander","Getafe",0.404,0.2833,0.3126,1.49,1.29,https://theopenmodel.com/match/santander-vs-getafe-2027-02-14/
+2027-02-14T16:30:00+00:00,bundesliga,"Regular Season - 21","Freiburg","Frankfurt",0.5416,0.2614,0.1971,1.78,1,https://theopenmodel.com/match/freiburg-vs-frankfurt-2027-02-14/
 2027-02-14T17:30:00+00:00,serie-a,"Regular Season - 24","Cagliari","Lazio",0.1567,0.2458,0.5975,0.89,1.9,https://theopenmodel.com/match/cagliari-vs-lazio-2027-02-14/
 2027-02-14T17:30:00+00:00,serie-a,"Regular Season - 24","Napoli","Juventus",0.3918,0.2841,0.3242,1.47,1.32,https://theopenmodel.com/match/napoli-vs-juventus-2027-02-14/
 2027-02-14T17:30:00+00:00,serie-a,"Regular Season - 24","Udinese","Venezia",0.4671,0.2763,0.2567,1.62,1.16,https://theopenmodel.com/match/udinese-vs-venezia-2027-02-14/
@@ -1098,24 +1098,16 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2027-02-14T17:30:00+00:00,serie-a,"Regular Season - 24","Inter","Milan",0.5311,0.2639,0.205,1.76,1.02,https://theopenmodel.com/match/inter-vs-milan-2027-02-14/
 2027-02-14T17:30:00+00:00,serie-a,"Regular Season - 24","Frosinone","Fiorentina",0.4708,0.2757,0.2535,1.63,1.15,https://theopenmodel.com/match/frosinone-vs-fiorentina-2027-02-14/
 2027-02-14T17:30:00+00:00,serie-a,"Regular Season - 24","Monza","Lecce",0.4776,0.2746,0.2478,1.65,1.14,https://theopenmodel.com/match/monza-vs-lecce-2027-02-14/
+2027-02-19T19:30:00+00:00,bundesliga,"Regular Season - 22","Schalke","Freiburg",0.161,0.2477,0.5913,0.9,1.88,https://theopenmodel.com/match/schalke-vs-freiburg-2027-02-19/
+2027-02-20T12:30:00+00:00,premier-league,"Regular Season - 26","Arsenal","Fulham",0.7643,0.1769,0.0589,2.27,0.51,https://theopenmodel.com/match/arsenal-vs-fulham-2027-02-20/
 2027-02-20T14:30:00+00:00,bundesliga,"Regular Season - 22","Bayern","Augsburg",0.7542,0.182,0.0638,2.24,0.54,https://theopenmodel.com/match/bayern-vs-augsburg-2027-02-20/
 2027-02-20T14:30:00+00:00,bundesliga,"Regular Season - 22","Werder","Dortmund",0.1948,0.2606,0.5446,1,1.79,https://theopenmodel.com/match/werder-vs-dortmund-2027-02-20/
-2027-02-20T14:30:00+00:00,bundesliga,"Regular Season - 22","Gladbach","Koeln",0.3692,0.2848,0.3459,1.42,1.36,https://theopenmodel.com/match/gladbach-vs-koeln-2027-02-20/
-2027-02-20T14:30:00+00:00,bundesliga,"Regular Season - 22","Leverkusen","Mainz",0.6399,0.2314,0.1286,1.99,0.8,https://theopenmodel.com/match/leverkusen-vs-mainz-2027-02-20/
-2027-02-20T14:30:00+00:00,bundesliga,"Regular Season - 22","Frankfurt","RB Leipzig",0.3114,0.2832,0.4053,1.29,1.49,https://theopenmodel.com/match/frankfurt-vs-rb-leipzig-2027-02-20/
 2027-02-20T14:30:00+00:00,bundesliga,"Regular Season - 22","Stuttgart","Paderborn",0.6317,0.2344,0.1339,1.97,0.81,https://theopenmodel.com/match/stuttgart-vs-paderborn-2027-02-20/
-2027-02-20T14:30:00+00:00,bundesliga,"Regular Season - 22","Schalke","Freiburg",0.161,0.2477,0.5913,0.9,1.88,https://theopenmodel.com/match/schalke-vs-freiburg-2027-02-20/
-2027-02-20T14:30:00+00:00,bundesliga,"Regular Season - 22","Hamburg","Hoffenheim",0.2913,0.2813,0.4274,1.24,1.54,https://theopenmodel.com/match/hamburg-vs-hoffenheim-2027-02-20/
 2027-02-20T14:30:00+00:00,bundesliga,"Regular Season - 22","Elversberg","Union Berlin",0.4681,0.2761,0.2557,1.63,1.16,https://theopenmodel.com/match/elversberg-vs-union-berlin-2027-02-20/
 2027-02-20T15:00:00+00:00,premier-league,"Regular Season - 26","Bournemouth","Crystal Palace",0.5675,0.2546,0.1779,1.83,0.95,https://theopenmodel.com/match/bournemouth-vs-crystal-palace-2027-02-20/
-2027-02-20T15:00:00+00:00,premier-league,"Regular Season - 26","Liverpool","Hull",0.7047,0.2054,0.0899,2.13,0.65,https://theopenmodel.com/match/liverpool-vs-hull-2027-02-20/
-2027-02-20T15:00:00+00:00,premier-league,"Regular Season - 26","Arsenal","Fulham",0.7643,0.1769,0.0589,2.27,0.51,https://theopenmodel.com/match/arsenal-vs-fulham-2027-02-20/
 2027-02-20T15:00:00+00:00,premier-league,"Regular Season - 26","Chelsea","Ipswich",0.6562,0.2254,0.1184,2.02,0.76,https://theopenmodel.com/match/chelsea-vs-ipswich-2027-02-20/
-2027-02-20T15:00:00+00:00,premier-league,"Regular Season - 26","Man City","Newcastle",0.5557,0.2578,0.1865,1.81,0.97,https://theopenmodel.com/match/man-city-vs-newcastle-2027-02-20/
-2027-02-20T15:00:00+00:00,premier-league,"Regular Season - 26","Brighton","Tottenham",0.5442,0.2607,0.1951,1.78,1,https://theopenmodel.com/match/brighton-vs-tottenham-2027-02-20/
 2027-02-20T15:00:00+00:00,premier-league,"Regular Season - 26","Brentford","Coventry",0.667,0.2212,0.1118,2.04,0.74,https://theopenmodel.com/match/brentford-vs-coventry-2027-02-20/
 2027-02-20T15:00:00+00:00,premier-league,"Regular Season - 26","Leeds","Aston Villa",0.3489,0.2849,0.3663,1.37,1.41,https://theopenmodel.com/match/leeds-vs-aston-villa-2027-02-20/
-2027-02-20T15:00:00+00:00,premier-league,"Regular Season - 26","Forest","Man United",0.4218,0.2819,0.2963,1.53,1.25,https://theopenmodel.com/match/forest-vs-man-united-2027-02-20/
 2027-02-20T15:00:00+00:00,premier-league,"Regular Season - 26","Sunderland","Everton",0.3338,0.2845,0.3817,1.34,1.44,https://theopenmodel.com/match/sunderland-vs-everton-2027-02-20/
 2027-02-20T16:00:00+00:00,ligue-1,"Regular Season - 21","Angers","Paris FC",0.2352,0.2719,0.4929,1.1,1.68,https://theopenmodel.com/match/angers-vs-paris-fc-2027-02-20/
 2027-02-20T16:00:00+00:00,ligue-1,"Regular Season - 21","Lille","Lorient",0.477,0.2747,0.2483,1.64,1.14,https://theopenmodel.com/match/lille-vs-lorient-2027-02-20/
@@ -1126,6 +1118,10 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2027-02-20T16:00:00+00:00,ligue-1,"Regular Season - 21","Strasbourg","Marseille",0.2869,0.2808,0.4322,1.23,1.55,https://theopenmodel.com/match/strasbourg-vs-marseille-2027-02-20/
 2027-02-20T16:00:00+00:00,ligue-1,"Regular Season - 21","Le Havre","Lyon",0.1982,0.2617,0.5401,1.01,1.78,https://theopenmodel.com/match/le-havre-vs-lyon-2027-02-20/
 2027-02-20T16:00:00+00:00,ligue-1,"Regular Season - 21","Lens","Troyes",0.6696,0.2202,0.1102,2.05,0.73,https://theopenmodel.com/match/lens-vs-troyes-2027-02-20/
+2027-02-20T17:30:00+00:00,premier-league,"Regular Season - 26","Man City","Newcastle",0.5557,0.2578,0.1865,1.81,0.97,https://theopenmodel.com/match/man-city-vs-newcastle-2027-02-20/
+2027-02-20T17:30:00+00:00,bundesliga,"Regular Season - 22","Frankfurt","RB Leipzig",0.3114,0.2832,0.4053,1.29,1.49,https://theopenmodel.com/match/frankfurt-vs-rb-leipzig-2027-02-20/
+2027-02-21T14:00:00+00:00,premier-league,"Regular Season - 26","Liverpool","Hull",0.7047,0.2054,0.0899,2.13,0.65,https://theopenmodel.com/match/liverpool-vs-hull-2027-02-21/
+2027-02-21T14:30:00+00:00,bundesliga,"Regular Season - 22","Gladbach","Koeln",0.3692,0.2848,0.3459,1.42,1.36,https://theopenmodel.com/match/gladbach-vs-koeln-2027-02-21/
 2027-02-21T16:00:00+00:00,la-liga,"Regular Season - 25","Barcelona","Levante",0.8556,0.1218,0.0226,2.56,0.3,https://theopenmodel.com/match/barcelona-vs-levante-2027-02-21/
 2027-02-21T16:00:00+00:00,la-liga,"Regular Season - 25","Atletico","Elche",0.7296,0.194,0.0763,2.19,0.6,https://theopenmodel.com/match/atletico-vs-elche-2027-02-21/
 2027-02-21T16:00:00+00:00,la-liga,"Regular Season - 25","Bilbao","Celta",0.5075,0.2691,0.2235,1.71,1.07,https://theopenmodel.com/match/bilbao-vs-celta-2027-02-21/
@@ -1136,6 +1132,8 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2027-02-21T16:00:00+00:00,la-liga,"Regular Season - 25","Alaves","Santander",0.5084,0.2689,0.2227,1.71,1.07,https://theopenmodel.com/match/alaves-vs-santander-2027-02-21/
 2027-02-21T16:00:00+00:00,la-liga,"Regular Season - 25","Depor","Sociedad",0.3246,0.2841,0.3913,1.32,1.46,https://theopenmodel.com/match/depor-vs-sociedad-2027-02-21/
 2027-02-21T16:00:00+00:00,la-liga,"Regular Season - 25","Rayo Vallecano","Getafe",0.4852,0.2733,0.2415,1.66,1.12,https://theopenmodel.com/match/rayo-vallecano-vs-getafe-2027-02-21/
+2027-02-21T16:30:00+00:00,premier-league,"Regular Season - 26","Forest","Man United",0.4218,0.2819,0.2963,1.53,1.25,https://theopenmodel.com/match/forest-vs-man-united-2027-02-21/
+2027-02-21T16:30:00+00:00,bundesliga,"Regular Season - 22","Hamburg","Hoffenheim",0.2913,0.2813,0.4274,1.24,1.54,https://theopenmodel.com/match/hamburg-vs-hoffenheim-2027-02-21/
 2027-02-21T17:30:00+00:00,serie-a,"Regular Season - 25","Lazio","Napoli",0.4998,0.2706,0.2297,1.69,1.09,https://theopenmodel.com/match/lazio-vs-napoli-2027-02-21/
 2027-02-21T17:30:00+00:00,serie-a,"Regular Season - 25","Sassuolo","Roma",0.1689,0.251,0.58,0.92,1.86,https://theopenmodel.com/match/sassuolo-vs-roma-2027-02-21/
 2027-02-21T17:30:00+00:00,serie-a,"Regular Season - 25","Milan","Genoa",0.6683,0.2207,0.111,2.05,0.73,https://theopenmodel.com/match/milan-vs-genoa-2027-02-21/
@@ -1146,6 +1144,10 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2027-02-21T17:30:00+00:00,serie-a,"Regular Season - 25","Venezia","Cagliari",0.3805,0.2845,0.3349,1.44,1.34,https://theopenmodel.com/match/venezia-vs-cagliari-2027-02-21/
 2027-02-21T17:30:00+00:00,serie-a,"Regular Season - 25","Lecce","Frosinone",0.2973,0.282,0.4207,1.25,1.53,https://theopenmodel.com/match/lecce-vs-frosinone-2027-02-21/
 2027-02-21T17:30:00+00:00,serie-a,"Regular Season - 25","Como","Torino",0.618,0.2391,0.1429,1.94,0.84,https://theopenmodel.com/match/como-vs-torino-2027-02-21/
+2027-02-21T18:30:00+00:00,bundesliga,"Regular Season - 22","Leverkusen","Mainz",0.6399,0.2314,0.1286,1.99,0.8,https://theopenmodel.com/match/leverkusen-vs-mainz-2027-02-21/
+2027-02-22T20:00:00+00:00,premier-league,"Regular Season - 26","Brighton","Tottenham",0.5442,0.2607,0.1951,1.78,1,https://theopenmodel.com/match/brighton-vs-tottenham-2027-02-22/
+2027-02-26T20:00:00+00:00,premier-league,"Regular Season - 27","Fulham","Leeds",0.3097,0.2831,0.4072,1.28,1.5,https://theopenmodel.com/match/fulham-vs-leeds-2027-02-26/
+2027-02-27T12:30:00+00:00,premier-league,"Regular Season - 27","Hull","Man City",0.1185,0.2255,0.656,0.76,2.02,https://theopenmodel.com/match/hull-vs-man-city-2027-02-27/
 2027-02-27T14:30:00+00:00,bundesliga,"Regular Season - 23","Freiburg","Leverkusen",0.3558,0.2849,0.3593,1.39,1.39,https://theopenmodel.com/match/freiburg-vs-leverkusen-2027-02-27/
 2027-02-27T14:30:00+00:00,bundesliga,"Regular Season - 23","Mainz","Schalke",0.5416,0.2614,0.1971,1.78,1,https://theopenmodel.com/match/mainz-vs-schalke-2027-02-27/
 2027-02-27T14:30:00+00:00,bundesliga,"Regular Season - 23","Dortmund","Union Berlin",0.762,0.178,0.06,2.26,0.52,https://theopenmodel.com/match/dortmund-vs-union-berlin-2027-02-27/
@@ -1155,15 +1157,10 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2027-02-27T14:30:00+00:00,bundesliga,"Regular Season - 23","RB Leipzig","Bayern",0.1942,0.2604,0.5454,0.99,1.79,https://theopenmodel.com/match/rb-leipzig-vs-bayern-2027-02-27/
 2027-02-27T14:30:00+00:00,bundesliga,"Regular Season - 23","Paderborn","Werder",0.3005,0.2823,0.4172,1.26,1.52,https://theopenmodel.com/match/paderborn-vs-werder-2027-02-27/
 2027-02-27T14:30:00+00:00,bundesliga,"Regular Season - 23","Koeln","Frankfurt",0.3352,0.2846,0.3803,1.34,1.44,https://theopenmodel.com/match/koeln-vs-frankfurt-2027-02-27/
-2027-02-27T15:00:00+00:00,premier-league,"Regular Season - 27","Man United","Arsenal",0.1411,0.2382,0.6207,0.84,1.94,https://theopenmodel.com/match/man-united-vs-arsenal-2027-02-27/
 2027-02-27T15:00:00+00:00,premier-league,"Regular Season - 27","Newcastle","Brentford",0.3923,0.284,0.3236,1.47,1.32,https://theopenmodel.com/match/newcastle-vs-brentford-2027-02-27/
-2027-02-27T15:00:00+00:00,premier-league,"Regular Season - 27","Fulham","Leeds",0.3097,0.2831,0.4072,1.28,1.5,https://theopenmodel.com/match/fulham-vs-leeds-2027-02-27/
 2027-02-27T15:00:00+00:00,premier-league,"Regular Season - 27","Everton","Forest",0.3896,0.2842,0.3263,1.46,1.32,https://theopenmodel.com/match/everton-vs-forest-2027-02-27/
-2027-02-27T15:00:00+00:00,premier-league,"Regular Season - 27","Tottenham","Liverpool",0.2647,0.2777,0.4576,1.18,1.6,https://theopenmodel.com/match/tottenham-vs-liverpool-2027-02-27/
 2027-02-27T15:00:00+00:00,premier-league,"Regular Season - 27","Crystal Palace","Sunderland",0.4334,0.2807,0.2859,1.55,1.23,https://theopenmodel.com/match/crystal-palace-vs-sunderland-2027-02-27/
 2027-02-27T15:00:00+00:00,premier-league,"Regular Season - 27","Ipswich","Brighton",0.1381,0.2367,0.6252,0.83,1.95,https://theopenmodel.com/match/ipswich-vs-brighton-2027-02-27/
-2027-02-27T15:00:00+00:00,premier-league,"Regular Season - 27","Hull","Man City",0.1185,0.2255,0.656,0.76,2.02,https://theopenmodel.com/match/hull-vs-man-city-2027-02-27/
-2027-02-27T15:00:00+00:00,premier-league,"Regular Season - 27","Aston Villa","Chelsea",0.5212,0.2661,0.2127,1.74,1.04,https://theopenmodel.com/match/aston-villa-vs-chelsea-2027-02-27/
 2027-02-27T15:00:00+00:00,premier-league,"Regular Season - 27","Coventry","Bournemouth",0.2047,0.2638,0.5316,1.02,1.76,https://theopenmodel.com/match/coventry-vs-bournemouth-2027-02-27/
 2027-02-27T16:00:00+00:00,ligue-1,"Regular Season - 22","Lyon","Toulouse",0.4888,0.2727,0.2385,1.67,1.11,https://theopenmodel.com/match/lyon-vs-toulouse-2027-02-27/
 2027-02-27T16:00:00+00:00,ligue-1,"Regular Season - 22","Marseille","Rennes",0.4595,0.2774,0.2631,1.61,1.17,https://theopenmodel.com/match/marseille-vs-rennes-2027-02-27/
@@ -1173,6 +1170,8 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2027-02-27T16:00:00+00:00,ligue-1,"Regular Season - 22","Auxerre","Lille",0.2585,0.2766,0.4649,1.16,1.62,https://theopenmodel.com/match/auxerre-vs-lille-2027-02-27/
 2027-02-27T16:00:00+00:00,ligue-1,"Regular Season - 22","Troyes","Nice",0.301,0.2824,0.4166,1.26,1.52,https://theopenmodel.com/match/troyes-vs-nice-2027-02-27/
 2027-02-27T16:00:00+00:00,ligue-1,"Regular Season - 22","Le Mans","Paris FC",0.2412,0.2732,0.4856,1.12,1.66,https://theopenmodel.com/match/le-mans-vs-paris-fc-2027-02-27/
+2027-02-27T17:30:00+00:00,premier-league,"Regular Season - 27","Tottenham","Liverpool",0.2647,0.2777,0.4576,1.18,1.6,https://theopenmodel.com/match/tottenham-vs-liverpool-2027-02-27/
+2027-02-28T14:00:00+00:00,premier-league,"Regular Season - 27","Aston Villa","Chelsea",0.5212,0.2661,0.2127,1.74,1.04,https://theopenmodel.com/match/aston-villa-vs-chelsea-2027-02-28/
 2027-02-28T16:00:00+00:00,la-liga,"Regular Season - 26","Bilbao","Barcelona",0.1249,0.2293,0.6459,0.78,2,https://theopenmodel.com/match/bilbao-vs-barcelona-2027-02-28/
 2027-02-28T16:00:00+00:00,la-liga,"Regular Season - 26","Malaga","Atletico",0.0748,0.1927,0.7325,0.59,2.19,https://theopenmodel.com/match/malaga-vs-atletico-2027-02-28/
 2027-02-28T16:00:00+00:00,la-liga,"Regular Season - 26","Celta","Espanyol",0.4054,0.2832,0.3113,1.49,1.29,https://theopenmodel.com/match/celta-vs-espanyol-2027-02-28/
@@ -1183,6 +1182,7 @@ date,league,round,home,away,pHome,pDraw,pAway,xgHome,xgAway,url
 2027-02-28T16:00:00+00:00,la-liga,"Regular Season - 26","Sociedad","Elche",0.4878,0.2728,0.2393,1.67,1.11,https://theopenmodel.com/match/sociedad-vs-elche-2027-02-28/
 2027-02-28T16:00:00+00:00,la-liga,"Regular Season - 26","Osasuna","Sevilla",0.327,0.2842,0.3887,1.32,1.46,https://theopenmodel.com/match/osasuna-vs-sevilla-2027-02-28/
 2027-02-28T16:00:00+00:00,la-liga,"Regular Season - 26","Santander","Rayo Vallecano",0.3356,0.2846,0.3798,1.34,1.44,https://theopenmodel.com/match/santander-vs-rayo-vallecano-2027-02-28/
+2027-02-28T16:30:00+00:00,premier-league,"Regular Season - 27","Man United","Arsenal",0.1411,0.2382,0.6207,0.84,1.94,https://theopenmodel.com/match/man-united-vs-arsenal-2027-02-28/
 2027-02-28T17:30:00+00:00,serie-a,"Regular Season - 26","Cagliari","Udinese",0.3954,0.2839,0.3208,1.47,1.31,https://theopenmodel.com/match/cagliari-vs-udinese-2027-02-28/
 2027-02-28T17:30:00+00:00,serie-a,"Regular Season - 26","Genoa","Lazio",0.1764,0.254,0.5695,0.94,1.84,https://theopenmodel.com/match/genoa-vs-lazio-2027-02-28/
 2027-02-28T17:30:00+00:00,serie-a,"Regular Season - 26","Roma","Venezia",0.7366,0.1907,0.0727,2.2,0.58,https://theopenmodel.com/match/roma-vs-venezia-2027-02-28/
