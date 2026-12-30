@@ -6284,63 +6284,8 @@
    "away": "Celta Vigo"
   },
   {
-   "id": 1570524,
-   "date": "2027-01-17T16:00:00+00:00",
-   "round": "Regular Season - 20",
-   "venue": "Camp Nou",
-   "city": "Barcelona",
-   "homeId": 529,
-   "awayId": 797,
-   "home": "Barcelona",
-   "away": "Elche"
-  },
-  {
-   "id": 1570523,
-   "date": "2027-01-17T16:00:00+00:00",
-   "round": "Regular Season - 20",
-   "venue": "Metropolitano Stadium",
-   "city": "Madrid",
-   "homeId": 530,
-   "awayId": 548,
-   "home": "Atletico Madrid",
-   "away": "Real Sociedad"
-  },
-  {
-   "id": 1570532,
-   "date": "2027-01-17T16:00:00+00:00",
-   "round": "Regular Season - 20",
-   "venue": "Estadio de la Ceramica",
-   "city": "Villarreal",
-   "homeId": 533,
-   "awayId": 542,
-   "home": "Villarreal",
-   "away": "Alaves"
-  },
-  {
-   "id": 1570529,
-   "date": "2027-01-17T16:00:00+00:00",
-   "round": "Regular Season - 20",
-   "venue": "Estadio La Rosaleda",
-   "city": null,
-   "homeId": 535,
-   "awayId": 541,
-   "home": "Malaga",
-   "away": "Real Madrid"
-  },
-  {
-   "id": 1570526,
-   "date": "2027-01-17T16:00:00+00:00",
-   "round": "Regular Season - 20",
-   "venue": null,
-   "city": "Vigo",
-   "homeId": 538,
-   "awayId": 532,
-   "home": "Celta Vigo",
-   "away": "Valencia"
-  },
-  {
    "id": 1570528,
-   "date": "2027-01-17T16:00:00+00:00",
+   "date": "2027-01-15T20:00:00+00:00",
    "round": "Regular Season - 20",
    "venue": null,
    "city": "Valencia",
@@ -6350,8 +6295,30 @@
    "away": "Espanyol"
   },
   {
+   "id": 1570532,
+   "date": "2027-01-16T13:00:00+00:00",
+   "round": "Regular Season - 20",
+   "venue": "Estadio de la Ceramica",
+   "city": "Villarreal",
+   "homeId": 533,
+   "awayId": 542,
+   "home": "Villarreal",
+   "away": "Alaves"
+  },
+  {
+   "id": 1570523,
+   "date": "2027-01-16T15:15:00+00:00",
+   "round": "Regular Season - 20",
+   "venue": "Metropolitano Stadium",
+   "city": "Madrid",
+   "homeId": 530,
+   "awayId": 548,
+   "home": "Atletico Madrid",
+   "away": "Real Sociedad"
+  },
+  {
    "id": 1570525,
-   "date": "2027-01-17T16:00:00+00:00",
+   "date": "2027-01-16T17:30:00+00:00",
    "round": "Regular Season - 20",
    "venue": "Estadio de La Cartuja",
    "city": "Sevilla",
@@ -6361,8 +6328,19 @@
    "away": "Deportivo La Coruna"
   },
   {
+   "id": 1570529,
+   "date": "2027-01-16T20:00:00+00:00",
+   "round": "Regular Season - 20",
+   "venue": "Estadio La Rosaleda",
+   "city": null,
+   "homeId": 535,
+   "awayId": 541,
+   "home": "Malaga",
+   "away": "Real Madrid"
+  },
+  {
    "id": 1570527,
-   "date": "2027-01-17T16:00:00+00:00",
+   "date": "2027-01-17T13:00:00+00:00",
    "round": "Regular Season - 20",
    "venue": "Coliseum",
    "city": "Getafe",
@@ -6372,8 +6350,19 @@
    "away": "Athletic Club"
   },
   {
+   "id": 1570524,
+   "date": "2027-01-17T15:15:00+00:00",
+   "round": "Regular Season - 20",
+   "venue": "Camp Nou",
+   "city": "Barcelona",
+   "homeId": 529,
+   "awayId": 797,
+   "home": "Barcelona",
+   "away": "Elche"
+  },
+  {
    "id": 1570531,
-   "date": "2027-01-17T16:00:00+00:00",
+   "date": "2027-01-17T17:30:00+00:00",
    "round": "Regular Season - 20",
    "venue": "Campo de Futbol de Vallecas",
    "city": "Madrid",
@@ -6383,8 +6372,19 @@
    "away": "Sevilla"
   },
   {
+   "id": 1570526,
+   "date": "2027-01-17T20:00:00+00:00",
+   "round": "Regular Season - 20",
+   "venue": null,
+   "city": "Vigo",
+   "homeId": 538,
+   "awayId": 532,
+   "home": "Celta Vigo",
+   "away": "Valencia"
+  },
+  {
    "id": 1570530,
-   "date": "2027-01-17T16:00:00+00:00",
+   "date": "2027-01-18T20:00:00+00:00",
    "round": "Regular Season - 20",
    "venue": "Estadio El Sardinero",
    "city": "Santander",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "license": "CC BY 4.0 — link to theopenmodel.com",
  "rows": [
   {
@@ -11235,6 +11235,19 @@
    "url": "https://theopenmodel.com/match/marseille-vs-lille-2027-01-15/"
   },
   {
+   "date": "2027-01-15T20:00:00+00:00",
+   "league": "la-liga",
+   "round": "Regular Season - 20",
+   "home": "Levante",
+   "away": "Espanyol",
+   "pHome": 0.348,
+   "pDraw": 0.2849,
+   "pAway": 0.3672,
+   "xgHome": 1.37,
+   "xgAway": 1.41,
+   "url": "https://theopenmodel.com/match/levante-vs-espanyol-2027-01-15/"
+  },
+  {
    "date": "2027-01-16T12:30:00+00:00",
    "league": "premier-league",
    "round": "Regular Season - 21",
@@ -11246,6 +11259,19 @@
    "xgHome": 1.23,
    "xgAway": 1.55,
    "url": "https://theopenmodel.com/match/coventry-vs-everton-2027-01-16/"
+  },
+  {
+   "date": "2027-01-16T13:00:00+00:00",
+   "league": "la-liga",
+   "round": "Regular Season - 20",
+   "home": "Villarreal",
+   "away": "Alaves",
+   "pHome": 0.5332,
+   "pDraw": 0.2634,
+   "pAway": 0.2034,
+   "xgHome": 1.76,
+   "xgAway": 1.02,
+   "url": "https://theopenmodel.com/match/villarreal-vs-alaves-2027-01-16/"
   },
   {
    "date": "2027-01-16T14:00:00+00:00",
@@ -11391,6 +11417,19 @@
    "url": "https://theopenmodel.com/match/hull-vs-arsenal-2027-01-16/"
   },
   {
+   "date": "2027-01-16T15:15:00+00:00",
+   "league": "la-liga",
+   "round": "Regular Season - 20",
+   "home": "Atletico",
+   "away": "Sociedad",
+   "pHome": 0.6607,
+   "pDraw": 0.2237,
+   "pAway": 0.1156,
+   "xgHome": 2.03,
+   "xgAway": 0.75,
+   "url": "https://theopenmodel.com/match/atletico-vs-sociedad-2027-01-16/"
+  },
+  {
    "date": "2027-01-16T16:15:00+00:00",
    "league": "ligue-1",
    "round": "Regular Season - 16",
@@ -11428,6 +11467,19 @@
    "xgHome": 1.8,
    "xgAway": 0.98,
    "url": "https://theopenmodel.com/match/aston-villa-vs-man-united-2027-01-16/"
+  },
+  {
+   "date": "2027-01-16T17:30:00+00:00",
+   "league": "la-liga",
+   "round": "Regular Season - 20",
+   "home": "Betis",
+   "away": "Depor",
+   "pHome": 0.6324,
+   "pDraw": 0.2342,
+   "pAway": 0.1335,
+   "xgHome": 1.97,
+   "xgAway": 0.81,
+   "url": "https://theopenmodel.com/match/betis-vs-depor-2027-01-16/"
   },
   {
    "date": "2027-01-16T17:30:00+00:00",
@@ -11508,6 +11560,19 @@
    "url": "https://theopenmodel.com/match/auxerre-vs-troyes-2027-01-16/"
   },
   {
+   "date": "2027-01-16T20:00:00+00:00",
+   "league": "la-liga",
+   "round": "Regular Season - 20",
+   "home": "Malaga",
+   "away": "Real Madrid",
+   "pHome": 0.0339,
+   "pDraw": 0.1453,
+   "pAway": 0.8208,
+   "xgHome": 0.37,
+   "xgAway": 2.41,
+   "url": "https://theopenmodel.com/match/malaga-vs-real-madrid-2027-01-16/"
+  },
+  {
    "date": "2027-01-17T11:30:00+00:00",
    "league": "serie-a",
    "round": "Regular Season - 20",
@@ -11519,6 +11584,19 @@
    "xgHome": 1.4,
    "xgAway": 1.39,
    "url": "https://theopenmodel.com/match/lecce-vs-udinese-2027-01-17/"
+  },
+  {
+   "date": "2027-01-17T13:00:00+00:00",
+   "league": "la-liga",
+   "round": "Regular Season - 20",
+   "home": "Getafe",
+   "away": "Bilbao",
+   "pHome": 0.2791,
+   "pDraw": 0.2798,
+   "pAway": 0.441,
+   "xgHome": 1.21,
+   "xgAway": 1.57,
+   "url": "https://theopenmodel.com/match/getafe-vs-bilbao-2027-01-17/"
   },
   {
    "date": "2027-01-17T14:00:00+00:00",
@@ -11573,7 +11651,7 @@
    "url": "https://theopenmodel.com/match/werder-vs-elversberg-2027-01-17/"
   },
   {
-   "date": "2027-01-17T16:00:00+00:00",
+   "date": "2027-01-17T15:15:00+00:00",
    "league": "la-liga",
    "round": "Regular Season - 20",
    "home": "Barcelona",
@@ -11584,123 +11662,6 @@
    "xgHome": 2.56,
    "xgAway": 0.3,
    "url": "https://theopenmodel.com/match/barcelona-vs-elche-2027-01-17/"
-  },
-  {
-   "date": "2027-01-17T16:00:00+00:00",
-   "league": "la-liga",
-   "round": "Regular Season - 20",
-   "home": "Atletico",
-   "away": "Sociedad",
-   "pHome": 0.6607,
-   "pDraw": 0.2237,
-   "pAway": 0.1156,
-   "xgHome": 2.03,
-   "xgAway": 0.75,
-   "url": "https://theopenmodel.com/match/atletico-vs-sociedad-2027-01-17/"
-  },
-  {
-   "date": "2027-01-17T16:00:00+00:00",
-   "league": "la-liga",
-   "round": "Regular Season - 20",
-   "home": "Villarreal",
-   "away": "Alaves",
-   "pHome": 0.5332,
-   "pDraw": 0.2634,
-   "pAway": 0.2034,
-   "xgHome": 1.76,
-   "xgAway": 1.02,
-   "url": "https://theopenmodel.com/match/villarreal-vs-alaves-2027-01-17/"
-  },
-  {
-   "date": "2027-01-17T16:00:00+00:00",
-   "league": "la-liga",
-   "round": "Regular Season - 20",
-   "home": "Malaga",
-   "away": "Real Madrid",
-   "pHome": 0.0339,
-   "pDraw": 0.1453,
-   "pAway": 0.8208,
-   "xgHome": 0.37,
-   "xgAway": 2.41,
-   "url": "https://theopenmodel.com/match/malaga-vs-real-madrid-2027-01-17/"
-  },
-  {
-   "date": "2027-01-17T16:00:00+00:00",
-   "league": "la-liga",
-   "round": "Regular Season - 20",
-   "home": "Celta",
-   "away": "Valencia",
-   "pHome": 0.3965,
-   "pDraw": 0.2838,
-   "pAway": 0.3197,
-   "xgHome": 1.48,
-   "xgAway": 1.31,
-   "url": "https://theopenmodel.com/match/celta-vs-valencia-2027-01-17/"
-  },
-  {
-   "date": "2027-01-17T16:00:00+00:00",
-   "league": "la-liga",
-   "round": "Regular Season - 20",
-   "home": "Levante",
-   "away": "Espanyol",
-   "pHome": 0.348,
-   "pDraw": 0.2849,
-   "pAway": 0.3672,
-   "xgHome": 1.37,
-   "xgAway": 1.41,
-   "url": "https://theopenmodel.com/match/levante-vs-espanyol-2027-01-17/"
-  },
-  {
-   "date": "2027-01-17T16:00:00+00:00",
-   "league": "la-liga",
-   "round": "Regular Season - 20",
-   "home": "Betis",
-   "away": "Depor",
-   "pHome": 0.6324,
-   "pDraw": 0.2342,
-   "pAway": 0.1335,
-   "xgHome": 1.97,
-   "xgAway": 0.81,
-   "url": "https://theopenmodel.com/match/betis-vs-depor-2027-01-17/"
-  },
-  {
-   "date": "2027-01-17T16:00:00+00:00",
-   "league": "la-liga",
-   "round": "Regular Season - 20",
-   "home": "Getafe",
-   "away": "Bilbao",
-   "pHome": 0.2791,
-   "pDraw": 0.2798,
-   "pAway": 0.441,
-   "xgHome": 1.21,
-   "xgAway": 1.57,
-   "url": "https://theopenmodel.com/match/getafe-vs-bilbao-2027-01-17/"
-  },
-  {
-   "date": "2027-01-17T16:00:00+00:00",
-   "league": "la-liga",
-   "round": "Regular Season - 20",
-   "home": "Rayo Vallecano",
-   "away": "Sevilla",
-   "pHome": 0.3802,
-   "pDraw": 0.2846,
-   "pAway": 0.3353,
-   "xgHome": 1.44,
-   "xgAway": 1.34,
-   "url": "https://theopenmodel.com/match/rayo-vallecano-vs-sevilla-2027-01-17/"
-  },
-  {
-   "date": "2027-01-17T16:00:00+00:00",
-   "league": "la-liga",
-   "round": "Regular Season - 20",
-   "home": "Santander",
-   "away": "Osasuna",
-   "pHome": 0.3891,
-   "pDraw": 0.2842,
-   "pAway": 0.3267,
-   "xgHome": 1.46,
-   "xgAway": 1.32,
-   "url": "https://theopenmodel.com/match/santander-vs-osasuna-2027-01-17/"
   },
   {
    "date": "2027-01-17T16:15:00+00:00",
@@ -11755,6 +11716,19 @@
    "url": "https://theopenmodel.com/match/milan-vs-torino-2027-01-17/"
   },
   {
+   "date": "2027-01-17T17:30:00+00:00",
+   "league": "la-liga",
+   "round": "Regular Season - 20",
+   "home": "Rayo Vallecano",
+   "away": "Sevilla",
+   "pHome": 0.3802,
+   "pDraw": 0.2846,
+   "pAway": 0.3353,
+   "xgHome": 1.44,
+   "xgAway": 1.34,
+   "url": "https://theopenmodel.com/match/rayo-vallecano-vs-sevilla-2027-01-17/"
+  },
+  {
    "date": "2027-01-17T19:45:00+00:00",
    "league": "serie-a",
    "round": "Regular Season - 20",
@@ -11781,6 +11755,19 @@
    "url": "https://theopenmodel.com/match/lyon-vs-lorient-2027-01-17/"
   },
   {
+   "date": "2027-01-17T20:00:00+00:00",
+   "league": "la-liga",
+   "round": "Regular Season - 20",
+   "home": "Celta",
+   "away": "Valencia",
+   "pHome": 0.3965,
+   "pDraw": 0.2838,
+   "pAway": 0.3197,
+   "xgHome": 1.48,
+   "xgAway": 1.31,
+   "url": "https://theopenmodel.com/match/celta-vs-valencia-2027-01-17/"
+  },
+  {
    "date": "2027-01-18T19:45:00+00:00",
    "league": "serie-a",
    "round": "Regular Season - 20",
@@ -11805,6 +11792,19 @@
    "xgHome": 1.41,
    "xgAway": 1.37,
    "url": "https://theopenmodel.com/match/brentford-vs-brighton-2027-01-18/"
+  },
+  {
+   "date": "2027-01-18T20:00:00+00:00",
+   "league": "la-liga",
+   "round": "Regular Season - 20",
+   "home": "Santander",
+   "away": "Osasuna",
+   "pHome": 0.3891,
+   "pDraw": 0.2842,
+   "pAway": 0.3267,
+   "xgHome": 1.46,
+   "xgAway": 1.32,
+   "url": "https://theopenmodel.com/match/santander-vs-osasuna-2027-01-18/"
   },
   {
    "date": "2027-01-22T19:30:00+00:00",
