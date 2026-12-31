@@ -1,24 +1,24 @@
 league,slug,club,elo,xPts,pTitle,pTop4,pRelegation
-premier-league,arsenal,"Arsenal",2061.7,83.3,0.7466,0.9888,0
-premier-league,man-city,"Man City",1983.8,74.1,0.1658,0.8722,0
-premier-league,aston-villa,"Aston Villa",1924.2,66.3,0.0348,0.5312,0.0004
-premier-league,liverpool,"Liverpool",1916.1,65.1,0.022,0.471,0
-premier-league,brighton,"Brighton",1910.7,64.5,0.017,0.4314,0.0002
-premier-league,brentford,"Brentford",1870.5,59.1,0.0052,0.193,0.0028
-premier-league,leeds,"Leeds",1847.8,56.3,0.0018,0.1096,0.0052
-premier-league,bournemouth,"Bournemouth",1848.1,56.3,0.0022,0.1172,0.0052
-premier-league,newcastle,"Newcastle",1848.5,56.2,0.003,0.1138,0.0036
-premier-league,chelsea,"Chelsea",1835.5,54.5,0.001,0.0712,0.0082
-premier-league,man-united,"Man United",1810.4,51.2,0,0.0396,0.0314
-premier-league,tottenham,"Tottenham",1796.9,49.6,0.0004,0.0274,0.04
-premier-league,forest,"Forest",1792,49,0.0002,0.0212,0.0508
-premier-league,everton,"Everton",1763.1,45.1,0,0.0074,0.1206
-premier-league,fulham,"Fulham",1750.8,43.3,0,0.0028,0.1546
-premier-league,crystal-palace,"Crystal Palace",1736.8,41.9,0,0.0014,0.195
-premier-league,sunderland,"Sunderland",1734.4,41.5,0,0.0008,0.2126
-premier-league,hull,"Hull",1679.3,34.7,0,0,0.5682
-premier-league,coventry,"Coventry",1651.7,31.4,0,0,0.7492
-premier-league,ipswich,"Ipswich",1626.1,28.7,0,0,0.852
+premier-league,arsenal,"Arsenal",2065.6,83.4,0.7494,0.989,0
+premier-league,man-city,"Man City",1979.6,73.3,0.1526,0.8318,0
+premier-league,liverpool,"Liverpool",1937.3,67.9,0.0468,0.601,0.0002
+premier-league,brighton,"Brighton",1909.3,64.1,0.0196,0.3968,0.0002
+premier-league,aston-villa,"Aston Villa",1903.1,63.5,0.0134,0.3566,0
+premier-league,brentford,"Brentford",1879.2,60.1,0.007,0.2266,0.0008
+premier-league,leeds,"Leeds",1862.1,58,0.003,0.1468,0.0028
+premier-league,bournemouth,"Bournemouth",1861.1,57.8,0.0038,0.1472,0.0012
+premier-league,chelsea,"Chelsea",1846.9,56,0.001,0.1098,0.0042
+premier-league,newcastle,"Newcastle",1845.1,55.8,0.0022,0.0978,0.004
+premier-league,man-united,"Man United",1819.6,52.5,0.001,0.0458,0.0152
+premier-league,tottenham,"Tottenham",1798.3,49.7,0,0.0242,0.0304
+premier-league,forest,"Forest",1795.4,49.1,0.0002,0.0162,0.0322
+premier-league,everton,"Everton",1767.3,45.8,0,0.0064,0.0744
+premier-league,fulham,"Fulham",1746.9,43,0,0.0014,0.1486
+premier-league,sunderland,"Sunderland",1725.2,40.3,0,0.0012,0.2322
+premier-league,crystal-palace,"Crystal Palace",1723.8,40.2,0,0.0014,0.2328
+premier-league,hull,"Hull",1665.1,33.4,0,0,0.6096
+premier-league,coventry,"Coventry",1642.9,30.8,0,0,0.7386
+premier-league,ipswich,"Ipswich",1614.7,27.5,0,0,0.8726
 la-liga,barcelona,"Barcelona",2015.9,91.7,0.731,0.9994,0
 la-liga,real-madrid,"Real Madrid",1953.2,85.4,0.2434,0.998,0
 la-liga,atletico,"Atletico",1865.5,75,0.0236,0.9124,0

@@ -1,206 +1,206 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "license": "CC BY 4.0 — link to theopenmodel.com",
  "rows": [
   {
    "league": "premier-league",
    "slug": "arsenal",
    "club": "Arsenal",
-   "elo": 2061.7,
-   "title": 0.7466,
-   "top4": 0.9888,
+   "elo": 2065.6,
+   "title": 0.7494,
+   "top4": 0.989,
    "releg": 0,
-   "xPts": 83.3
+   "xPts": 83.4
   },
   {
    "league": "premier-league",
    "slug": "man-city",
    "club": "Man City",
-   "elo": 1983.8,
-   "title": 0.1658,
-   "top4": 0.8722,
+   "elo": 1979.6,
+   "title": 0.1526,
+   "top4": 0.8318,
    "releg": 0,
-   "xPts": 74.1
-  },
-  {
-   "league": "premier-league",
-   "slug": "aston-villa",
-   "club": "Aston Villa",
-   "elo": 1924.2,
-   "title": 0.0348,
-   "top4": 0.5312,
-   "releg": 0.0004,
-   "xPts": 66.3
+   "xPts": 73.3
   },
   {
    "league": "premier-league",
    "slug": "liverpool",
    "club": "Liverpool",
-   "elo": 1916.1,
-   "title": 0.022,
-   "top4": 0.471,
-   "releg": 0,
-   "xPts": 65.1
+   "elo": 1937.3,
+   "title": 0.0468,
+   "top4": 0.601,
+   "releg": 0.0002,
+   "xPts": 67.9
   },
   {
    "league": "premier-league",
    "slug": "brighton",
    "club": "Brighton",
-   "elo": 1910.7,
-   "title": 0.017,
-   "top4": 0.4314,
+   "elo": 1909.3,
+   "title": 0.0196,
+   "top4": 0.3968,
    "releg": 0.0002,
-   "xPts": 64.5
+   "xPts": 64.1
+  },
+  {
+   "league": "premier-league",
+   "slug": "aston-villa",
+   "club": "Aston Villa",
+   "elo": 1903.1,
+   "title": 0.0134,
+   "top4": 0.3566,
+   "releg": 0,
+   "xPts": 63.5
   },
   {
    "league": "premier-league",
    "slug": "brentford",
    "club": "Brentford",
-   "elo": 1870.5,
-   "title": 0.0052,
-   "top4": 0.193,
-   "releg": 0.0028,
-   "xPts": 59.1
+   "elo": 1879.2,
+   "title": 0.007,
+   "top4": 0.2266,
+   "releg": 0.0008,
+   "xPts": 60.1
   },
   {
    "league": "premier-league",
    "slug": "leeds",
    "club": "Leeds",
-   "elo": 1847.8,
-   "title": 0.0018,
-   "top4": 0.1096,
-   "releg": 0.0052,
-   "xPts": 56.3
+   "elo": 1862.1,
+   "title": 0.003,
+   "top4": 0.1468,
+   "releg": 0.0028,
+   "xPts": 58
   },
   {
    "league": "premier-league",
    "slug": "bournemouth",
    "club": "Bournemouth",
-   "elo": 1848.1,
-   "title": 0.0022,
-   "top4": 0.1172,
-   "releg": 0.0052,
-   "xPts": 56.3
-  },
-  {
-   "league": "premier-league",
-   "slug": "newcastle",
-   "club": "Newcastle",
-   "elo": 1848.5,
-   "title": 0.003,
-   "top4": 0.1138,
-   "releg": 0.0036,
-   "xPts": 56.2
+   "elo": 1861.1,
+   "title": 0.0038,
+   "top4": 0.1472,
+   "releg": 0.0012,
+   "xPts": 57.8
   },
   {
    "league": "premier-league",
    "slug": "chelsea",
    "club": "Chelsea",
-   "elo": 1835.5,
+   "elo": 1846.9,
    "title": 0.001,
-   "top4": 0.0712,
-   "releg": 0.0082,
-   "xPts": 54.5
+   "top4": 0.1098,
+   "releg": 0.0042,
+   "xPts": 56
+  },
+  {
+   "league": "premier-league",
+   "slug": "newcastle",
+   "club": "Newcastle",
+   "elo": 1845.1,
+   "title": 0.0022,
+   "top4": 0.0978,
+   "releg": 0.004,
+   "xPts": 55.8
   },
   {
    "league": "premier-league",
    "slug": "man-united",
    "club": "Man United",
-   "elo": 1810.4,
-   "title": 0,
-   "top4": 0.0396,
-   "releg": 0.0314,
-   "xPts": 51.2
+   "elo": 1819.6,
+   "title": 0.001,
+   "top4": 0.0458,
+   "releg": 0.0152,
+   "xPts": 52.5
   },
   {
    "league": "premier-league",
    "slug": "tottenham",
    "club": "Tottenham",
-   "elo": 1796.9,
-   "title": 0.0004,
-   "top4": 0.0274,
-   "releg": 0.04,
-   "xPts": 49.6
+   "elo": 1798.3,
+   "title": 0,
+   "top4": 0.0242,
+   "releg": 0.0304,
+   "xPts": 49.7
   },
   {
    "league": "premier-league",
    "slug": "forest",
    "club": "Forest",
-   "elo": 1792,
+   "elo": 1795.4,
    "title": 0.0002,
-   "top4": 0.0212,
-   "releg": 0.0508,
-   "xPts": 49
+   "top4": 0.0162,
+   "releg": 0.0322,
+   "xPts": 49.1
   },
   {
    "league": "premier-league",
    "slug": "everton",
    "club": "Everton",
-   "elo": 1763.1,
+   "elo": 1767.3,
    "title": 0,
-   "top4": 0.0074,
-   "releg": 0.1206,
-   "xPts": 45.1
+   "top4": 0.0064,
+   "releg": 0.0744,
+   "xPts": 45.8
   },
   {
    "league": "premier-league",
    "slug": "fulham",
    "club": "Fulham",
-   "elo": 1750.8,
-   "title": 0,
-   "top4": 0.0028,
-   "releg": 0.1546,
-   "xPts": 43.3
-  },
-  {
-   "league": "premier-league",
-   "slug": "crystal-palace",
-   "club": "Crystal Palace",
-   "elo": 1736.8,
+   "elo": 1746.9,
    "title": 0,
    "top4": 0.0014,
-   "releg": 0.195,
-   "xPts": 41.9
+   "releg": 0.1486,
+   "xPts": 43
   },
   {
    "league": "premier-league",
    "slug": "sunderland",
    "club": "Sunderland",
-   "elo": 1734.4,
+   "elo": 1725.2,
    "title": 0,
-   "top4": 0.0008,
-   "releg": 0.2126,
-   "xPts": 41.5
+   "top4": 0.0012,
+   "releg": 0.2322,
+   "xPts": 40.3
+  },
+  {
+   "league": "premier-league",
+   "slug": "crystal-palace",
+   "club": "Crystal Palace",
+   "elo": 1723.8,
+   "title": 0,
+   "top4": 0.0014,
+   "releg": 0.2328,
+   "xPts": 40.2
   },
   {
    "league": "premier-league",
    "slug": "hull",
    "club": "Hull",
-   "elo": 1679.3,
+   "elo": 1665.1,
    "title": 0,
    "top4": 0,
-   "releg": 0.5682,
-   "xPts": 34.7
+   "releg": 0.6096,
+   "xPts": 33.4
   },
   {
    "league": "premier-league",
    "slug": "coventry",
    "club": "Coventry",
-   "elo": 1651.7,
+   "elo": 1642.9,
    "title": 0,
    "top4": 0,
-   "releg": 0.7492,
-   "xPts": 31.4
+   "releg": 0.7386,
+   "xPts": 30.8
   },
   {
    "league": "premier-league",
    "slug": "ipswich",
    "club": "Ipswich",
-   "elo": 1626.1,
+   "elo": 1614.7,
    "title": 0,
    "top4": 0,
-   "releg": 0.852,
-   "xPts": 28.7
+   "releg": 0.8726,
+   "xPts": 27.5
   },
   {
    "league": "la-liga",

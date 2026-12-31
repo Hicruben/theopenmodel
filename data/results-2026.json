@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:31:35.911Z",
+ "updated": "2026-12-31T11:28:58.475Z",
  "results": {
   "1550087": {
    "id": 1550087,
@@ -6383,6 +6383,146 @@
     "h": 2.16,
     "d": 3.55,
     "a": 3.18
+   }
+  },
+  "1557537": {
+   "id": 1557537,
+   "date": "2026-12-30T20:15:00+00:00",
+   "league": "premier-league",
+   "home": "Aston Villa",
+   "away": "Liverpool",
+   "hg": 2,
+   "ag": 5,
+   "odds": {
+    "h": 2.55,
+    "d": 3.73,
+    "a": 2.5
+   }
+  },
+  "1557538": {
+   "id": 1557538,
+   "date": "2026-12-30T19:30:00+00:00",
+   "league": "premier-league",
+   "home": "Coventry",
+   "away": "Brentford",
+   "hg": 1,
+   "ag": 3,
+   "odds": {
+    "h": 4.19,
+    "d": 3.92,
+    "a": 1.77
+   }
+  },
+  "1557539": {
+   "id": 1557539,
+   "date": "2026-12-30T19:30:00+00:00",
+   "league": "premier-league",
+   "home": "Crystal Palace",
+   "away": "Bournemouth",
+   "hg": 0,
+   "ag": 2,
+   "odds": {
+    "h": 3.36,
+    "d": 3.53,
+    "a": 2.09
+   }
+  },
+  "1557540": {
+   "id": 1557540,
+   "date": "2026-12-29T20:15:00+00:00",
+   "league": "premier-league",
+   "home": "Everton",
+   "away": "Man City",
+   "hg": 0,
+   "ag": 0,
+   "odds": {
+    "h": 5.46,
+    "d": 4.29,
+    "a": 1.55
+   }
+  },
+  "1557541": {
+   "id": 1557541,
+   "date": "2026-12-30T19:30:00+00:00",
+   "league": "premier-league",
+   "home": "Fulham",
+   "away": "Arsenal",
+   "hg": 1,
+   "ag": 2,
+   "odds": {
+    "h": 6.25,
+    "d": 4.05,
+    "a": 1.53
+   }
+  },
+  "1557542": {
+   "id": 1557542,
+   "date": "2026-12-29T19:30:00+00:00",
+   "league": "premier-league",
+   "home": "Hull",
+   "away": "Leeds",
+   "hg": 0,
+   "ag": 5,
+   "odds": {
+    "h": 4.56,
+    "d": 3.54,
+    "a": 1.79
+   }
+  },
+  "1557543": {
+   "id": 1557543,
+   "date": "2026-12-30T20:15:00+00:00",
+   "league": "premier-league",
+   "home": "Ipswich",
+   "away": "Chelsea",
+   "hg": 0,
+   "ag": 4,
+   "odds": {
+    "h": 4.86,
+    "d": 3.84,
+    "a": 1.69
+   }
+  },
+  "1557544": {
+   "id": 1557544,
+   "date": "2026-12-30T19:30:00+00:00",
+   "league": "premier-league",
+   "home": "Man United",
+   "away": "Sunderland",
+   "hg": 2,
+   "ag": 0,
+   "odds": {
+    "h": 1.49,
+    "d": 4.44,
+    "a": 6.18
+   }
+  },
+  "1557545": {
+   "id": 1557545,
+   "date": "2026-12-30T19:30:00+00:00",
+   "league": "premier-league",
+   "home": "Newcastle",
+   "away": "Forest",
+   "hg": 2,
+   "ag": 2,
+   "odds": {
+    "h": 1.95,
+    "d": 3.62,
+    "a": 3.7
+   }
+  },
+  "1557546": {
+   "id": 1557546,
+   "date": "2026-12-29T19:30:00+00:00",
+   "league": "premier-league",
+   "home": "Tottenham",
+   "away": "Brighton",
+   "hg": 1,
+   "ag": 1,
+   "odds": {
+    "h": 3.14,
+    "d": 3.41,
+    "a": 2.23
    }
   },
   "1570333": {
