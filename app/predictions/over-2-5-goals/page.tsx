@@ -35,7 +35,7 @@ export default function Over25PredictionsPage() {
     "@context": "https://schema.org",
     "@type": "ItemList",
     name: "Top Over 2.5 Goals Football Predictions",
-    numberOfItems: topOver.length,
+    numberOfItems: Math.min(10, topOver.length),
     itemListElement: topOver.slice(0, 10).map((item, idx) => ({
       "@type": "ListItem",
       position: idx + 1,

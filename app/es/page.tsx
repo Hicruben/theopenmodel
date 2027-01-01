@@ -31,7 +31,7 @@ export default function SpanishHubPage() {
   return (
     <main className="wrap" style={{ maxWidth: 1080 }} lang="es">
       <p className="crumbs">
-        <Link href="/">English</Link> › Español
+        <Link href="/">English</Link> · <Link href="/fr/">Français</Link> › Español
       </p>
       <h1 className="pagetitle" style={{ marginTop: 6 }}>
         Predicciones de fútbol y supercomputadora 2026–27

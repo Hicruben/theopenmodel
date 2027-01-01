@@ -86,7 +86,7 @@ export default function SpanishOver25Page() {
                     </Link>
                   </td>
                   <td className="mono" style={{ fontSize: 11.5, color: "var(--muted)" }}>{f.league.name}</td>
-                  <td className="num" style={{ fontSize: 11.5, color: "var(--muted)" }}><Kickoff iso={f.date} /></td>
+                  <td className="num" style={{ fontSize: 11.5, color: "var(--muted)" }}><Kickoff iso={f.date} locale="es-ES" /></td>
                   <td className="num r mono">{totalXg.toFixed(2)}</td>
                   <td className="num r" style={{ color: "var(--accent)", fontWeight: 700 }}>{pct(mk.over25)}</td>
                   <td className="num r mono" style={{ color: "var(--ink-soft)" }}>{fairOdds(mk.over25)}</td>

@@ -85,7 +85,7 @@ export default function FrenchWeekendPredictionsPage() {
           Vérifier un combiné →
         </Link>
         <Link href="/predictions/weekend/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
-          English version →
+          Version anglaise →
         </Link>
       </div>
 
@@ -155,7 +155,7 @@ export default function FrenchWeekendPredictionsPage() {
                       </Link>
                     </td>
                     <td className="num" style={{ fontSize: 11.5, color: "var(--muted)" }}>
-                      <Kickoff iso={f.date} />
+                      <Kickoff iso={f.date} locale="fr-FR" />
                     </td>
                     <td className="num r" style={p.home === topProb ? { color: "var(--accent)", fontWeight: 700 } : undefined}>{pct(p.home)}</td>
                     <td className="num r" style={p.draw === topProb ? { color: "var(--accent)", fontWeight: 700 } : undefined}>{pct(p.draw)}</td>

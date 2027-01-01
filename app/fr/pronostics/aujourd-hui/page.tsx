@@ -74,14 +74,14 @@ export default function FrenchTodayPredictionsPage() {
       </h1>
       <p className="pagedesc">
         {todayMatches.length > 0
-          ? `Les ${enriched.length} matchs du jour (${dateLabel}) dans les cinq grands championnats européens avec probabilités de victoire, nul, buts attendus (xG) et cotes justes.`
-          : `Pas de match aujourd'hui dans le Top 5 européen — voici la prochaine journée (${dateLabel}, ${enriched.length} matchs).`}{" "}
+          ? `${enriched.length === 1 ? "Le match du jour" : `Les ${enriched.length} matchs du jour`} (${dateLabel}) dans les cinq grands championnats européens avec probabilités de victoire, nul, buts attendus (xG) et cotes justes.`
+          : `Pas de match aujourd'hui dans le Top 5 européen — voici la prochaine journée (${dateLabel}, ${enriched.length} ${enriched.length === 1 ? "match" : "matchs"}).`}{" "}
         <Link href="/fr/pronostics/week-end/">Voir les pronostics du week-end →</Link>
       </p>
 
       <div style={{ display: "flex", flexWrap: "wrap", gap: 10, margin: "16px 0 24px" }}>
         <Link href="/fr/pronostics/week-end/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
-          Pronostics week-end →
+          Pronostics du week-end →
         </Link>
         <Link href="/fr/pronostics/plus-de-2-5-buts/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
           Plus de 2,5 buts →
@@ -93,7 +93,7 @@ export default function FrenchTodayPredictionsPage() {
           Superordinateur par ligue →
         </Link>
         <Link href="/predictions/today/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
-          English version →
+          Version anglaise →
         </Link>
       </div>
 
@@ -163,7 +163,7 @@ export default function FrenchTodayPredictionsPage() {
                       </Link>
                     </td>
                     <td className="num" style={{ fontSize: 11.5, color: "var(--muted)" }}>
-                      <Kickoff iso={f.date} />
+                      <Kickoff iso={f.date} locale="fr-FR" />
                     </td>
                     <td className="num r" style={p.home === topProb ? { color: "var(--accent)", fontWeight: 700 } : undefined}>{pct(p.home)}</td>
                     <td className="num r" style={p.draw === topProb ? { color: "var(--accent)", fontWeight: 700 } : undefined}>{pct(p.draw)}</td>

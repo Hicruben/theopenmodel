@@ -93,7 +93,7 @@ export default async function SpanishLeagueTablePage({ params }: { params: Promi
                     {o.club}
                   </Link>
                 </td>
-                <td className="num r" style={{ color: "var(--muted)" }}>{o.elo}</td>
+                <td className="num r" style={{ color: "var(--muted)" }}>{Math.round(o.elo)}</td>
                 <td className="num r"><b>{o.avgPts.toFixed(1)}</b></td>
                 <td className="num c" style={shade(o.title, "gold")}>{pct(o.title)}</td>
                 <td className="num c" style={shade(o.top4, "green")}>{pct(o.top4)}</td>

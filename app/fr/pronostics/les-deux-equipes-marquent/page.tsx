@@ -33,7 +33,7 @@ export default function FrenchBttsPage() {
     "@context": "https://schema.org",
     "@type": "ItemList",
     name: "Pronostics Les Deux Équipes Marquent (BTTS) — Top 20 prochains matchs",
-    numberOfItems: topBtts.length,
+    numberOfItems: Math.min(10, topBtts.length),
     itemListElement: topBtts.slice(0, 10).map((item, idx) => ({
       "@type": "ListItem",
       position: idx + 1,
@@ -64,10 +64,10 @@ export default function FrenchBttsPage() {
           Plus de 2,5 buts →
         </Link>
         <Link href="/fr/pronostics/week-end/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
-          Week-end →
+          Pronostics du week-end →
         </Link>
         <Link href="/predictions/btts/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
-          English version →
+          Version anglaise →
         </Link>
       </div>
 
@@ -101,7 +101,7 @@ export default function FrenchBttsPage() {
                     </Link>
                   </td>
                   <td className="mono" style={{ fontSize: 11.5, color: "var(--muted)" }}>{f.league.name}</td>
-                  <td className="num" style={{ fontSize: 11.5, color: "var(--muted)" }}><Kickoff iso={f.date} /></td>
+                  <td className="num" style={{ fontSize: 11.5, color: "var(--muted)" }}><Kickoff iso={f.date} locale="fr-FR" /></td>
                   <td className="num r mono">{p.xgHome.toFixed(2)}</td>
                   <td className="num r mono">{p.xgAway.toFixed(2)}</td>
                   <td className="num r" style={{ color: "var(--accent)", fontWeight: 700 }}>{pct(mk.btts)}</td>

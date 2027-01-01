@@ -34,7 +34,7 @@ export default function BttsPredictionsPage() {
     "@context": "https://schema.org",
     "@type": "ItemList",
     name: "Top Both Teams to Score (BTTS) Football Predictions",
-    numberOfItems: topBtts.length,
+    numberOfItems: Math.min(10, topBtts.length),
     itemListElement: topBtts.slice(0, 10).map((item, idx) => ({
       "@type": "ListItem",
       position: idx + 1,

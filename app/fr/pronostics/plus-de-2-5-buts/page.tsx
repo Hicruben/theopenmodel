@@ -33,7 +33,7 @@ export default function FrenchOver25Page() {
     "@context": "https://schema.org",
     "@type": "ItemList",
     name: "Pronostics Plus de 2,5 buts — Top 20 prochains matchs",
-    numberOfItems: topOver.length,
+    numberOfItems: Math.min(10, topOver.length),
     itemListElement: topOver.slice(0, 10).map((item, idx) => ({
       "@type": "ListItem",
       position: idx + 1,
@@ -61,13 +61,13 @@ export default function FrenchOver25Page() {
           Pronostics d&apos;aujourd&apos;hui →
         </Link>
         <Link href="/fr/pronostics/week-end/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
-          Pronostics week-end →
+          Pronostics du week-end →
         </Link>
         <Link href="/fr/pronostics/les-deux-equipes-marquent/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
           Les deux équipes marquent →
         </Link>
         <Link href="/predictions/over-2-5-goals/" className="btn" style={{ fontSize: 12, padding: "8px 14px" }}>
-          English version →
+          Version anglaise →
         </Link>
       </div>
 
@@ -100,7 +100,7 @@ export default function FrenchOver25Page() {
                     </Link>
                   </td>
                   <td className="mono" style={{ fontSize: 11.5, color: "var(--muted)" }}>{f.league.name}</td>
-                  <td className="num" style={{ fontSize: 11.5, color: "var(--muted)" }}><Kickoff iso={f.date} /></td>
+                  <td className="num" style={{ fontSize: 11.5, color: "var(--muted)" }}><Kickoff iso={f.date} locale="fr-FR" /></td>
                   <td className="num r mono">{totalXg.toFixed(2)}</td>
                   <td className="num r" style={{ color: "var(--accent)", fontWeight: 700 }}>{pct(mk.over25)}</td>
                   <td className="num r mono" style={{ color: "var(--ink-soft)" }}>{fairOdds(mk.over25)}</td>

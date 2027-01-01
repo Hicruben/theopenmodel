@@ -2,14 +2,14 @@
 // Kickoff time in the visitor's timezone (UTC until hydration).
 import { useEffect, useState } from "react";
 
-export function Kickoff({ iso, style }: { iso: string; style?: "long" | "time" }) {
+export function Kickoff({ iso, style, locale = "en-GB" }: { iso: string; style?: "long" | "time"; locale?: string }) {
   const [txt, setTxt] = useState(() => iso.slice(0, 16).replace("T", " ") + " UTC");
   useEffect(() => {
     const d = new Date(iso);
     setTxt(style === "time"
-      ? d.toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" })
-      : d.toLocaleString(undefined, { weekday: "short", month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" }));
-  }, [iso, style]);
+      ? d.toLocaleTimeString(locale, { hour: "2-digit", minute: "2-digit" })
+      : d.toLocaleString(locale, { weekday: "short", month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" }));
+  }, [iso, style, locale]);
   return <span className="tnum">{txt}</span>;
 }
 
