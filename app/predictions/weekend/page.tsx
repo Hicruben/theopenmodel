@@ -17,6 +17,7 @@ export const metadata = {
     languages: {
       en: "/predictions/weekend/",
       es: "/es/predicciones/fin-de-semana/",
+      fr: "/fr/pronostics/week-end/",
     },
   },
 };

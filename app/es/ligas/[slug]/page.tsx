@@ -21,6 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       languages: {
         en: `/league/${league.slug}/table/`,
         es: `/es/ligas/${league.slug}/`,
+        fr: `/fr/ligues/${league.slug}/`,
       },
     },
   };

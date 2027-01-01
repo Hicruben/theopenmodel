@@ -15,6 +15,7 @@ export const metadata = {
     languages: {
       en: "/predictions/over-2-5-goals/",
       es: "/es/predicciones/mas-de-2-5-goles/",
+      fr: "/fr/pronostics/plus-de-2-5-buts/",
     },
   },
 };

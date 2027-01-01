@@ -16,6 +16,7 @@ export const metadata = {
     languages: {
       en: "/predictions/today/",
       es: "/es/predicciones/hoy/",
+      fr: "/fr/pronostics/aujourd-hui/",
     },
   },
 };

@@ -7,14 +7,15 @@ import { Crest } from "../../components/Crest";
 import { Kickoff } from "../../components/Kickoff";
 
 export const metadata = {
-  title: "BTTS Predictions Today — Both Teams to Score % & Fair Odds",
+  title: "Both Teams to Score (BTTS) Predictions Today — Probability & Fair Odds",
   description:
-    "Daily updated Both Teams to Score (BTTS) football predictions across Europe's top five leagues. Statistical probabilities, expected goals and break-even fair odds from our open-source model.",
+    "Daily updated Both Teams to Score (BTTS Yes & No) football predictions across the Premier League, La Liga, Serie A, Bundesliga and Ligue 1. Model probabilities, xG and break-even fair odds.",
   alternates: {
     canonical: "/predictions/btts/",
     languages: {
       en: "/predictions/btts/",
       es: "/es/predicciones/ambos-marcan/",
+      fr: "/fr/pronostics/les-deux-equipes-marquent/",
     },
   },
 };
@@ -27,6 +28,7 @@ export default function BttsPredictionsPage() {
   });
 
   const topBtts = [...pool].sort((a, b) => b.mk.btts - a.mk.btts).slice(0, 20);
+  const topNoBtts = [...pool].sort((a, b) => a.mk.btts - b.mk.btts).slice(0, 10);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -70,7 +72,7 @@ export default function BttsPredictionsPage() {
         </Link>
       </div>
 
-      <section>
+      <section style={{ marginBottom: 30 }}>
         <div className="lg-head">
           <h2>Highest BTTS probabilities</h2>
           <span className="updated">top 20 upcoming matches</span>
@@ -108,6 +110,50 @@ export default function BttsPredictionsPage() {
                   <td className="num r" style={{ color: "var(--ink-soft)" }}>{pct(mk.over25)}</td>
                 </tr>
               ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <div className="lg-head">
+          <h2>Most likely BTTS No (clean-sheet watch)</h2>
+          <span className="updated">lowest both-teams-to-score %</span>
+        </div>
+        <div className="panel tight" style={{ overflowX: "auto" }}>
+          <table className="data">
+            <thead>
+              <tr>
+                <th>Match</th>
+                <th>League</th>
+                <th>Kickoff</th>
+                <th className="r">Home xG</th>
+                <th className="r">Away xG</th>
+                <th className="r">BTTS No</th>
+                <th className="r">Fair odds</th>
+              </tr>
+            </thead>
+            <tbody>
+              {topNoBtts.map(({ f, p, mk }) => {
+                const bttsNo = Math.max(0.01, 1 - mk.btts);
+                return (
+                  <tr key={f.id}>
+                    <td>
+                      <Link href={`/match/${f.slug}/`} style={{ display: "inline-flex", alignItems: "center", gap: 8 }}>
+                        <Crest club={f.home.club} slug={f.home.slug} size="sm" />
+                        {f.home.club} <span style={{ color: "var(--muted)", fontWeight: 400 }}>v</span> {f.away.club}
+                        <Crest club={f.away.club} slug={f.away.slug} size="sm" />
+                      </Link>
+                    </td>
+                    <td className="mono" style={{ fontSize: 11.5, color: "var(--muted)" }}>{f.league.name}</td>
+                    <td className="num" style={{ fontSize: 11.5, color: "var(--muted)" }}><Kickoff iso={f.date} /></td>
+                    <td className="num r mono">{p.xgHome.toFixed(2)}</td>
+                    <td className="num r mono">{p.xgAway.toFixed(2)}</td>
+                    <td className="num r" style={{ color: "var(--win)", fontWeight: 700 }}>{pct(bttsNo)}</td>
+                    <td className="num r mono" style={{ color: "var(--ink-soft)" }}>{fairOdds(bttsNo)}</td>
+                  </tr>
+                );
+              })}
             </tbody>
           </table>
         </div>

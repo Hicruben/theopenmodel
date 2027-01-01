@@ -104,6 +104,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <li><a href="https://t.me/world26ai">Telegram</a></li>
                 <li><Link href="/world-cup-2026/">World Cup 2026 archive</Link></li>
                 <li><Link href="/es/">Español (Predicciones)</Link></li>
+                <li><Link href="/fr/">Français (Pronostics)</Link></li>
               </ul>
             </div>
           </div>

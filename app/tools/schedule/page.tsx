@@ -3,9 +3,9 @@ import { allScheduleDifficulty } from "@/lib/schedule";
 import { ScheduleDifficultyTable } from "../../components/ScheduleDifficultyTable";
 
 export const metadata = {
-  title: "Fixture Difficulty Rating (Next 5 Matches) — Strength of Schedule",
+  title: "Premier League & Europe Fixture Difficulty (Next 5 Games) — Easiest Runs",
   description:
-    "Compare the next 5 upcoming fixtures for all 96 clubs across the Premier League, La Liga, Serie A, Bundesliga and Ligue 1, ranked by home/away-adjusted opponent Elo.",
+    "Who has the easiest and hardest next 5 matches? Live strength-of-schedule tracker for all 96 clubs in the Premier League, La Liga, Serie A, Bundesliga and Ligue 1 — built for FPL and form checks.",
   alternates: { canonical: "/tools/schedule/" },
 };
 

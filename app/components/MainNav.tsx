@@ -18,6 +18,7 @@ const LINKS = [
   { href: "/tools/", label: "Tools" },
   { href: "/guide/", label: "How it works" },
   { href: "/es/", label: "ES" },
+  { href: "/fr/", label: "FR" },
 ];
 
 // On desktop these lower-priority links collapse first; on mobile all show in the drawer.

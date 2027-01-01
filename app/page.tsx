@@ -11,6 +11,17 @@ import { NewsletterSignup } from "./components/NewsletterSignup";
 import { SeasonRaces } from "./components/SeasonRaces";
 import { MyClubsBar, type ClubBrief } from "./components/MyClubsBar";
 
+export const metadata = {
+  alternates: {
+    canonical: "/",
+    languages: {
+      en: "/",
+      es: "/es/",
+      fr: "/fr/",
+    },
+  },
+};
+
 function explainFixture(home: string, homeElo: number, away: string, awayElo: number) {
   const gap = Math.round(Math.abs(homeElo - awayElo));
   if (gap < 30) {

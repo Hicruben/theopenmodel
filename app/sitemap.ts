@@ -23,6 +23,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE}/es/predicciones/fin-de-semana/`, changeFrequency: "daily", priority: 0.9, lastModified: now },
     { url: `${SITE}/es/predicciones/mas-de-2-5-goles/`, changeFrequency: "daily", priority: 0.85, lastModified: now },
     { url: `${SITE}/es/predicciones/ambos-marcan/`, changeFrequency: "daily", priority: 0.85, lastModified: now },
+    { url: `${SITE}/fr/`, changeFrequency: "daily", priority: 0.9, lastModified: now },
+    { url: `${SITE}/fr/pronostics/aujourd-hui/`, changeFrequency: "daily", priority: 0.9, lastModified: now },
+    { url: `${SITE}/fr/pronostics/week-end/`, changeFrequency: "daily", priority: 0.9, lastModified: now },
+    { url: `${SITE}/fr/pronostics/plus-de-2-5-buts/`, changeFrequency: "daily", priority: 0.85, lastModified: now },
+    { url: `${SITE}/fr/pronostics/les-deux-equipes-marquent/`, changeFrequency: "daily", priority: 0.85, lastModified: now },
     { url: `${SITE}/matches/`, changeFrequency: "daily", priority: 0.9, lastModified: now },
     { url: `${SITE}/scores/`, changeFrequency: "daily", priority: 0.85, lastModified: now },
     { url: `${SITE}/tools/`, changeFrequency: "weekly", priority: 0.8 },
@@ -47,6 +52,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE}/league/${l.slug}/fixtures/`, changeFrequency: "daily" as const, priority: 0.7, lastModified: now },
     { url: `${SITE}/league/${l.slug}/scorers/`, changeFrequency: "weekly" as const, priority: 0.65 },
     { url: `${SITE}/es/ligas/${l.slug}/`, changeFrequency: "daily" as const, priority: 0.85, lastModified: now },
+    { url: `${SITE}/fr/ligues/${l.slug}/`, changeFrequency: "daily" as const, priority: 0.85, lastModified: now },
   ]);
   const teams = LEAGUES.flatMap((l) => leagueClubs(l)).map((c) => ({
     url: `${SITE}/team/${c.slug}/`, changeFrequency: "daily" as const, priority: 0.6, lastModified: now,
