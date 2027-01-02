@@ -17,6 +17,7 @@ export const metadata = {
       en: "/",
       es: "/es/",
       fr: "/fr/",
+      pt: "/pt/",
     },
   },
 };
@@ -31,7 +32,7 @@ export default function FrenchHubPage() {
   return (
     <main className="wrap" style={{ maxWidth: 1080 }} lang="fr">
       <p className="crumbs">
-        <Link href="/">English</Link> · <Link href="/es/">Español</Link> › Français
+        <Link href="/">English</Link> · <Link href="/es/">Español</Link> · <Link href="/pt/">Português</Link> › Français
       </p>
       <h1 className="pagetitle" style={{ marginTop: 6 }}>
         Pronostics foot et superordinateur 2026–27

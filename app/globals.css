@@ -105,7 +105,7 @@ nav.main { display: flex; align-items: center; justify-content: center; gap: 2px
 nav.main a {
   font-family: var(--font-body); font-size: 12px; font-weight: 500; letter-spacing: 0;
   color: var(--ink-soft); text-decoration: none; white-space: nowrap;
-  padding: 8px 8px; border-radius: 0;
+  padding: 8px 7px; border-radius: 0;
 }
 nav.main a:hover { color: var(--accent); background: transparent; box-shadow: inset 0 -1px 0 var(--accent); }
 nav.main a.is-active { color: var(--ink); box-shadow: inset 0 -1px 0 var(--accent); }
@@ -115,7 +115,7 @@ nav.main a.cta {
 }
 nav.main a.cta:hover { background: var(--accent-solid); border-color: var(--accent-solid); color: var(--button-ink); box-shadow: none; }
 nav.main a:active { transform: translateY(1px); }
-@media (min-width: 981px) and (max-width: 1220px) { nav.main a.hide-sm { display: none; } }
+@media (min-width: 981px) and (max-width: 1250px) { nav.main a.hide-sm { display: none; } }
 
 /* ── Mobile navigation (hamburger drawer) ───────────────── */
 .nav-toggle { display: none; }
@@ -1667,14 +1667,8 @@ footer.site a { text-decoration-color: var(--rule-strong); }
 }
 
 @media (max-width: 720px) {
-  header.site .inner { flex-wrap: wrap; padding-bottom: 0; }
   .header-model-status { display: none; }
-  nav.main { order: 3; width: calc(100% + 40px); justify-content: flex-start; margin: 0 -20px; padding: 0 14px; overflow-x: auto; border-top: 1px solid var(--rule); scrollbar-width: none; }
-  nav.main::-webkit-scrollbar { display: none; }
-  nav.main a, nav.main a.cta { display: inline-flex; align-items: center; flex: none; min-height: 44px; margin: 0; padding: 10px 10px; font-size: 9.5px; scroll-snap-align: start; }
-  nav.main a.cta { order: -1; }
-  nav.main a.hide-sm { display: none; }
-  #main-content, #live, #scenario, #matchup { scroll-margin-top: 108px; }
+  #main-content, #live, #scenario, #matchup { scroll-margin-top: 84px; }
   .football-desk { padding-top: 44px; padding-bottom: 44px; }
   .desk-heading { gap: 20px; margin-bottom: 24px; }
   .desk-heading h2 { font-size: 40px; }

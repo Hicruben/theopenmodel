@@ -72,3 +72,28 @@ export function uclTitleShares(standings: UclStandingRow[]): Map<number, number>
   const total = weights.reduce((s, x) => s + x.w, 0);
   return new Map(weights.map((x) => [x.id, x.w / total]));
 }
+
+function slugPart(name: string): string {
+  return name
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/ø/gi, "o")
+    .replace(/ł/gi, "l")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
+export function uclSlug(m: UclMatch): string {
+  return `${slugPart(m.home.name)}-vs-${slugPart(m.away.name)}-${m.date.slice(0, 10)}`;
+}
+
+export function uclAllMatches(): (UclMatch & { slug: string })[] {
+  const data = uclData();
+  if (!data) return [];
+  return data.matches.map((m) => ({ ...m, slug: uclSlug(m) }));
+}
+
+export function uclMatchBySlug(slug: string): (UclMatch & { slug: string }) | undefined {
+  return uclAllMatches().find((m) => m.slug === slug);
+}

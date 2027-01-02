@@ -18,6 +18,7 @@ export const metadata = {
       en: "/predictions/today/",
       es: "/es/predicciones/hoy/",
       fr: "/fr/pronostics/aujourd-hui/",
+      pt: "/pt/palpites/hoje/",
     },
   },
 };

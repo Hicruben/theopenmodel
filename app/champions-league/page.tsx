@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { uclData, uclTitleShares } from "@/lib/ucl";
+import { uclData, uclSlug, uclTitleShares } from "@/lib/ucl";
 import { matchProb, marketProbs } from "@/lib/model";
 import { fairOdds } from "@/lib/editorial";
 import { pct, shade } from "@/lib/ui";
@@ -102,10 +102,15 @@ export default function ChampionsLeaguePage() {
                   const topP = Math.max(p.home, p.draw, p.away);
                   const lean = p.home >= p.away && p.home >= p.draw ? m.home.name : p.away >= p.home && p.away >= p.draw ? m.away.name : "Draw";
                   return (
-                    <article key={m.id} className="ucl-matchcard">
+                    <Link
+                      key={m.id}
+                      href={`/champions-league/${uclSlug(m)}/`}
+                      className="ucl-matchcard"
+                      style={{ textDecoration: "none", color: "inherit", display: "block" }}
+                    >
                       <div className="mc-top mono">
                         <span>{formatStage(m.stage, m.matchday)}</span>
-                        <Kickoff iso={m.date} />
+                        <Kickoff iso={m.date} locale="en-GB" />
                       </div>
                       <div className="mc-teams">
                         <span className="mc-team">
@@ -138,7 +143,7 @@ export default function ChampionsLeaguePage() {
                         <span>Lean: <b>{lean}</b> (Fair {fairOdds(topP)})</span>
                         <span>O2.5 {pct(mk.over25)} · BTTS {pct(mk.btts)}</span>
                       </div>
-                    </article>
+                    </Link>
                   );
                 })}
               </div>
@@ -185,7 +190,7 @@ export default function ChampionsLeaguePage() {
                       <td className="num r mono" style={{ fontSize: 11.5, color: "var(--ink-soft)" }}>{row.won}–{row.draw}–{row.lost}</td>
                       <td className="num r">{row.gd >= 0 ? `+${row.gd}` : row.gd}</td>
                       <td className="num r"><b>{row.pts}</b></td>
-                      <td className="num r" style={{ color: "var(--muted)" }}>{row.elo}</td>
+                      <td className="num r" style={{ color: "var(--muted)" }}>{Math.round(row.elo)}</td>
                       <td className="num c" style={share > 0 ? shade(share * 3.2, "gold") : undefined}>
                         {share > 0.004 ? pct(share) : "—"}
                       </td>
@@ -236,7 +241,11 @@ export default function ChampionsLeaguePage() {
                       return (
                         <tr key={m.id}>
                           <td className="num" style={{ color: "var(--muted)", fontSize: 11.5 }}>{m.date.slice(0, 10)}</td>
-                          <td><b>{m.home.name}</b> <span style={{ color: "var(--muted)" }}>vs</span> <b>{m.away.name}</b></td>
+                          <td>
+                            <Link href={`/champions-league/${uclSlug(m)}/`}>
+                              <b>{m.home.name}</b> <span style={{ color: "var(--muted)" }}>vs</span> <b>{m.away.name}</b>
+                            </Link>
+                          </td>
                           <td className="num c mono"><b>{m.score?.h}–{m.score?.a}</b></td>
                           <td className="num r mono" style={{ fontSize: 11.5, color: "var(--ink-soft)" }}>{lean}</td>
                         </tr>

@@ -18,6 +18,7 @@ export const metadata = {
       en: "/",
       es: "/es/",
       fr: "/fr/",
+      pt: "/pt/",
     },
   },
 };

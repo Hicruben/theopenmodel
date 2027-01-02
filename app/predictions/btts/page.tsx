@@ -16,6 +16,7 @@ export const metadata = {
       en: "/predictions/btts/",
       es: "/es/predicciones/ambos-marcan/",
       fr: "/fr/pronostics/les-deux-equipes-marquent/",
+      pt: "/pt/palpites/ambas-marcam/",
     },
   },
 };
