@@ -237,28 +237,33 @@ export default async function UclMatchPage({ params }: { params: Promise<{ slug:
             ].map(({ label, row, fallbackName }) => {
               const pips = row?.form ? row.form.split(",").slice(-5) : [];
               return (
-                <div key={label} className="form-side">
-                  <div className="form-side-head">
-                    <span>{label} · {row?.name ?? fallbackName}</span>
-                    {row && <strong className="tnum">#{row.pos} · {row.pts} pts</strong>}
+                <div key={label} className="form-club-cell">
+                  <div className="form-club-head">
+                    <span className="form-club-name">{row?.name ?? fallbackName}</span>
+                    {row && <span className="form-club-rank tnum">#{row.pos} · {row.pts} pts</span>}
                   </div>
                   {row ? (
                     <>
-                      <div className="form-side-meta mono tnum">
-                        <span>{row.played}P · {row.won}W–{row.draw}D–{row.lost}L</span>
-                        <span>GD {row.gd >= 0 ? `+${row.gd}` : row.gd}</span>
-                        <span>Elo {Math.round(row.elo)}</span>
+                      <div className="form-club-stats tnum">
+                        <span>{label}</span>
+                        <span>Played <b>{row.played}</b></span>
+                        <span>W–D–L <b>{row.won}–{row.draw}–{row.lost}</b></span>
+                        <span>GD <b>{row.gd >= 0 ? `+${row.gd}` : row.gd}</b></span>
+                        <span>Elo <b>{Math.round(row.elo)}</b></span>
                       </div>
                       {pips.length > 0 && (
-                        <div className="form-pips" style={{ marginTop: 10 }}>
-                          {pips.map((ch, idx) => (
-                            <span
-                              key={idx}
-                              className={`form-pip ${ch === "W" ? "is-w" : ch === "L" ? "is-l" : "is-d"}`}
-                            >
-                              {ch}
-                            </span>
-                          ))}
+                        <div className="form-club-foot">
+                          <span className="eyebrow plain">Last 5 UCL</span>
+                          <span className="form-pips">
+                            {pips.map((ch, idx) => (
+                              <span
+                                key={idx}
+                                className={`form-pip ${ch === "W" ? "is-w" : ch === "L" ? "is-l" : "is-d"}`}
+                              >
+                                {ch}
+                              </span>
+                            ))}
+                          </span>
                         </div>
                       )}
                     </>
