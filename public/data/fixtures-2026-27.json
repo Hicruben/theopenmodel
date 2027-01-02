@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "license": "CC BY 4.0 — link to theopenmodel.com",
  "rows": [
   {
@@ -13916,32 +13916,6 @@
    "date": "2027-02-13T16:00:00+00:00",
    "league": "ligue-1",
    "round": "Regular Season - 20",
-   "home": "Toulouse",
-   "away": "Monaco",
-   "pHome": 0.3409,
-   "pDraw": 0.2847,
-   "pAway": 0.3744,
-   "xgHome": 1.35,
-   "xgAway": 1.43,
-   "url": "https://theopenmodel.com/match/toulouse-vs-monaco-2027-02-13/"
-  },
-  {
-   "date": "2027-02-13T16:00:00+00:00",
-   "league": "ligue-1",
-   "round": "Regular Season - 20",
-   "home": "Lorient",
-   "away": "Le Havre",
-   "pHome": 0.5919,
-   "pDraw": 0.2475,
-   "pAway": 0.1606,
-   "xgHome": 1.88,
-   "xgAway": 0.9,
-   "url": "https://theopenmodel.com/match/lorient-vs-le-havre-2027-02-13/"
-  },
-  {
-   "date": "2027-02-13T16:00:00+00:00",
-   "league": "ligue-1",
-   "round": "Regular Season - 20",
    "home": "Brest",
    "away": "Rennes",
    "pHome": 0.3427,
@@ -13950,32 +13924,6 @@
    "xgHome": 1.36,
    "xgAway": 1.42,
    "url": "https://theopenmodel.com/match/brest-vs-rennes-2027-02-13/"
-  },
-  {
-   "date": "2027-02-13T16:00:00+00:00",
-   "league": "ligue-1",
-   "round": "Regular Season - 20",
-   "home": "Auxerre",
-   "away": "Strasbourg",
-   "pHome": 0.3492,
-   "pDraw": 0.2849,
-   "pAway": 0.3659,
-   "xgHome": 1.37,
-   "xgAway": 1.41,
-   "url": "https://theopenmodel.com/match/auxerre-vs-strasbourg-2027-02-13/"
-  },
-  {
-   "date": "2027-02-13T16:00:00+00:00",
-   "league": "ligue-1",
-   "round": "Regular Season - 20",
-   "home": "Paris FC",
-   "away": "Troyes",
-   "pHome": 0.5988,
-   "pDraw": 0.2454,
-   "pAway": 0.1558,
-   "xgHome": 1.9,
-   "xgAway": 0.88,
-   "url": "https://theopenmodel.com/match/paris-fc-vs-troyes-2027-02-13/"
   },
   {
    "date": "2027-02-13T16:00:00+00:00",
@@ -14002,6 +13950,58 @@
    "xgHome": 1.56,
    "xgAway": 1.22,
    "url": "https://theopenmodel.com/match/koeln-vs-hamburg-2027-02-13/"
+  },
+  {
+   "date": "2027-02-13T19:45:00+00:00",
+   "league": "ligue-1",
+   "round": "Regular Season - 20",
+   "home": "Lorient",
+   "away": "Le Havre",
+   "pHome": 0.5919,
+   "pDraw": 0.2475,
+   "pAway": 0.1606,
+   "xgHome": 1.88,
+   "xgAway": 0.9,
+   "url": "https://theopenmodel.com/match/lorient-vs-le-havre-2027-02-13/"
+  },
+  {
+   "date": "2027-02-13T19:45:00+00:00",
+   "league": "ligue-1",
+   "round": "Regular Season - 20",
+   "home": "Auxerre",
+   "away": "Strasbourg",
+   "pHome": 0.3492,
+   "pDraw": 0.2849,
+   "pAway": 0.3659,
+   "xgHome": 1.37,
+   "xgAway": 1.41,
+   "url": "https://theopenmodel.com/match/auxerre-vs-strasbourg-2027-02-13/"
+  },
+  {
+   "date": "2027-02-13T19:45:00+00:00",
+   "league": "ligue-1",
+   "round": "Regular Season - 20",
+   "home": "Paris FC",
+   "away": "Troyes",
+   "pHome": 0.5988,
+   "pDraw": 0.2454,
+   "pAway": 0.1558,
+   "xgHome": 1.9,
+   "xgAway": 0.88,
+   "url": "https://theopenmodel.com/match/paris-fc-vs-troyes-2027-02-13/"
+  },
+  {
+   "date": "2027-02-14T14:00:00+00:00",
+   "league": "ligue-1",
+   "round": "Regular Season - 20",
+   "home": "Toulouse",
+   "away": "Monaco",
+   "pHome": 0.3409,
+   "pDraw": 0.2847,
+   "pAway": 0.3744,
+   "xgHome": 1.35,
+   "xgAway": 1.43,
+   "url": "https://theopenmodel.com/match/toulouse-vs-monaco-2027-02-14/"
   },
   {
    "date": "2027-02-14T14:30:00+00:00",
